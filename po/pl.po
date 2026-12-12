@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
-"PO-Revision-Date: 2026-12-08 12:51+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
+"PO-Revision-Date: 2026-12-12 01:55+0000\n"
 "Last-Translator: pololoko111 <pololoko111@o2.pl>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/pl/>\n"
 "Language: pl\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 msgid ""
@@ -2789,6 +2789,9 @@ msgstr "Czarna lista"
 msgid "Blank screen"
 msgstr "Pusty ekran"
 
+msgid "Blink the power LED while recording"
+msgstr "Migaj diodą zasilania podczas nagrywania"
+
 msgid "Blinking REC"
 msgstr "Migający REC"
 
@@ -3654,6 +3657,10 @@ msgstr "Zmieniono"
 
 msgid "Channel"
 msgstr "Kanał"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr "Kanał %d nie jest prawidłowym kanałem!"
 
 msgid "Channel +/- button mode"
 msgstr "Tryb przycisku kanału +/-"
@@ -5035,6 +5042,9 @@ msgstr "Nie można nagrać z powodu nieprawidłowej usługi:%s"
 msgid "Could not save configuration file %s!"
 msgstr "Nie można zapisać pliku konfiguracyjnego %s!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr "Nie można zapisać listy kanałów. Sprawdź ilość wolnego miejsca w pamięci wewnętrznej."
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5277,6 +5287,10 @@ msgstr "Aktualna częstotliwość rdzeni CPU 0 oraz 1: %s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Aktualna częstotliwość pozostałych rdzeni CPU: %s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr "Bieżąca częstotliwość procesora: %s MHz"
+
 msgid "Current CPU speed"
 msgstr "Aktualna częstotliwość procesora"
 
@@ -5320,6 +5334,9 @@ msgstr "Aktualny katalog (%s)"
 
 msgid "Current folder and subfolders"
 msgstr "Bieżący folder i podfoldery"
+
+msgid "Current image (/)"
+msgstr "Bieżący obraz systemu (/)"
 
 msgid "Current installed"
 msgstr "Obecnie zainstalowany"
@@ -5527,6 +5544,9 @@ msgstr ""
 "NIE WYŁĄCZAJ URZĄDZENIA PODCZAS AKTUALIZACJI!\n"
 "Zaktualizować teraz?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr "DTS Digital Surround (DTS Core)"
+
 msgid "DTS HD downmix"
 msgstr "DTS HD downmix"
 
@@ -5654,8 +5674,16 @@ msgid "Date/time input"
 msgstr "Wprowadzanie daty/godziny"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr "Data: %s Autor i commit: %s"
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Data: %s Autor: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr "Data: %s Autor: %s Commit: %s"
 
 msgid "Day Date Month Year"
 msgstr "Dzień tygodnia, dzień miesiąca, miesiąc, rok"
@@ -7260,6 +7288,9 @@ msgstr "Włącz OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Włącz Quad PiP"
 
+msgid "Enable SoftCSA"
+msgstr "Włącz SoftCSA"
+
 msgid "Enable Swap at startup"
 msgstr "Uruchom plik swap przy starcie"
 
@@ -7305,6 +7336,9 @@ msgstr "Włącz automatyczne udostępnianie"
 
 msgid "Enable autorefresh templates."
 msgstr "Włącz automatyczne odświeżanie szablonów."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr "Włącza miganie diody zasilania podczas nagrywania."
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Włącz migający symbol nagrywania na wyświetlaczu LCD w trybie czuwania."
@@ -9493,6 +9527,9 @@ msgstr "Rodzaj HDMI HDR"
 msgid "HDMI Recording Settings"
 msgstr "Nagranie HDMI"
 
+msgid "HDMI audio output"
+msgstr "Wyjście dźwięku HDMI"
+
 msgid "HDMI color depth"
 msgstr "Głębia kolorów"
 
@@ -10571,6 +10608,9 @@ msgstr "Tylko wewnętrzny hdd"
 
 msgid "Internal flash"
 msgstr "Wewnętrzny flash"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr "Wewnętrzna pamięć flash pozwala na maksymalnie 8000 plików i 10 MiB na pakiet pikon. Dla większych pakietów wybierz dysk lub kartę SD w ustawieniach przeglądarki wtyczek."
 
 msgid "Internal flash only allows small picon packages."
 msgstr "Pamięć wewnętrzna pozwala na instalację tylko małych pakietów pikon."
@@ -11819,6 +11859,9 @@ msgstr "Maks. w dół -"
 msgid "Maxdown: "
 msgstr "Maks. w dół: "
 
+msgid "Maximum CPU frequency"
+msgstr "Maksymalna częstotliwość procesora"
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Maksymalna liczba minut możliwa do przeskoczenia %d!"
@@ -11994,6 +12037,9 @@ msgstr "MiniTV i PiP"
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV z OSD"
+
+msgid "Minimum CPU frequency"
+msgstr "Minimalna częstotliwość procesora"
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12638,6 +12684,9 @@ msgstr "Pakiety multimedialne"
 
 msgid "Multiple service support"
 msgstr "Wsparcie wielu kanałów"
+
+msgid "Multiple transponders"
+msgstr "Wiele transponderów"
 
 msgid "Multisat"
 msgstr "Multisat"
@@ -13523,6 +13572,9 @@ msgstr "Brak miejsca na dysku. Zwolnij miejsce i spróbuj ponownie. (%d MB wymag
 
 msgid "Not enough free space for this swap file."
 msgstr "Za mało wolnego miejsca na ten plik swap."
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
+msgstr "Za mało wolnego miejsca na instalację listy kanałów. Zwolnij miejsce i spróbuj ponownie."
 
 msgid "Not found"
 msgstr "Nie znaleziono"
@@ -18085,8 +18137,8 @@ msgstr "Wybierz Softcam z dostępnej listy."
 msgid "Select a bouquet"
 msgstr "Wybierz listę kanałów"
 
-msgid "Select a connected HDD or USB device for the picons."
-msgstr "Wybierz podłączony dysk HDD lub urządzenie USB do przechowywania pikon."
+msgid "Select a connected disk or SD card for the picons."
+msgstr "Wybierz podłączony dysk lub kartę SD dla pikon."
 
 msgid "Select a debug log file to view:"
 msgstr "Wybierz plik loga debugowania do wyświetlenia:"
@@ -18746,6 +18798,9 @@ msgstr "Wybierz lokalizację, w której ma być zapisane nagranie:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "Wybierz lokalizację, w której zostaną zainstalowane pliki pikon."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr "Wybierz najniższą częstotliwość, z jaką mogą pracować te rdzenie procesora."
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "Wybierz minimalną częstotliwość pracy tych rdzeni procesora. Ta częstotliwość jest również używana w trybie czuwania."
@@ -21082,9 +21137,6 @@ msgstr "Łagodny rock"
 msgid "Soft mount"
 msgstr "Miękkie montowanie"
 
-msgid "SoftCSA"
-msgstr "SoftCSA"
-
 msgid "SoftCSA Settings"
 msgstr "Ustawienia SoftCSA"
 
@@ -22017,6 +22069,9 @@ msgstr "Przełącz konfigurację"
 msgid "Switch movie and file information"
 msgstr "Przełącz informacje o filmie i pliku"
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr "Wyłącza dźwięk HDMI podczas słuchania przez amplituner podłączony optycznie."
+
 msgid "Switch off the TV to correct input"
 msgstr "Wyłącz TV, aby poprawić sygnał wejściowy"
 
@@ -22755,17 +22810,17 @@ msgstr "Pierwotna lokalizacja jest nieznana. Użyj opcji Przenieś, aby wybrać 
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "Nie znaleziono kanału awaryjnego. Wybierz go ponownie w 'Ustawieniach listy kanałów'."
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr "W miejscu docelowym pikon jest za mało wolnych wpisów plików (i-węzłów). Wybierz mniejszy pakiet pikon lub inne urządzenie pamięci masowej."
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr "Miejsce docelowe pikon jest tylko do odczytu lub nie ma w nim wystarczająco wolnego miejsca."
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Katalog docelowy pikon musi znajdować się poza obecnym katalogiem pikon."
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
-msgstr ""
-"Nie można zainstalować pakietu pikon. Podłącz dysk HDD lub urządzenie USB i wybierz je jako lokalizację instalacji pikon w ustawieniach przeglądarki wtyczek. Sprawdź, czy urządzenie jest zamontowane i umożliwia zapis.\n"
-"\n"
-"Pamięć wewnętrzna obsługuje tylko małe pakiety zawierające maksymalnie 1000 plików i zajmujące do 10 MiB, pod warunkiem że jest wystarczająco dużo wolnego miejsca i dostępnych wpisów w systemie plików."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
+msgstr "Nie udało się zainstalować pakietu pikon. Sprawdź lokalizację instalacji, wolne miejsce i dostępne wpisy plików (i-węzły) w obrazie systemu i w miejscu docelowym."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22829,6 +22884,9 @@ msgstr "Podkatalogu root w pliku STARTUP producenta nie można bezpiecznie rozsz
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
 msgstr "Aktualna wersja Enigma2 nie pozwala na bezpieczne zapisanie aktywnego bufora timeshift."
+
+msgid "The running image slot could not be identified. Nothing was flashed."
+msgstr "Nie udało się ustalić slotu uruchomionego obrazu systemu. Nic nie zostało zainstalowane."
 
 msgid "The running system's file system cannot be checked."
 msgstr "Nie można sprawdzić systemu plików uruchomionego systemu."
@@ -23981,9 +24039,6 @@ msgstr "Włącz diodę kontrolną LED"
 msgid "Turn on the power LED"
 msgstr "Włącz diodę LED zasilania"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr "Włącza lub wyłącza programowe odszyfrowywanie kanałów CSA-ALT."
-
 msgid "Turning step size"
 msgstr "Kąt obrotu pojedynczego kroku"
 
@@ -24118,6 +24173,10 @@ msgstr "Ukraina"
 
 msgid "Ukrainian"
 msgstr "Ukraiński"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr "Brak dostępu do '%s'."
 
 msgid "Unable to access the script directory."
 msgstr "Nie można uzyskać dostępu do katalogu skryptów."
@@ -25747,6 +25806,9 @@ msgstr "Po włączeniu to ustawienie ma większą wagę niż 'Preferowany tuner'
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Po włączeniu tej opcji timeshift uruchamia się automatycznie w tle po upływie wybranego czasu."
 
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+msgstr "Po włączeniu uruchamia programowe odszyfrowywanie kanałów CSA-ALT."
+
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Po włączeniu tej opcji nieużywane bufory timeshift są usuwane podczas zmiany kanału. Po wyłączeniu bufory są zarządzane w standardowy sposób. Zachowanie buforów tymczasowych nie oznacza ich trwałego zapisania jako nagrań. Zapisane nagrania pozostają nienaruszone."
 
@@ -26963,6 +27025,24 @@ msgstr "tak (zachować repo)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Select a connected HDD or USB device for the picons."
+#~ msgstr "Wybierz podłączony dysk HDD lub urządzenie USB do przechowywania pikon."
+
+#~ msgid "SoftCSA"
+#~ msgstr "SoftCSA"
+
+#~ msgid ""
+#~ "The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
+#~ "\n"
+#~ "Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+#~ msgstr ""
+#~ "Nie można zainstalować pakietu pikon. Podłącz dysk HDD lub urządzenie USB i wybierz je jako lokalizację instalacji pikon w ustawieniach przeglądarki wtyczek. Sprawdź, czy urządzenie jest zamontowane i umożliwia zapis.\n"
+#~ "\n"
+#~ "Pamięć wewnętrzna obsługuje tylko małe pakiety zawierające maksymalnie 1000 plików i zajmujące do 10 MiB, pod warunkiem że jest wystarczająco dużo wolnego miejsca i dostępnych wpisów w systemie plików."
+
+#~ msgid "Turn the software descrambling of CSA-ALT services on or off."
+#~ msgstr "Włącza lub wyłącza programowe odszyfrowywanie kanałów CSA-ALT."
 
 #, python-format
 #~ msgid "%d minutes"

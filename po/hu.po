@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-08-17 22:31+0000\n"
 "Last-Translator: jbleyel <jbleyel@gmx.net>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/hu/>\n"
@@ -2754,6 +2754,9 @@ msgstr ""
 msgid "Blank screen"
 msgstr ""
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Villogó REC szimbólum"
 
@@ -3611,6 +3614,10 @@ msgstr ""
 
 msgid "Channel"
 msgstr "Csatorna"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Csatorna +/- gomb módja"
@@ -4985,6 +4992,9 @@ msgstr "Az %s érvénytelen csatorna miatt a felvétel nem lehetséges"
 msgid "Could not save configuration file %s!"
 msgstr "A konfigurációs fájl %s mentése nem sikerült!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5219,6 +5229,10 @@ msgstr ""
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr ""
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr ""
 
@@ -5261,6 +5275,9 @@ msgid "Current directory (%s)"
 msgstr ""
 
 msgid "Current folder and subfolders"
+msgstr ""
+
+msgid "Current image (/)"
 msgstr ""
 
 msgid "Current installed"
@@ -5469,6 +5486,9 @@ msgstr ""
 "NE KAPCSOLJA KI AZ ESZKÖZÉT MÍG A FRISSÍTÉS MEGY!\n"
 "Frissít most?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS HD lekeverése"
 
@@ -5597,7 +5617,15 @@ msgid "Date/time input"
 msgstr "Idő/Dátum megadása"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
+msgstr ""
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
 msgstr ""
 
 msgid "Day Date Month Year"
@@ -7196,6 +7224,9 @@ msgstr "OpenTV EPG engedélyezése"
 msgid "Enable Quad PiP"
 msgstr "Négy csatornás Kép-a-Képben engedélyezése"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "A Swap engedélyezése indításkor"
 
@@ -7240,6 +7271,9 @@ msgid "Enable automatic shares"
 msgstr ""
 
 msgid "Enable autorefresh templates."
+msgstr ""
+
+msgid "Enable blinking of the power LED during recordings."
 msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
@@ -9432,6 +9466,9 @@ msgstr "HDMI HDR típus"
 msgid "HDMI Recording Settings"
 msgstr "HDMI felvétel"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "HDMI színmélység"
 
@@ -10519,6 +10556,9 @@ msgstr "Csak a belső háttértárról"
 
 msgid "Internal flash"
 msgstr "Belső Flash"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr ""
@@ -11790,6 +11830,9 @@ msgstr "Maxdown -"
 msgid "Maxdown: "
 msgstr "Maxdown: "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Maximális percek a(z) %d ugráshoz!"
@@ -11967,6 +12010,9 @@ msgstr ""
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV OSD-vel"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12632,6 +12678,9 @@ msgstr ""
 
 msgid "Multiple service support"
 msgstr "Több csatorna támogatása"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Multisat"
@@ -13516,6 +13565,9 @@ msgid "Not enough disk space. Please free up some disk space and try again. (%d 
 msgstr "Nincs elég tárhely. Kérem, szabadítson fel némi helyet és próbálja meg újra. (%d MB területre lenne szükség, %d MB hely szabad jelenleg)"
 
 msgid "Not enough free space for this swap file."
+msgstr ""
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
 msgstr ""
 
 msgid "Not found"
@@ -18100,7 +18152,7 @@ msgstr ""
 msgid "Select a bouquet"
 msgstr "Csatornacsomag kiválasztása"
 
-msgid "Select a connected HDD or USB device for the picons."
+msgid "Select a connected disk or SD card for the picons."
 msgstr ""
 
 msgid "Select a debug log file to view:"
@@ -18762,6 +18814,9 @@ msgid "Select the location in which to store the recording:"
 msgstr ""
 
 msgid "Select the location where the picon files will be installed."
+msgstr ""
+
+msgid "Select the lowest frequency these CPU cores may run at."
 msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
@@ -21095,9 +21150,6 @@ msgstr ""
 msgid "Soft mount"
 msgstr ""
 
-msgid "SoftCSA"
-msgstr ""
-
 msgid "SoftCSA Settings"
 msgstr ""
 
@@ -22036,6 +22088,9 @@ msgstr "Kapcsoló beállítása"
 msgid "Switch movie and file information"
 msgstr ""
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Kapcsolja ki a TV-készüléket a megfelelő bemenetre"
 
@@ -22769,13 +22824,16 @@ msgstr ""
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr ""
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr ""
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
 
 #, python-format
@@ -22836,6 +22894,9 @@ msgid "The root subdirectory in the manufacturer STARTUP file cannot be safely e
 msgstr ""
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
+msgstr ""
+
+msgid "The running image slot could not be identified. Nothing was flashed."
 msgstr ""
 
 msgid "The running system's file system cannot be checked."
@@ -23991,9 +24052,6 @@ msgstr ""
 msgid "Turn on the power LED"
 msgstr ""
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr ""
-
 msgid "Turning step size"
 msgstr "A lépés méretének megfordítása"
 
@@ -24130,6 +24188,10 @@ msgstr "Ukrajna"
 
 msgid "Ukrainian"
 msgstr "Ukrán"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr ""
@@ -25726,6 +25788,9 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Ha engedélyezi, ez a beállítás felülírja az 'Előnyben részesített tuner'-t."
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
+msgstr ""
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
