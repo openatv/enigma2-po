@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-08-17 05:14+0000\n"
 "Last-Translator: igorrrrr <igorzhugan66@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ru/>\n"
@@ -2770,6 +2770,9 @@ msgstr "Чёрный список"
 msgid "Blank screen"
 msgstr ""
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Мигающий значок записи REC"
 
@@ -3635,6 +3638,10 @@ msgstr "Изменено"
 
 msgid "Channel"
 msgstr "Канал"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Кнопки Channel +/-"
@@ -5004,6 +5011,9 @@ msgstr "Запись невозможна, канал %s не существуе
 msgid "Could not save configuration file %s!"
 msgstr "Не удалось сохранить файл конфигурации %s!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5238,6 +5248,10 @@ msgstr "Текущая частота ЦП ядер 0 и 1: %s МГц"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Текущая частота процессора, другие ядра: %s МГц"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr ""
 
@@ -5280,6 +5294,9 @@ msgid "Current directory (%s)"
 msgstr "Текущий каталог (%s)"
 
 msgid "Current folder and subfolders"
+msgstr ""
+
+msgid "Current image (/)"
 msgstr ""
 
 msgid "Current installed"
@@ -5488,6 +5505,9 @@ msgstr ""
 "НЕ ВЫКЛЮЧАЙТЕ ПИТАНИЕ ВО ВРЕМЯ ОБНОВЛЕНИЯ!\n"
 "Обновить сейчас?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "Микшировать DTS HD в стерео"
 
@@ -5615,8 +5635,16 @@ msgid "Date/time input"
 msgstr "Ввод даты/времени"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Дата: %s   Автор: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr ""
@@ -7216,6 +7244,9 @@ msgstr "Включить OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Включить 4X PiP"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "Включить swap при запуске"
 
@@ -7261,6 +7292,9 @@ msgstr "Включить автоматический общий доступ"
 
 msgid "Enable autorefresh templates."
 msgstr "Включить автоматическое обновление шаблонов."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Включить мигающий символ записи на дисплее в режиме ожидания."
@@ -9449,6 +9483,9 @@ msgstr "Тип HDMI HDR"
 msgid "HDMI Recording Settings"
 msgstr "Запись по HDMI"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "Глубина цвета HDMI"
 
@@ -10527,6 +10564,9 @@ msgstr "Только внутренний жёсткий диск"
 
 msgid "Internal flash"
 msgstr "Встроенная флеш-память"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr ""
@@ -11774,6 +11814,9 @@ msgstr "Макс вниз -"
 msgid "Maxdown: "
 msgstr "Макс вниз "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Максимум минут для перехода %d!"
@@ -11949,6 +11992,9 @@ msgstr ""
 
 msgid "MiniTV with OSD"
 msgstr "МиниТВ с OSD"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12593,6 +12639,9 @@ msgstr "Мультимедийные пакеты"
 
 msgid "Multiple service support"
 msgstr "Поддержка нескольких каналов"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Несколько спутников"
@@ -13470,6 +13519,9 @@ msgid "Not enough disk space. Please free up some disk space and try again. (%d 
 msgstr "На диске нет свободного места. Пожалуйста освободите немного места и попробуйте снова (%d Мб требуется, %d Мб свободно)"
 
 msgid "Not enough free space for this swap file."
+msgstr ""
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
 msgstr ""
 
 msgid "Not found"
@@ -18031,7 +18083,7 @@ msgstr "Выберите эмулятор из доступного списка
 msgid "Select a bouquet"
 msgstr "Выберите букет"
 
-msgid "Select a connected HDD or USB device for the picons."
+msgid "Select a connected disk or SD card for the picons."
 msgstr ""
 
 msgid "Select a debug log file to view:"
@@ -18692,6 +18744,9 @@ msgstr "Выберите место для хранения записи:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "Выберите каталог, куда будут устанавливаться файлы пиконов."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr ""
@@ -21024,9 +21079,6 @@ msgstr ""
 msgid "Soft mount"
 msgstr ""
 
-msgid "SoftCSA"
-msgstr ""
-
 msgid "SoftCSA Settings"
 msgstr ""
 
@@ -21959,6 +22011,9 @@ msgstr "Конфигурация переключений"
 msgid "Switch movie and file information"
 msgstr ""
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Переключить ТВ на корректный вход"
 
@@ -22695,13 +22750,16 @@ msgstr ""
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr ""
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr ""
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
 
 #, python-format
@@ -22762,6 +22820,9 @@ msgid "The root subdirectory in the manufacturer STARTUP file cannot be safely e
 msgstr ""
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
+msgstr ""
+
+msgid "The running image slot could not be identified. Nothing was flashed."
 msgstr ""
 
 msgid "The running system's file system cannot be checked."
@@ -23915,9 +23976,6 @@ msgstr "Включить светодиодный индикатор управ�
 msgid "Turn on the power LED"
 msgstr "Включите светодиодный индикатор питания"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr ""
-
 msgid "Turning step size"
 msgstr "Размер шага поворота"
 
@@ -24052,6 +24110,10 @@ msgstr "Украина"
 
 msgid "Ukrainian"
 msgstr "Украинский"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr ""
@@ -25677,6 +25739,9 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Если включено, то этот параметр значит больше чем 'Приоритетный тюнер'."
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
+msgstr ""
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."

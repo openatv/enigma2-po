@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-11-28 06:08+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/hr/>\n"
@@ -2776,6 +2776,9 @@ msgstr "Crna Lista"
 msgid "Blank screen"
 msgstr "Prazan ekran"
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Trepčući SNIM"
 
@@ -3641,6 +3644,10 @@ msgstr "Promjenjeno"
 
 msgid "Channel"
 msgstr "Kanal"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Način dugmeta Kanal+/-"
@@ -5021,6 +5028,9 @@ msgstr "Nije moguće snimiti zbog nevažeće usluge:%s"
 msgid "Could not save configuration file %s!"
 msgstr "Nije moguće spremiti konfiguracijsku datoteku %s!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5263,6 +5273,10 @@ msgstr "Trenutna CPU Frekvencija jezgre 0 i 1: %s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Trenutna CPU frekvencija ostalih jezgri: %s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr "Trenutna brzina CPU"
 
@@ -5306,6 +5320,9 @@ msgstr "Trenutni direktorij (%s)"
 
 msgid "Current folder and subfolders"
 msgstr "Trenutna mapa i podmape"
+
+msgid "Current image (/)"
+msgstr ""
 
 msgid "Current installed"
 msgstr "Trenutno instalirano"
@@ -5513,6 +5530,9 @@ msgstr ""
 "NE ISKLJUČUJ UREĐAJ TOKOM AŽURIRANJA!\n"
 "Ažuriraj sad?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS HD downmix"
 
@@ -5640,8 +5660,16 @@ msgid "Date/time input"
 msgstr "Datum/vrijeme ulaz"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Datum: %s   Autor: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr "Dan Datum Mjesec Godina"
@@ -7246,6 +7274,9 @@ msgstr "Omogući OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Omogući 4X PiP"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "Omogućite zamjenu pri pokretanju"
 
@@ -7291,6 +7322,9 @@ msgstr "Omogući automatski shares"
 
 msgid "Enable autorefresh templates."
 msgstr "Omogućite predloške automatskog osvežavanja."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Omogućite trepćući simbol za snimanje na LCD zaslonu u stanju pripravnosti."
@@ -9479,6 +9513,9 @@ msgstr "HDMI HDR Vrsta"
 msgid "HDMI Recording Settings"
 msgstr "HDMI Postavke Snimanja"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "HDMI dubina boje"
 
@@ -10557,6 +10594,9 @@ msgstr "Samo unutrašnji disk"
 
 msgid "Internal flash"
 msgstr "Unutarnji Flash"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr "Interna memorija flash dopušta samo male pikon pakete."
@@ -11804,6 +11844,9 @@ msgstr "Maks. dole -"
 msgid "Maxdown: "
 msgstr "Maks. dole: "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Maksimim minuta za preskakanje %d!"
@@ -11979,6 +12022,9 @@ msgstr "MiniTV i PiP"
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV sa OSD"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12623,6 +12669,9 @@ msgstr "Multimedijalni Paketi"
 
 msgid "Multiple service support"
 msgstr "Podrška za više kanala"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Više satelita"
@@ -13508,6 +13557,9 @@ msgstr "Nema dovoljno prostora na disku. Oslobodite malo prostora na disku i pok
 
 msgid "Not enough free space for this swap file."
 msgstr "Nema dovoljno slobodnog prostora za ovu zamjensku datoteku."
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
+msgstr ""
 
 msgid "Not found"
 msgstr "Nije pronađeno"
@@ -18070,8 +18122,8 @@ msgstr "Odaberi Softcam sa dostupnog spiska."
 msgid "Select a bouquet"
 msgstr "Odaberi buket"
 
-msgid "Select a connected HDD or USB device for the picons."
-msgstr "Odaberi povezani HDD ili USB uređaj za pikone."
+msgid "Select a connected disk or SD card for the picons."
+msgstr ""
 
 msgid "Select a debug log file to view:"
 msgstr "Odaberi datoteku log otklanjanja grešaka za pregled:"
@@ -18731,6 +18783,9 @@ msgstr "Odaberi lokaciju na kojoj će biti spremljen snimak:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "Odaberi lokaciju na kojoj će biti instalirane pikonske datoteke."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "Odaberi najnižu frekvenciju na kojoj ovi CPU jezgre mogu raditi. Ova se frekvencija također koristi u stanju mirovanja."
@@ -21066,9 +21121,6 @@ msgstr "Mekani Rok"
 msgid "Soft mount"
 msgstr "Meka montaža"
 
-msgid "SoftCSA"
-msgstr "SoftCSA"
-
 msgid "SoftCSA Settings"
 msgstr "Postavke SoftCSA"
 
@@ -22001,6 +22053,9 @@ msgstr "Konfig zamjene"
 msgid "Switch movie and file information"
 msgstr "Promijeni informacije o filmu i datoteci"
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Isključi TV radi ispravljanja ulaza"
 
@@ -22739,17 +22794,17 @@ msgstr "Izvorna lokacija nije poznata. Upotrijebi Premjesti da odabereš odredi�
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "Kanal za paniku nije pronađen. Molimo te odaberi ga ponovno u postavkama odabira kanala."
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Odredište picona mora biti izvan postojeće picon mape."
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
-"Paket picon nije se mogao instalirati. Poveži HDD ili USB uređaj i odaberi ga kao lokaciju za instalaciju picona u postavkama Plugin Browsera. Provjeri je li uređaj montiran i može li se pisati na njega.\n"
-"\n"
-"Interna flash memorija dopušta samo male pakete s do 1.000 datoteka i 10 MiB, s dovoljno slobodnog prostora i preostalih unosa datoteka."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22813,6 +22868,9 @@ msgstr "Glavni poddirektorij u STARTUP datoteci proizvođača ne može se sigurn
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
 msgstr "Trenutna verzija Enigma2 ne može sigurno spremiti aktivni buffer vremenskog pomaka."
+
+msgid "The running image slot could not be identified. Nothing was flashed."
+msgstr ""
 
 msgid "The running system's file system cannot be checked."
 msgstr "Datotečni sustav pokrenutog sustava ne može se provjeriti."
@@ -23965,9 +24023,6 @@ msgstr "Uključivanje kontrolnog LED"
 msgid "Turn on the power LED"
 msgstr "Uključivanje LED napajanja"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr "Uključi ili isključi softversko dešifriranje CSA-ALT usluga."
-
 msgid "Turning step size"
 msgstr "Uključivanje veličine koraka"
 
@@ -24102,6 +24157,10 @@ msgstr "Ukraine"
 
 msgid "Ukrainian"
 msgstr "Ukrainian"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr "Ne mogu pristupiti direktoriju skripte."
@@ -25731,6 +25790,9 @@ msgstr "Kada je omogućena, ova postavka ima veću težinu od 'Preferirani tuner
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Kad je omogućeno, pomak vremena automatski počinje u pozadini nakon odabranog vremena."
 
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+msgstr ""
+
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Kada je uključeno, neiskorišteni međuspremnici za pomak vremena brišu se pri promjeni usluga. Kada je isključeno, međuspremnici se upravljaju normalno. Zadržavanje privremenih međuspremnika ne stvara trajne snimke. Spremljeni snimci nisu pogođeni."
 
@@ -26947,6 +27009,24 @@ msgstr "da (zadrži fidove)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Select a connected HDD or USB device for the picons."
+#~ msgstr "Odaberi povezani HDD ili USB uređaj za pikone."
+
+#~ msgid "SoftCSA"
+#~ msgstr "SoftCSA"
+
+#~ msgid ""
+#~ "The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
+#~ "\n"
+#~ "Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+#~ msgstr ""
+#~ "Paket picon nije se mogao instalirati. Poveži HDD ili USB uređaj i odaberi ga kao lokaciju za instalaciju picona u postavkama Plugin Browsera. Provjeri je li uređaj montiran i može li se pisati na njega.\n"
+#~ "\n"
+#~ "Interna flash memorija dopušta samo male pakete s do 1.000 datoteka i 10 MiB, s dovoljno slobodnog prostora i preostalih unosa datoteka."
+
+#~ msgid "Turn the software descrambling of CSA-ALT services on or off."
+#~ msgstr "Uključi ili isključi softversko dešifriranje CSA-ALT usluga."
 
 #, python-format
 #~ msgid "%d minutes"

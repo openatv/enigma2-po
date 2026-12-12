@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-12-09 20:51+0000\n"
 "Last-Translator: tomppaa <tomzza@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/fi/>\n"
@@ -2748,6 +2748,9 @@ msgstr "Musta lista"
 msgid "Blank screen"
 msgstr "Musta ruutu"
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Vilkkuva REC symboli"
 
@@ -3614,6 +3617,10 @@ msgstr "Muutettu"
 
 msgid "Channel"
 msgstr "Kanava"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Kanavanäppäimien (+/-) toiminto"
@@ -4992,6 +4999,9 @@ msgstr "Ei voitu tallentaa virheellisen kanavan takia %s"
 msgid "Could not save configuration file %s!"
 msgstr "Asetustiedostoa %s ei voitu tallentaa!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5232,6 +5242,10 @@ msgstr "Suorittimen ytimien 0 ja 1 : %s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Suorittimen muiden ytimien taajuus %s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr ""
 
@@ -5274,6 +5288,9 @@ msgid "Current directory (%s)"
 msgstr "Nykyinen hakemisto (%s)"
 
 msgid "Current folder and subfolders"
+msgstr ""
+
+msgid "Current image (/)"
 msgstr ""
 
 msgid "Current installed"
@@ -5482,6 +5499,9 @@ msgstr ""
 "ÄLÄ KATKAISE VIRTAA LAITETTA PÄIVITTÄESSÄ!\n"
 "Päivitetäänkö nyt?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS muunto stereoksi"
 
@@ -5609,8 +5629,16 @@ msgid "Date/time input"
 msgstr "Päivämäärä / kellonaika"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Päivämäärä: %s Tekijä: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr ""
@@ -7212,6 +7240,9 @@ msgstr "Ota käyttöön OpenTV ohjelmaopas"
 msgid "Enable Quad PiP"
 msgstr "Aktivoi 4 Kanavan PIP"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "Aktivoi swap käynnistettäessä"
 
@@ -7257,6 +7288,9 @@ msgstr "Ota käyttöön automaattinen jakaminen"
 
 msgid "Enable autorefresh templates."
 msgstr "Ota automaattiset päivitykset käyttöön."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Jos 'Kyllä' Tallennus symboli vilkkuu laitteen näytössä valmiustilassa (kaikki vastaanottimet eivät tue tätä)"
@@ -9442,6 +9476,9 @@ msgstr "HDMI HDR Tyyppi"
 msgid "HDMI Recording Settings"
 msgstr "HDMI tallennus"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "HDMI Värisyvyys"
 
@@ -10525,6 +10562,9 @@ msgstr "Vain sisäinen kiintolevy"
 
 msgid "Internal flash"
 msgstr "Sisäinen muisti"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr ""
@@ -11771,6 +11811,9 @@ msgstr "Maxdown -"
 msgid "Maxdown: "
 msgstr "Maxdown: "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Voit hypätä enintään %d minuuttia!"
@@ -11946,6 +11989,9 @@ msgstr "MiniTV ja PiP"
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV ja kuvaruutu"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12592,6 +12638,9 @@ msgstr "Multimedia paketit"
 
 msgid "Multiple service support"
 msgstr "Usean kanavan tuki"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Usea satelliitti"
@@ -13482,6 +13531,9 @@ msgid "Not enough disk space. Please free up some disk space and try again. (%d 
 msgstr "Liian vähän levytilaa. Vapauta levytilaa ja yritä uudelleen. (%d Mt tarvitaan, %d Mt vapaana)"
 
 msgid "Not enough free space for this swap file."
+msgstr ""
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
 msgstr ""
 
 msgid "Not found"
@@ -18048,7 +18100,7 @@ msgstr "Valitse softcam käytettävissä olevasta listasta."
 msgid "Select a bouquet"
 msgstr "Valitse suosikkilista"
 
-msgid "Select a connected HDD or USB device for the picons."
+msgid "Select a connected disk or SD card for the picons."
 msgstr ""
 
 msgid "Select a debug log file to view:"
@@ -18711,6 +18763,9 @@ msgstr "Valitse paikka, johon tallennus tallennetaan:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "Valitse sijainti, minne kanavalogot asennetaan."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr ""
@@ -21044,9 +21099,6 @@ msgstr ""
 msgid "Soft mount"
 msgstr "Pehmeä liitostila"
 
-msgid "SoftCSA"
-msgstr ""
-
 msgid "SoftCSA Settings"
 msgstr "SoftCSA Asetukset"
 
@@ -21979,6 +22031,9 @@ msgstr "Vaihda asetuksia"
 msgid "Switch movie and file information"
 msgstr ""
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Vaihda TV oikealle sisäänmenolle"
 
@@ -22717,13 +22772,16 @@ msgstr ""
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr ""
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr ""
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
 
 #, python-format
@@ -22784,6 +22842,9 @@ msgid "The root subdirectory in the manufacturer STARTUP file cannot be safely e
 msgstr ""
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
+msgstr ""
+
+msgid "The running image slot could not be identified. Nothing was flashed."
 msgstr ""
 
 msgid "The running system's file system cannot be checked."
@@ -23941,9 +24002,6 @@ msgstr "Kytke virta LED päälle"
 msgid "Turn on the power LED"
 msgstr "Kytke virta LED päälle"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr ""
-
 msgid "Turning step size"
 msgstr "Kääntymisen askelmitta"
 
@@ -24078,6 +24136,10 @@ msgstr "Ukraina"
 
 msgid "Ukrainian"
 msgstr "Ukraina"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr ""
@@ -25703,6 +25765,9 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Kun päällä, tämä ohittaa ensisijainen viritin valinnan"
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
+msgstr ""
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
