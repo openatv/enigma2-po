@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-12-11 18:30+0000\n"
 "Last-Translator: Mark Stone <mstone@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/zh_Hans/>\n"
@@ -2742,6 +2742,9 @@ msgstr "黑名单"
 msgid "Blank screen"
 msgstr "空白屏幕"
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "REC 闪烁"
 
@@ -3607,6 +3610,10 @@ msgstr "已更改"
 
 msgid "Channel"
 msgstr "频道"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "频道+/-键 模式"
@@ -4985,6 +4992,9 @@ msgstr "由于频道无效而无法录制：%s"
 msgid "Could not save configuration file %s!"
 msgstr "无法保存配置文件 %s!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5227,6 +5237,10 @@ msgstr "当前 CPU 频率 0 和 1核心：%s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "当前 CPU 频率其他核心：%s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr "当前 CPU 速度"
 
@@ -5270,6 +5284,9 @@ msgstr "当前目录（%s）"
 
 msgid "Current folder and subfolders"
 msgstr "当前文件夹及子文件夹"
+
+msgid "Current image (/)"
+msgstr ""
 
 msgid "Current installed"
 msgstr "当前已安装"
@@ -5477,6 +5494,9 @@ msgstr ""
 "更新时不要断开设备电源！\n"
 "是否现在更新？"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS HD 音轨缩混"
 
@@ -5604,8 +5624,16 @@ msgid "Date/time input"
 msgstr "日期/时间 输入"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "日期：%s 作者：%s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr "星期 日 月 年"
@@ -7209,6 +7237,9 @@ msgstr "启用 OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "启用四画中画"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "启动时启用交换空间"
 
@@ -7254,6 +7285,9 @@ msgstr "启用自动共享"
 
 msgid "Enable autorefresh templates."
 msgstr "启用自动刷新模板。"
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "在待机状态下启用 LCD 显示屏上闪烁的录制符号。"
@@ -9439,6 +9473,9 @@ msgstr "HDMI HDR 类型"
 msgid "HDMI Recording Settings"
 msgstr "HDMI 录制设置"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "HDMI 色深"
 
@@ -10521,6 +10558,9 @@ msgstr "仅内置硬盘"
 
 msgid "Internal flash"
 msgstr "内部闪存"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr "内部闪存只允许存放小型频道图标包。"
@@ -11767,6 +11807,9 @@ msgstr "最多下来-"
 msgid "Maxdown: "
 msgstr "最多下来："
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "跳转 %d 的最大分钟数！"
@@ -11942,6 +11985,9 @@ msgstr "小窗电视与画中画"
 
 msgid "MiniTV with OSD"
 msgstr "带 OSD 的小窗电视"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12586,6 +12632,9 @@ msgstr "多媒体软件包"
 
 msgid "Multiple service support"
 msgstr "多频道支持"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "多星"
@@ -13471,6 +13520,9 @@ msgstr "没有足够的磁盘空间。请释放一些空间后重试。（需要
 
 msgid "Not enough free space for this swap file."
 msgstr "此交换文件没有足够的可用空间。"
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
+msgstr ""
 
 msgid "Not found"
 msgstr "未发现"
@@ -18026,8 +18078,8 @@ msgstr "从可用列表中选择一个Softcam。"
 msgid "Select a bouquet"
 msgstr "选择一个频道分组"
 
-msgid "Select a connected HDD or USB device for the picons."
-msgstr "为频道图标选择一个已连接的 HDD 或 USB 设备。"
+msgid "Select a connected disk or SD card for the picons."
+msgstr ""
 
 msgid "Select a debug log file to view:"
 msgstr "选择要查看的调试日志文件："
@@ -18687,6 +18739,9 @@ msgstr "选择存储录制的位置："
 
 msgid "Select the location where the picon files will be installed."
 msgstr "选择频道图标文件的安装位置。"
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "选择这些 CPU 核心可运行的最低频率。此频率也用于待机状态。"
@@ -21018,9 +21073,6 @@ msgstr "柔和摇滚"
 msgid "Soft mount"
 msgstr "软挂载"
 
-msgid "SoftCSA"
-msgstr "SoftCSA"
-
 msgid "SoftCSA Settings"
 msgstr "SoftCSA 设置"
 
@@ -21953,6 +22005,9 @@ msgstr "切换配置"
 msgid "Switch movie and file information"
 msgstr "切换影片和文件信息"
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "关闭电视以纠正输入"
 
@@ -22691,17 +22746,17 @@ msgstr "原始位置未知。请使用“移动”选择目标位置。"
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "未找到应急频道。请在频道选择设置中重新选择。"
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "频道图标目标位置必须位于现有频道图标目录之外。"
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
-"无法安装频道图标包。请连接 HDD 或 USB 设备，并在“插件浏览器”设置中将其选为频道图标安装位置。请检查该设备是否已挂载且可写。\n"
-"\n"
-"内部闪存仅允许小型包（最多 1,000 个文件和 10 MiB），且需有足够的可用空间和剩余文件条目。"
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22765,6 +22820,9 @@ msgstr "厂商 STARTUP 文件中的根子目录无法安全扩展。"
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
 msgstr "当前运行的Enigma2版本无法安全保存活动的时移缓冲。"
+
+msgid "The running image slot could not be identified. Nothing was flashed."
+msgstr ""
 
 msgid "The running system's file system cannot be checked."
 msgstr "无法检查正在运行系统的文件系统。"
@@ -23916,9 +23974,6 @@ msgstr "打开指示灯控制"
 msgid "Turn on the power LED"
 msgstr "打开电源指示灯"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr "开启或关闭 CSA-ALT 服务的软件解扰。"
-
 msgid "Turning step size"
 msgstr "调谐步长大小"
 
@@ -24053,6 +24108,10 @@ msgstr "乌克兰"
 
 msgid "Ukrainian"
 msgstr "乌克兰语"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr "无法访问脚本目录。"
@@ -25682,6 +25741,9 @@ msgstr "启用时，此设置的权重大于“首选调谐器”。"
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "启用后，时移将在所选时间过后自动在后台启动。"
 
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+msgstr ""
+
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "启用后，切换频道时会删除未使用的时移缓冲。禁用后，缓冲将按常规方式管理。保留临时缓冲不会生成永久录制。已保存的录制不受影响。"
 
@@ -26897,6 +26959,24 @@ msgstr "是（保留订阅源）"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Select a connected HDD or USB device for the picons."
+#~ msgstr "为频道图标选择一个已连接的 HDD 或 USB 设备。"
+
+#~ msgid "SoftCSA"
+#~ msgstr "SoftCSA"
+
+#~ msgid ""
+#~ "The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
+#~ "\n"
+#~ "Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+#~ msgstr ""
+#~ "无法安装频道图标包。请连接 HDD 或 USB 设备，并在“插件浏览器”设置中将其选为频道图标安装位置。请检查该设备是否已挂载且可写。\n"
+#~ "\n"
+#~ "内部闪存仅允许小型包（最多 1,000 个文件和 10 MiB），且需有足够的可用空间和剩余文件条目。"
+
+#~ msgid "Turn the software descrambling of CSA-ALT services on or off."
+#~ msgstr "开启或关闭 CSA-ALT 服务的软件解扰。"
 
 #, python-format
 #~ msgid "%d minutes"
