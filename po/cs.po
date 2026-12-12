@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: Petr Turek <turekdesign99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/cs/>\n"
@@ -2778,6 +2778,9 @@ msgstr "Blacklist"
 msgid "Blank screen"
 msgstr "Prázdná obrazovka"
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Blikající REC"
 
@@ -3643,6 +3646,10 @@ msgstr "Změněno"
 
 msgid "Channel"
 msgstr "Kanál"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Režim tlačítek Kanál +/-"
@@ -5023,6 +5030,9 @@ msgstr "Nelze nahrávat z důvodu neplatného programu %s"
 msgid "Could not save configuration file %s!"
 msgstr "Nelze uložit konfigurační soubor %s!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5265,6 +5275,10 @@ msgstr "Aktuální frekvence CPU jádra 0 a 1: %s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Aktuální frekvence CPU ostatní jádra: %s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr "Aktuální rychlost procesoru"
 
@@ -5308,6 +5322,9 @@ msgstr "Aktuální adresář (%s)"
 
 msgid "Current folder and subfolders"
 msgstr "Aktuální složka a podsložky"
+
+msgid "Current image (/)"
+msgstr ""
 
 msgid "Current installed"
 msgstr "Aktuálně nainstalovaný"
@@ -5515,6 +5532,9 @@ msgstr ""
 "BĚHEM AKTUALIZACE NEVYPÍNEJTE ZAŘÍZENÍ!\n"
 "Nyní aktualizovat?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS HD downmix"
 
@@ -5642,8 +5662,16 @@ msgid "Date/time input"
 msgstr "Nastavení data/času"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Datum: %s   Autor: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr "Den Datum Měsíc Rok"
@@ -7248,6 +7276,9 @@ msgstr "Povolit OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Povolit Quad PiP"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "Zapnout odkládání při startu"
 
@@ -7293,6 +7324,9 @@ msgstr "Povolit automatické sdílení"
 
 msgid "Enable autorefresh templates."
 msgstr "Povolit automatické obnovování šablon."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "V pohotovostním režimu nahrávání na LCD displeji."
@@ -9481,6 +9515,9 @@ msgstr "Typ HDMI HDR"
 msgid "HDMI Recording Settings"
 msgstr "Nastavení záznamu přes HDMI"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "Barevná hloubka HDMI"
 
@@ -10559,6 +10596,9 @@ msgstr "Jen na interním disku"
 
 msgid "Internal flash"
 msgstr "Interní flash"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr "Interní flash paměť umožňuje pouze malé balíčky picon."
@@ -11806,6 +11846,9 @@ msgstr "Maxdown -"
 msgid "Maxdown: "
 msgstr "Maxdown: "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Maximální počet minut na skok %d!"
@@ -11981,6 +12024,9 @@ msgstr "MiniTV a PiP"
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV s OSD"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12625,6 +12671,9 @@ msgstr "Multimediální balíčky"
 
 msgid "Multiple service support"
 msgstr "Podpora dekódování více programů"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Více satelitů"
@@ -13510,6 +13559,9 @@ msgstr "Nedostatek místa na disku. Uvolněte prostor na disku a zkuste znovu. (
 
 msgid "Not enough free space for this swap file."
 msgstr "Pro tento odkládací soubor není dostatek volného místa."
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
+msgstr ""
 
 msgid "Not found"
 msgstr "Nenalezeno"
@@ -18072,8 +18124,8 @@ msgstr "Vyberte softcam z dostupného seznamu."
 msgid "Select a bouquet"
 msgstr "Vyberte přehled"
 
-msgid "Select a connected HDD or USB device for the picons."
-msgstr "Vyberte připojený pevný disk nebo USB zařízení pro picony."
+msgid "Select a connected disk or SD card for the picons."
+msgstr ""
 
 msgid "Select a debug log file to view:"
 msgstr "Vyberte soubor protokolu ladění, který chcete zobrazit:"
@@ -18733,6 +18785,9 @@ msgstr "Vyberte umístění, do kterého se má záznam uložit:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "Vyberte cílové umístění, kam budou nainstalovány soubory picon."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "Vyberte nejnižší frekvenci, na které mohou tato jádra CPU běžet. Tato frekvence se používá i v pohotovostním režimu."
@@ -21068,9 +21123,6 @@ msgstr "Jemný rock"
 msgid "Soft mount"
 msgstr "Jednoduché připojení"
 
-msgid "SoftCSA"
-msgstr "SoftCSA"
-
 msgid "SoftCSA Settings"
 msgstr "Nastavení SoftCSA"
 
@@ -22003,6 +22055,9 @@ msgstr "Nastavit přepínání"
 msgid "Switch movie and file information"
 msgstr "Přepínání informací o filmu a souboru"
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Vypněte televizor, aby vstup byl správný"
 
@@ -22741,17 +22796,17 @@ msgstr "Původní umístění je neznámé. Cíl vyberte pomocí tlačítka Pře
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "Panický kanál nebyl nalezen. Vyberte jej prosím znovu v Nastavení výběru kanálu."
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Cíl piconu musí být mimo existující adresář piconu."
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
-"Balíček picon se nepodařilo nainstalovat. Připojte pevný disk nebo USB zařízení a vyberte jej jako umístění instalace piconu v nastavení prohlížeče pluginů. Zkontrolujte, zda je zařízení připojeno a zda je na něj možné zapisovat.\n"
-"\n"
-"Vnitřní flash paměť umožňuje pouze malé balíčky s maximálně 1 000 soubory a 10 MiB, s dostatkem volného místa a zbývajících položek souborů."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22815,6 +22870,9 @@ msgstr "Kořenový podadresář v souboru STARTUP výrobce nelze bezpečně roz�
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
 msgstr "Běžící verze Enigmy2 nemůže bezpečně ukládat aktivní vyrovnávací paměť časového posunu."
+
+msgid "The running image slot could not be identified. Nothing was flashed."
+msgstr ""
 
 msgid "The running system's file system cannot be checked."
 msgstr "Souborový systém právě spuštěného systému nelze zkontrolovat."
@@ -23967,9 +24025,6 @@ msgstr "Zapnout kontrolku LED"
 msgid "Turn on the power LED"
 msgstr "Zapnout kontrolku LED napájení"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr "Zapněte nebo vypněte softwarové dekódování služeb CSA-ALT."
-
 msgid "Turning step size"
 msgstr "Krokování ladění"
 
@@ -24104,6 +24159,10 @@ msgstr "Ukrajina"
 
 msgid "Ukrainian"
 msgstr "Ukrajinština"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr "Nelze přistupovat k adresáři skriptů."
@@ -25733,6 +25792,9 @@ msgstr "Jestliže je povoleno, toto nastavení má větší váhu než 'Preferov
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Je-li povoleno, časový posun se po uplynutí vybraného času automaticky spustí na pozadí."
 
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+msgstr ""
+
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Je-li povoleno, nepoužité vyrovnávací paměti časového posunu se při změně služeb smažou. Když je zakázáno, jsou vyrovnávací paměti spravovány jako obvykle. Uchovávání dočasných vyrovnávacích pamětí nevytváří trvalé záznamy. Uložené nahrávky nejsou ovlivněny."
 
@@ -26949,6 +27011,24 @@ msgstr "ano (uchovat zdroje)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Select a connected HDD or USB device for the picons."
+#~ msgstr "Vyberte připojený pevný disk nebo USB zařízení pro picony."
+
+#~ msgid "SoftCSA"
+#~ msgstr "SoftCSA"
+
+#~ msgid ""
+#~ "The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
+#~ "\n"
+#~ "Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+#~ msgstr ""
+#~ "Balíček picon se nepodařilo nainstalovat. Připojte pevný disk nebo USB zařízení a vyberte jej jako umístění instalace piconu v nastavení prohlížeče pluginů. Zkontrolujte, zda je zařízení připojeno a zda je na něj možné zapisovat.\n"
+#~ "\n"
+#~ "Vnitřní flash paměť umožňuje pouze malé balíčky s maximálně 1 000 soubory a 10 MiB, s dostatkem volného místa a zbývajících položek souborů."
+
+#~ msgid "Turn the software descrambling of CSA-ALT services on or off."
+#~ msgstr "Zapněte nebo vypněte softwarové dekódování služeb CSA-ALT."
 
 #, python-format
 #~ msgid "%d minutes"
