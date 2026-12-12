@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 22:08+0000\n"
+"POT-Creation-Date: 2026-12-11 18:41+0000\n"
 "PO-Revision-Date: 2026-12-09 20:51+0000\n"
 "Last-Translator: Snoete <snoete@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/nl/>\n"
@@ -2752,6 +2752,9 @@ msgstr "Zwarte lijst"
 msgid "Blank screen"
 msgstr "Zwart beeldscherm"
 
+msgid "Blink the power LED while recording"
+msgstr ""
+
 msgid "Blinking REC"
 msgstr "Knipperen REC"
 
@@ -3617,6 +3620,10 @@ msgstr "Gewijzigd"
 
 msgid "Channel"
 msgstr "Zender"
+
+#, python-format
+msgid "Channel %d is not a valid channel!"
+msgstr ""
 
 msgid "Channel +/- button mode"
 msgstr "Zender +/- knop"
@@ -5094,6 +5101,9 @@ msgstr "Kon niet opnemen vanwege een ongeldige service %s"
 msgid "Could not save configuration file %s!"
 msgstr "Kon configuratiebestand %s niet opslaan!"
 
+msgid "Could not save the channel list. Check the free space in internal storage."
+msgstr ""
+
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
 "\n"
@@ -5336,6 +5346,10 @@ msgstr "Actuele CPU frequentie cores 0 en 1: %s MHz"
 msgid "Current CPU Frequency other cores: %s MHz"
 msgstr "Aktuele CPU frequentie van andere cores: %s MHz"
 
+#, python-format
+msgid "Current CPU frequency: %s MHz"
+msgstr ""
+
 msgid "Current CPU speed"
 msgstr "Actuele CPU-snelheid"
 
@@ -5378,6 +5392,9 @@ msgid "Current directory (%s)"
 msgstr "Huidige map (%s)"
 
 msgid "Current folder and subfolders"
+msgstr ""
+
+msgid "Current image (/)"
 msgstr ""
 
 msgid "Current installed"
@@ -5586,6 +5603,9 @@ msgstr ""
 "SCHAKEL UW APPARAAT NIET UIT TIJDENS HET UPDATEN!\n"
 "Nu updaten?"
 
+msgid "DTS Digital Surround (DTS Core)"
+msgstr ""
+
 msgid "DTS HD downmix"
 msgstr "DTS HD downmix"
 
@@ -5713,8 +5733,16 @@ msgid "Date/time input"
 msgstr "Tijd/datum invoer"
 
 #, python-format
+msgid "Date: %s   Author & Commit: %s"
+msgstr ""
+
+#, python-format
 msgid "Date: %s   Author: %s"
 msgstr "Datum: %s   Auteur: %s"
+
+#, python-format
+msgid "Date: %s   Author: %s   Commit by: %s"
+msgstr ""
 
 msgid "Day Date Month Year"
 msgstr "Dag Datum Maand Jaar"
@@ -7328,6 +7356,9 @@ msgstr "OpenTV EPG inschakelen"
 msgid "Enable Quad PiP"
 msgstr "Quad PiP inschakelen"
 
+msgid "Enable SoftCSA"
+msgstr ""
+
 msgid "Enable Swap at startup"
 msgstr "Activeer Swap tijdens opstarten"
 
@@ -7373,6 +7404,9 @@ msgstr "Auto-Share activeren"
 
 msgid "Enable autorefresh templates."
 msgstr "AutoRefresh sjablonen activeren."
+
+msgid "Enable blinking of the power LED during recordings."
+msgstr ""
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Toon tijdens stand-by een knipperend REC-symbool op het display (dit is niet alle ontvangers mogelijk) ."
@@ -9573,6 +9607,9 @@ msgstr "HDMI HDR Type"
 msgid "HDMI Recording Settings"
 msgstr "HDMI Opname"
 
+msgid "HDMI audio output"
+msgstr ""
+
 msgid "HDMI color depth"
 msgstr "HDMI kleurdiepte"
 
@@ -10658,6 +10695,9 @@ msgstr "Alleen interne HDD"
 
 msgid "Internal flash"
 msgstr "Intern geheugen"
+
+msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
+msgstr ""
 
 msgid "Internal flash only allows small picon packages."
 msgstr ""
@@ -11904,6 +11944,9 @@ msgstr "Maxdown -"
 msgid "Maxdown: "
 msgstr "Maxdown: "
 
+msgid "Maximum CPU frequency"
+msgstr ""
+
 #, python-format
 msgid "Maximum minutes to jump %d!"
 msgstr "Maximum minuten tot sprong %d!"
@@ -12079,6 +12122,9 @@ msgstr "MiniTV en PiP"
 
 msgid "MiniTV with OSD"
 msgstr "MiniTV met OSD"
+
+msgid "Minimum CPU frequency"
+msgstr ""
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12723,6 +12769,9 @@ msgstr "Multimedia pakketten"
 
 msgid "Multiple service support"
 msgstr "Geschikt voor meervoudig decoderen"
+
+msgid "Multiple transponders"
+msgstr ""
 
 msgid "Multisat"
 msgstr "Multisat. handmatig"
@@ -13608,6 +13657,9 @@ msgstr "Onvoldoende schijfruimte. Maak ruimte vrij en probeer het opnieuw (%d MB
 
 msgid "Not enough free space for this swap file."
 msgstr "Er is onvoldoende vrije ruimte beschikbaar voor dit swapbestand."
+
+msgid "Not enough free space to install the channel list. Please free up space and try again."
+msgstr ""
 
 msgid "Not found"
 msgstr "Niet gevonden"
@@ -18175,7 +18227,7 @@ msgstr "Kies een softcam uit de lijst."
 msgid "Select a bouquet"
 msgstr "Selecteer een favorietenlijst"
 
-msgid "Select a connected HDD or USB device for the picons."
+msgid "Select a connected disk or SD card for the picons."
 msgstr ""
 
 msgid "Select a debug log file to view:"
@@ -18842,6 +18894,9 @@ msgstr "Selecteer de locatie waar de opname moeten worden opgeslagen:"
 
 msgid "Select the location where the picon files will be installed."
 msgstr "De locatie voor de Picons opgeven."
+
+msgid "Select the lowest frequency these CPU cores may run at."
+msgstr ""
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "Selecteer de laagste frequentie waarop deze CPU-kernen mogen werken. Deze frequentie wordt ook gebruikt tijdens Stand-by."
@@ -21194,9 +21249,6 @@ msgstr "Soft Rock"
 msgid "Soft mount"
 msgstr "Soft mount"
 
-msgid "SoftCSA"
-msgstr ""
-
 msgid "SoftCSA Settings"
 msgstr "SoftCSA Instellingen"
 
@@ -22129,6 +22181,9 @@ msgstr "Wissel configuratie"
 msgid "Switch movie and file information"
 msgstr ""
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr ""
+
 msgid "Switch off the TV to correct input"
 msgstr "Schakel de TV uit en naar de juiste ingang"
 
@@ -22867,13 +22922,16 @@ msgstr ""
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "De paniekzender is niet gevonden. Selecteer deze opnieuw in de instellingen voor de zenderlijst instellingen."
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr ""
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
 
 #, python-format
@@ -22940,6 +22998,9 @@ msgstr "De root subdirectory in het STARTUP-bestand van de fabrikant kan niet ve
 
 msgid "The running Enigma2 version cannot safely save an active time shift buffer."
 msgstr "Deze Enigma2-versie kan de actieve time shift buffer niet veilig opslaan."
+
+msgid "The running image slot could not be identified. Nothing was flashed."
+msgstr ""
 
 msgid "The running system's file system cannot be checked."
 msgstr "Het bestandssysteem van het draaiende systeem kan niet worden gecontroleerd."
@@ -24129,9 +24190,6 @@ msgstr "Schakel de controle LED in"
 msgid "Turn on the power LED"
 msgstr "Schakel de power LED in"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr ""
-
 msgid "Turning step size"
 msgstr "Draai stapgrootte"
 
@@ -24266,6 +24324,10 @@ msgstr "Oekraïne"
 
 msgid "Ukrainian"
 msgstr "Oekraïens"
+
+#, python-format
+msgid "Unable to access '%s'."
+msgstr ""
 
 msgid "Unable to access the script directory."
 msgstr ""
@@ -25901,6 +25963,9 @@ msgstr "Indien geactiveerd, dan wordt er voorkeur gegeven aan deze optie boven d
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Wanneer ingeschakeld, start Timeshift na de gekozen tijd automatisch op de achtergrond."
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Wanneer ingeschakeld, worden ongebruikte Timeshift buffers verwijderd bij het wisselen van zender. Wanneer deze functie is uitgeschakeld, worden de buffers op de normale manier beheerd. Door het bewaren van tijdelijke buffers worden geen permanente opnames gecreëerd. Opgeslagen opnames blijven bewaard."
