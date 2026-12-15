@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2 Official Greek Translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
-"PO-Revision-Date: 2026-12-05 09:42+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
+"PO-Revision-Date: 2026-12-14 13:45+0000\n"
 "Last-Translator: MCelliotG <mcelliotg@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/el/>\n"
 "Language: el\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 msgid ""
@@ -353,6 +353,10 @@ msgstr "%d από %d κανάλια περιείχαν ένα μπουκέτο D
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d από %d πηγές ολοκληρώθηκαν"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr "%d of %d επιλεγμένες ταινίες βρίσκονται σε εγγραφή."
 
 #, python-format
 msgid "%d package found."
@@ -985,6 +989,12 @@ msgstr "Μία ολοκληρωμένη εργασία θέλει να θέσε�
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Μία ολοκληρωμένη εργασία θέλει να τερματίσει τον %s %s σας. Να γίνει τώρα;"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr "Ένα σήμα ελέγχου λήφθηκε πολύ αργά, η αναπαραγωγή δεν μπορεί να καθυστερήσει περισσότερο"
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr "Ένα σήμα ελέγχου λήφθηκε πολύ αργά, η αναπαραγωγή καθυστερεί τώρα περισσότερο"
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1658,9 +1668,6 @@ msgstr "Ηλικιακό όριο"
 
 msgid "Aggregate data only"
 msgstr "Συγκέντρωση δεδομένων μόνο"
-
-msgid "Aggressive"
-msgstr "Επιθετικός"
 
 msgid "Akan"
 msgstr "Ακάν"
@@ -2493,8 +2500,8 @@ msgstr "Εναλλαγή Μπλε: Μπλε σύντομο/Μπλε παρατε
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "Πίσω"
+msgid "Back / Clear movie selection"
+msgstr "Πίσω/καθαρισμός επιλογής ταινιών"
 
 msgid "Back USB"
 msgstr "Πίσω USB"
@@ -2743,7 +2750,7 @@ msgid "Blank screen"
 msgstr "Κενή οθόνη"
 
 msgid "Blink the power LED while recording"
-msgstr ""
+msgstr "Να αναβοσβήνει το LED ισχύος κατά την εγγραφή"
 
 msgid "Blinking REC"
 msgstr "Αναβοσβηνόμενο Σύμβολο REC"
@@ -3189,6 +3196,9 @@ msgstr "Ταχύτητα/πυρήνες CPU"
 msgid "CPU temperature"
 msgstr "Θερμοκρασία CPU"
 
+msgid "CW delay compensation"
+msgstr "Αντιστάθμιση καθυστέρησης CW"
+
 msgid "CaID: "
 msgstr "CaID: "
 
@@ -3613,7 +3623,7 @@ msgstr "Κανάλι"
 
 #, python-format
 msgid "Channel %d is not a valid channel!"
-msgstr ""
+msgstr "Το κανάλι %d δεν είναι έγκυρο κανάλι!"
 
 msgid "Channel +/- button mode"
 msgstr "Λειτουργία πλήκτρου Channel +/-"
@@ -4255,6 +4265,9 @@ msgstr "Τα συνοδευτικά αρχεία μοιράζονται από �
 
 msgid "Compatibility And Emulation"
 msgstr "Συμβατότητα και προσομοίωση"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr "Αντιστάθμιση για κλειδιά αποκρυπτοποίησης (CW) που λαμβάνονται πολύ αργά με καθυστέρηση της αναπαραγωγής. Το 'Αυτόματο' ξεκινάει ένα δέκατο του δευτερολέπτου και αυξάνει την καθυστέρηση όταν ένα κλειδί λήφθηκε πολύ αργά, έως πέντε δευτερόλεπτα. Μία σταθερή τιμή καθυστερεί κάθε αλλαγή καναλιού έως τόσο αντ' αυτού. Εφαρμόζεται κατά την επόμενη αλλαγή καναλιού."
 
 msgid "Compiled by"
 msgstr "Συντέθηκε από"
@@ -4993,7 +5006,7 @@ msgid "Could not save configuration file %s!"
 msgstr "Αδυναμία αποθήκευσης του αρχείου ρυθμίσεων %s!"
 
 msgid "Could not save the channel list. Check the free space in internal storage."
-msgstr ""
+msgstr "Αδυναμία αποθήκευσης της λίστας καναλιών. Ελέγξτε τον ελεύθερο χώρο στον εσωτερικό χώρο αποθήκευσης."
 
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
@@ -5239,7 +5252,7 @@ msgstr "Τρέχουσα συχνότητα CPU άλλοι πυρήνες: %s MH
 
 #, python-format
 msgid "Current CPU frequency: %s MHz"
-msgstr ""
+msgstr "Τρέχουσα συχνότητα CPU: %s MHz"
 
 msgid "Current CPU speed"
 msgstr "Τρέχουσα ταχύτητα CPU"
@@ -5286,7 +5299,7 @@ msgid "Current folder and subfolders"
 msgstr "Τρέχον φάκελος και υποφάκελοι"
 
 msgid "Current image (/)"
-msgstr ""
+msgstr "Τρέχον image (/)"
 
 msgid "Current installed"
 msgstr "Τρέχον εγκατεστημένο"
@@ -5495,7 +5508,7 @@ msgstr ""
 "Να γίνει ενημέρωση τώρα;"
 
 msgid "DTS Digital Surround (DTS Core)"
-msgstr ""
+msgstr "DTS ψηφιακός περιφερικός (DTS Core)"
 
 msgid "DTS HD downmix"
 msgstr "Αποκωδικοποίηση και μίξη DTS HD"
@@ -5625,7 +5638,7 @@ msgstr "Εισαγωγή ημερομηνίας/ώρας"
 
 #, python-format
 msgid "Date: %s   Author & Commit: %s"
-msgstr ""
+msgstr "Ημερομηνία: %s   Δημιουργός & υποβολή: %s"
 
 #, python-format
 msgid "Date: %s   Author: %s"
@@ -5633,7 +5646,7 @@ msgstr "Ημερομηνία: %s   Δημιουργός: %s"
 
 #, python-format
 msgid "Date: %s   Author: %s   Commit by: %s"
-msgstr ""
+msgstr "Ημερομηνία: %s   Δημιουργός: %s   Υποβολή από: %s"
 
 msgid "Day Date Month Year"
 msgstr "Ημέρα Ημερομηνία Μήνας Έτος"
@@ -5693,14 +5706,8 @@ msgstr "Καταγραφές αποσφαλμάτωσης"
 msgid "Debug log time format *"
 msgstr "Μορφή ώρας καταγραφής αποσφαλμάτωσης *"
 
-msgid "Decoder release strategy"
-msgstr "Στρατηγική έκδοσης αποκωδικοποιητή"
-
 msgid "Decoder start delay"
 msgstr "Εκκίνηση καθυστέρησης του αποκωδικοποιητή"
-
-msgid "Decoder start timeout"
-msgstr "Εκκίνηση χρόνου λήξης του αποκωδικοποιητή"
 
 msgid "Decryption & Parental Control"
 msgstr "Αποκωδικοποίηση & γονικός έλεγχος"
@@ -6011,6 +6018,9 @@ msgstr "Διαγραφή αρχείου καταγραφής"
 
 msgid "Delete only highlighted file"
 msgstr "Διαγραφή μόνο του επισημασμένου αρχείου"
+
+msgid "Delete only movies not being recorded"
+msgstr "Διαγραφή μόνο των ταινιών που δεν βρίσκονται σε κατάσταση εγγραφής"
 
 msgid "Delete play list entry"
 msgstr "Διαγραφή στοιχείου λίστας αναπαραγωγής"
@@ -7237,9 +7247,6 @@ msgstr "Ενεργοποίηση OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Ενεργοποίηση τετραπλού PiP"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 msgid "Enable Swap at startup"
 msgstr "Ενεργοποίηση Swap στην εκκίνηση"
 
@@ -7287,7 +7294,7 @@ msgid "Enable autorefresh templates."
 msgstr "Ενεργοποίηση προτύπων αυτόματης ανανέωσης."
 
 msgid "Enable blinking of the power LED during recordings."
-msgstr ""
+msgstr "Ενεργοποίηση αναβοσβησίματος του LED ισχύος κατά τις εγγραφές."
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "Ενεργοποίηση αναβοσβηνόμενου συμβόλου στην οθόνη LCD κατά την αναμονή."
@@ -8199,6 +8206,9 @@ msgstr "Έξοδος από το File Commander"
 
 msgid "Exit Movie Selection"
 msgstr "Έξοδος από τη λίστα ταινιών"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr "Έξοδος από την επιλογή ταινιών/καθαρισμός επιλογής ταινιών"
 
 msgid "Exit Quad Channel Selection"
 msgstr "Έξοδος από την επιλογή τετραπλού καναλιού"
@@ -9474,7 +9484,7 @@ msgid "HDMI Recording Settings"
 msgstr "Ρυθμίσεις εγγραφής HDMI"
 
 msgid "HDMI audio output"
-msgstr ""
+msgstr "Έξοδος ήχου HDMI"
 
 msgid "HDMI color depth"
 msgstr "Βάθος χρώματος HDMI"
@@ -9853,9 +9863,6 @@ msgstr "Ώρες Λεπτά"
 
 msgid "Hours Minutes Seconds"
 msgstr "Ώρες Λεπτά Δευτερόλεπτα"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Ο τρόπος αποδέσμευσης του αποκωδικοποιητή υλικού κατά την αλλαγή σε αποκρυπτοποίηση μέσω λογισμικού. Ο 'Γρήγορος' αποδεσμεύει άμεσα (γρηγορότερο ζάπινγκ). Ο 'Κανονικός' εκτελεί πρώτα καθαρό τερματισμό (πιο σταθερό για κάποιους δέκτες). Ο 'Επιθετικός' εκτελεί πλήρη μηδενισμό της αποκρυπτοποίησης πρώτα μεταξύ των κωδικοποιημένων καναλιών."
 
 msgid "Http(s) stream start delay"
 msgstr "Έναρξη καθυστέρησης ροής http(s)"
@@ -10556,7 +10563,7 @@ msgid "Internal flash"
 msgstr "Εσωτερική flash"
 
 msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
-msgstr ""
+msgstr "Η εσωτερική flash επιτρέπει έως 8000 αρχεία και 10 MiB ανά πακέτο λογότυπων. Επιλέξτε έναν δίσκο ή μία κάρτα SD στις ρυθμίσεις πλοηγού προσθέτων για μεγαλύτερα πακέτα."
 
 msgid "Internal flash only allows small picon packages."
 msgstr "Η εσωτερική flash επιτρέπει μόνο μικρά πακέτα λογότυπων."
@@ -11804,7 +11811,7 @@ msgid "Maxdown: "
 msgstr "Maxdown: "
 
 msgid "Maximum CPU frequency"
-msgstr ""
+msgstr "Μέγιστη συχνότητα CPU"
 
 #, python-format
 msgid "Maximum minutes to jump %d!"
@@ -11818,9 +11825,6 @@ msgstr "Μέγιστος αριθμός ημερών στο EPG"
 
 msgid "Maximum space used (MB)"
 msgstr "Μέγιστος χώρος σε χρήση (MB)"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Μέγιστος χρόνος αναμονής του πρώτου κλειδιού αποκρυπτογράφησης (CW) πριν την εκκίνηση του αποκωδικοποιητή. Το 'Ανενεργό' εκκινεί τον αποκωδικοποιητή άμεσα χωρίς αναμονή."
 
 msgid "Mayotte"
 msgstr "Μαγιότ"
@@ -11983,7 +11987,7 @@ msgid "MiniTV with OSD"
 msgstr "MiniTV με OSD"
 
 msgid "Minimum CPU frequency"
-msgstr ""
+msgstr "Ελάχιστη συχνότητα CPU"
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12630,7 +12634,7 @@ msgid "Multiple service support"
 msgstr "Υποστήριξη πολλαπλών υπηρεσιών"
 
 msgid "Multiple transponders"
-msgstr ""
+msgstr "Πολλαπλοί αναμεταδότες"
 
 msgid "Multisat"
 msgstr "Πολλοί δορυφόροι"
@@ -13518,7 +13522,7 @@ msgid "Not enough free space for this swap file."
 msgstr "Μη αρκετός ελεύθερος χώρος για αυτό το αρχείο swap."
 
 msgid "Not enough free space to install the channel list. Please free up space and try again."
-msgstr ""
+msgstr "Δεν υπάρχει αρκετός ελεύθερος χώρος για εγκατάσταση της λίστας καναλιών. Ελευθερώστε χώρο και προσπαθήστε ξανά."
 
 msgid "Not found"
 msgstr "Δεν βρέθηκε"
@@ -13994,6 +13998,9 @@ msgstr "Άνοιγμα του μενού ταξινόμησης αρχείων"
 
 msgid "Open selected movie or series"
 msgstr "Άνοιγμα επιλεγμένης ταινίας ή σειράς"
+
+msgid "Open selected movie or series / Mark or unmark movie"
+msgstr "Άνοιγμα επιλεγμένης ταινίας ή σειράς/Σημείωση ή αποσημείωση ταινίας"
 
 msgid "Open service list and select next service"
 msgstr "Άνοιγμα λίστας υπηρεσιών και επιλογή του επόμενου καναλιού"
@@ -18077,7 +18084,7 @@ msgid "Select a bouquet"
 msgstr "Επιλογή μπουκέτου"
 
 msgid "Select a connected disk or SD card for the picons."
-msgstr ""
+msgstr "Επιλογή ενός συνδεδεμένου δίσκου η κάρτας SD για τα λογότυπα."
 
 msgid "Select a debug log file to view:"
 msgstr "Επιλογή ενός αρχείου καταγραφής αποσφαλμάτωσης για προβολή:"
@@ -18286,9 +18293,6 @@ msgstr "Επιλέξτε το πόσο γρήγορα θα κινείται το
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Επιλέξτε πώς τα βέλη ('ΕΠΑΝΩ', 'ΚΑΤΩ', 'ΑΡΙΣΤΕΡΑ', και 'ΔΕΞΙΑ') θα συμπεριφέρονται κατά τη διάρκεια της αναζήτησης."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Επιλέξτε τον τρόπο επεξεργασίας της αποκρυπτογραφημένης ροής δεδομένων. Το 'Αυτόματο' κάνει χρήση ασύγχρονων εγγραφών (χαμηλότερη κατανάλωση CPU) με αυτόματη εναλλαγή σε σύγχρονες αν δεν υποστηρίζεται το kernel AIO. Το 'Σύγχρονο' εξαναγκάζει την εγγραφή των μπλοκ (σταθερό και πιο συμβατό)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Επιλέξτε πώς θα συμπεριφέρονται τα αριθμητικά πλήκτρα κατά την αναζήτηση."
 
@@ -18373,8 +18377,8 @@ msgstr "Επιλογή της τελευταίας υπηρεσίας πλοήγ
 msgid "Select maintenance candidates"
 msgstr "Επιλογή υποψηφίων συντήρησης"
 
-msgid "Select movie"
-msgstr "Επιλογή ταινίας"
+msgid "Select movie / Mark or unmark movie"
+msgstr "Επιλογή ταινίας/Σημείωση ή αποσημείωση ταινίας"
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Επιλογή πληροφοριών ταινίας ή καλλιτεχνικής αφίσας για την οθόνη πρόσοψης του δέκτη. Οι μικρές οθόνες απεικονίζουν διάταξη κειμένου."
@@ -18739,7 +18743,7 @@ msgid "Select the location where the picon files will be installed."
 msgstr "Επιλογή φακέλου προορισμού εγκατάστασης των λογότυπων."
 
 msgid "Select the lowest frequency these CPU cores may run at."
-msgstr ""
+msgstr "Επιλογή της χαμηλότερης συχνότητας με την οποία μπορούν να λειτουργήσουν αυτοί οι πυρήνες CPU."
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "Επιλέξτε τη χαμηλότερη συχνότητα στην οποία μπορούν να λειτουργήσουν αυτές οι CPU. Αυτή η συχνότητα μπορεί επίσης να χρησιμοποιηθεί κατά την αναμονή."
@@ -19918,6 +19922,9 @@ msgstr "Εμφάνιση πληροφοριών CCcam"
 msgid "Show CI messages"
 msgstr "Εμφάνιση μηνυμάτων CI"
 
+msgid "Show CW notifications"
+msgstr "Εμφάνιση ειδοποιήσεων CW"
+
 msgid "Show Capabilities"
 msgstr "Εμφάνιση δυνατοτήτων"
 
@@ -20636,6 +20643,9 @@ msgstr "Εμφανίζει τον πλοηγό προσθέτων. Εδώ μπο
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Εμφανίζει έναν κωδικό QR για να ανοίξει το online εγχειρίδιο στο κινητό ή στο PC σας"
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
+msgstr "Εμφανίζει ένα σύντομο μήνυμα στην οθόνη όταν ένα κλειδί αποκρυπτογράφησης (CW) λαμβάνεται πολύ αργά ή δεν ανοίγει το κανάλι. Οι πληροφορίες γράφονται πάντα στο αρχείο καταγραφής."
 
 msgid "Shows available plugins. Here you can download and install them"
 msgstr "Εμφανίζει τα διαθέσιμα πρόσθετα. Εδώ μπορείτε να τα κάνετε λήψη και εγκατάσταση"
@@ -21452,6 +21462,9 @@ msgstr "Εκκίνηση αποκωδικοποίησης εκτός σύνδε�
 msgid "Start or Stop service"
 msgstr "Εκκίνηση ή διακοπή υπηρεσίας"
 
+msgid "Start or end multi selection"
+msgstr "Έναρξη ή τέλος πολλαπλής επιλογής"
+
 msgid "Start or stop the selected swap"
 msgstr "Εκκίνηση ή διακοπή του επιλεγμένου swap"
 
@@ -22004,7 +22017,7 @@ msgid "Switch movie and file information"
 msgstr "Εναλλαγή πληροφοριών ταινίας και αρχείου"
 
 msgid "Switch off HDMI sound when listening through an optical receiver."
-msgstr ""
+msgstr "Απενεργοποίηση του ήχου HDMI κατά την ακρόαση μέσω ενός οπτικού δέκτη."
 
 msgid "Switch off the TV to correct input"
 msgstr "Αλλαγή της TV στη σωστή είσοδο"
@@ -22092,9 +22105,6 @@ msgstr "Συγχρονισμός ώρας με χρήση"
 
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Συγχρονισμός ώρας συστήματος με χρήση του αναμεταδότη ή του διαδικτύου."
-
-msgid "Synchronous"
-msgstr "Σύγχρονο"
 
 msgid "Syrian Arab Republic"
 msgstr "Συριακή Αραβική Δημοκρατία"
@@ -22610,6 +22620,9 @@ msgstr "Η πλήρης ταινία βρίσκεται στον προορισ�
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
 msgstr "Δεν ήταν δυνατή η ασφαλής αναγνώριση της συνεχιζόμενης εγγραφής. Και οι δύο εγγραφές έχουν διατηρηθεί και δεν θα γίνει συγχώνευσή τους."
 
+msgid "The control word received does not open this channel"
+msgstr "Το κλειδί ελέγχου που έχει ληφθεί δεν ανοίγει αυτό το κανάλι"
+
 msgid "The current time shift buffer is no longer available."
 msgstr "Το τρέχον αρχείο προφόρτωσης της χρονομετατόπισης δεν είναι πλέον διαθέσιμο."
 
@@ -22745,16 +22758,16 @@ msgid "The panic channel was not found. Please select it again in Channel Select
 msgstr "Δεν βρέθηκε κανάλι πανικού. Παρακαλώ επιλέξτε το πάλι στις ρυθμίσεις επιλογής καναλιών."
 
 msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
-msgstr ""
+msgstr "Ο προορισμός των λογότυπων έχει πολύ λίγες ελεύθερες καταχωρήσεις αρχείων (inodes). Επιλέξτε ένα μικρότερο πακέτο ή μία άλλη συσκευή αποθήκευσης."
 
 msgid "The picon destination is read-only or does not have enough free space."
-msgstr ""
+msgstr "Ο προορισμός των λογότυπων είναι μόνο για ανάγνωση ή δεν έχει αρκετό ελεύθερο χώρο."
 
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Ο προορισμός των λογότυπων πρέπει να είναι έξω από έναν υπάρχοντα φάκελο λογότυπων."
 
 msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
-msgstr ""
+msgstr "Αδυναμία εγκατάστασης του πακέτου λογότυπων. Ελέγξτε την τοποθεσία εγκατάστασης, τον ελεύθερο χώρο και τις διαθέσιμες καταχωρήσεις αρχείων (inodes) στο image και τον προορισμό."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22820,7 +22833,7 @@ msgid "The running Enigma2 version cannot safely save an active time shift buffe
 msgstr "Η τρέχουσα έκδοση Enigma2 δεν δύναται να αποθηκεύσει με ασφάλεια ένα ενεργό αρχείο προφόρτωσης χρονομετατόπισης."
 
 msgid "The running image slot could not be identified. Nothing was flashed."
-msgstr ""
+msgstr "Η τρέχουσα θέση image δεν αναγνωρίστηκε. Δεν έγινε φλασάρισμα."
 
 msgid "The running system's file system cannot be checked."
 msgstr "Το σύστημα αρχείων που εκτελείται δεν δύναται να ελεγχθεί."
@@ -24109,7 +24122,7 @@ msgstr "Ουκρανικά"
 
 #, python-format
 msgid "Unable to access '%s'."
-msgstr ""
+msgstr "Αδυναμία πρόσβασης στο '%s'."
 
 msgid "Unable to access the script directory."
 msgstr "Αδυναμία πρόσβασης στον φάκελο σεναρίου ενεργειών."
@@ -25315,6 +25328,9 @@ msgstr "Αναμονή για διεύθυνση IP..."
 msgid "Waiting for partition"
 msgstr "Αναμονή για κατάτμηση"
 
+msgid "Waiting for recording to stop..."
+msgstr "Αναμονή διακοπής εγγραφής..."
+
 msgid "Wake from Shutdown allowed"
 msgstr "Επιτρέπεται η αφύπνιση από τη βαθιά αναμονή"
 
@@ -25738,9 +25754,6 @@ msgstr "Όταν είναι ενεργό, αυτή η ρύθμιση έχει π
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Όταν είναι ενεργό, η χρονομετατόπιση θα ξεκινάει αυτόματα στο παρασκήνιο μετά από τον επιλεγμένο χρόνο."
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
-msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Όταν είναι ενεργό, τα αχρησιμοποίητα αρχεία προφόρτωσης των χρονομετατοπίσεων θα διαγράφονται κατά την αλλαγή υπηρεσιών. Όταν είναι ανενεργό, θα γίνεται κανονικά η διαχείριση των προφορτώσεων. Η διατήρηση των προσωρινών προφορτώσεων δεν δημιουργούν μόνιμες εγγραφές. Οι αποθηκευμένες εγγραφές δεν επηρεάζονται."
@@ -26957,6 +26970,33 @@ msgstr "ναι (διατήρηση των feeds)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Επιθετικός"
+
+#~ msgid "Back"
+#~ msgstr "Πίσω"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Στρατηγική έκδοσης αποκωδικοποιητή"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Εκκίνηση χρόνου λήξης του αποκωδικοποιητή"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Ο τρόπος αποδέσμευσης του αποκωδικοποιητή υλικού κατά την αλλαγή σε αποκρυπτοποίηση μέσω λογισμικού. Ο 'Γρήγορος' αποδεσμεύει άμεσα (γρηγορότερο ζάπινγκ). Ο 'Κανονικός' εκτελεί πρώτα καθαρό τερματισμό (πιο σταθερό για κάποιους δέκτες). Ο 'Επιθετικός' εκτελεί πλήρη μηδενισμό της αποκρυπτοποίησης πρώτα μεταξύ των κωδικοποιημένων καναλιών."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Μέγιστος χρόνος αναμονής του πρώτου κλειδιού αποκρυπτογράφησης (CW) πριν την εκκίνηση του αποκωδικοποιητή. Το 'Ανενεργό' εκκινεί τον αποκωδικοποιητή άμεσα χωρίς αναμονή."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Επιλέξτε τον τρόπο επεξεργασίας της αποκρυπτογραφημένης ροής δεδομένων. Το 'Αυτόματο' κάνει χρήση ασύγχρονων εγγραφών (χαμηλότερη κατανάλωση CPU) με αυτόματη εναλλαγή σε σύγχρονες αν δεν υποστηρίζεται το kernel AIO. Το 'Σύγχρονο' εξαναγκάζει την εγγραφή των μπλοκ (σταθερό και πιο συμβατό)."
+
+#~ msgid "Select movie"
+#~ msgstr "Επιλογή ταινίας"
+
+#~ msgid "Synchronous"
+#~ msgstr "Σύγχρονο"
 
 #~ msgid "Select a connected HDD or USB device for the picons."
 #~ msgstr "Επιλογή μίας συνδεδεμένης συσκευής HDD ή USB για τα λογότυπα."

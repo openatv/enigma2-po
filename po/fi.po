@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
-"PO-Revision-Date: 2026-12-09 20:51+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
+"PO-Revision-Date: 2026-12-15 21:59+0000\n"
 "Last-Translator: tomppaa <tomzza@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/fi/>\n"
 "Language: fi\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.2.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid ""
 "\n"
@@ -347,6 +347,10 @@ msgstr "%d / %d kanavasta sisälsi DAB+ kanavanipun"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d / %d syötteestä valmiina"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr "%d valituista ohjelmasta nauhoitetaan."
 
 #, python-format
 msgid "%d package found."
@@ -979,6 +983,12 @@ msgstr "Suoritettu tehtävä haluaa asettaa %s %s valmiustilaan. Tehdäänkö se
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Suoritettu tehtävä haluaa sammuttaa %s %s. Sammutetaanko nyt?"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr "Kontrolli sana tuli liian myöhään, toistoa ei voi viivästyttää"
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr "Kontrolli sana tuli liian myöhään, toistoa ei voi viivästyttää"
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1664,9 +1674,6 @@ msgstr "Ikäraja"
 
 msgid "Aggregate data only"
 msgstr "Aggregoituja tietoja vain"
-
-msgid "Aggressive"
-msgstr "Aggressiivinen"
 
 msgid "Akan"
 msgstr "Akan"
@@ -2499,8 +2506,8 @@ msgstr "Näppäimen Sininen Lyhyt/Pitkä"
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "Takaisin"
+msgid "Back / Clear movie selection"
+msgstr "Takaisin / Selkeä elokuva valinta"
 
 msgid "Back USB"
 msgstr "Taka usb"
@@ -2749,7 +2756,7 @@ msgid "Blank screen"
 msgstr "Musta ruutu"
 
 msgid "Blink the power LED while recording"
-msgstr ""
+msgstr "Vilkkuva LED nauhoituksessa"
 
 msgid "Blinking REC"
 msgstr "Vilkkuva REC symboli"
@@ -3195,6 +3202,9 @@ msgstr "CPU nopeus/ydintä"
 msgid "CPU temperature"
 msgstr "CPU lämpötila"
 
+msgid "CW delay compensation"
+msgstr "CW viivästyttää"
+
 msgid "CaID: "
 msgstr "CaID: "
 
@@ -3211,7 +3221,7 @@ msgid "Cable input"
 msgstr "Kaapelitulo"
 
 msgid "Cache file lists"
-msgstr ""
+msgstr "Tallenna tiedostolistat välimuistiin"
 
 msgid "Cache thumbnails"
 msgstr "Tallenna esikatselukuvat välimuistiin"
@@ -3220,7 +3230,7 @@ msgid "Cached"
 msgstr "Välimuistissa"
 
 msgid "Cached folder · refresh from the menu"
-msgstr ""
+msgstr "Välimuistissa oleva kansio päivitä valikosta"
 
 msgid "Calculate"
 msgstr "Laske"
@@ -3460,7 +3470,7 @@ msgid "Cancelled upon user request"
 msgstr "Käyttäjä peruutti tehtävän"
 
 msgid "Cannot create a trashcan on this mounted filesystem. No files were deleted."
-msgstr ""
+msgstr "Roskakoria ei voi luoda tälle liitetylle tiedostojärjestelmälle. Tiedostoja ei poistettu."
 
 msgid "Cannot delete file"
 msgstr "Tiedostoa ei voi poistaa"
@@ -3474,10 +3484,10 @@ msgid "Cannot find any signal ..., aborting!"
 msgstr "Signaalia ei löydy... keskeytetään!"
 
 msgid "Capacity unit range"
-msgstr ""
+msgstr "Kapasiteettiyksikköjen alue"
 
 msgid "Capacity units (CU)"
-msgstr ""
+msgstr "Kapasiteettiyksiköt (CU)"
 
 msgid "Cape Verde"
 msgstr "Cape Verde"
@@ -3517,7 +3527,7 @@ msgid "Case sensitive"
 msgstr "Haun tarkkuus"
 
 msgid "Cast"
-msgstr ""
+msgstr "Näyttelijät"
 
 msgid "Catalan / Valencian"
 msgstr "Catalan / Valencian"
@@ -3595,13 +3605,13 @@ msgid "Change repeat and delay settings?"
 msgstr "Muuta toiston ja viiveen asetuksia?"
 
 msgid "Change search"
-msgstr ""
+msgstr "Muuta hakua"
 
 msgid "Change skin"
 msgstr "Vaihda teema"
 
 msgid "Change slots"
-msgstr ""
+msgstr "Muuta paikkoja"
 
 msgid "Change step size"
 msgstr "Muuta askelkokoa"
@@ -3620,7 +3630,7 @@ msgstr "Kanava"
 
 #, python-format
 msgid "Channel %d is not a valid channel!"
-msgstr ""
+msgstr "Kanava %d ei ole kelvollinen kanava!"
 
 msgid "Channel +/- button mode"
 msgstr "Kanavanäppäimien (+/-) toiminto"
@@ -3689,7 +3699,7 @@ msgid "Channel down"
 msgstr "Kanava alas"
 
 msgid "Channel layout"
-msgstr ""
+msgstr "Kanava järjestely"
 
 msgid "Channel list cursor behavior"
 msgstr "Kursorin toiminta kanavalistassa"
@@ -4262,6 +4272,9 @@ msgstr ""
 
 msgid "Compatibility And Emulation"
 msgstr "Yhteensopivuus ja Emulaatio"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr ""
 
 msgid "Compiled by"
 msgstr "Tehnyt"
@@ -5698,14 +5711,8 @@ msgstr "Vianselvityslokit"
 msgid "Debug log time format *"
 msgstr "Vianmäärityslokin aikamuoto *"
 
-msgid "Decoder release strategy"
-msgstr "Dekooderin julkaisu strategia"
-
 msgid "Decoder start delay"
 msgstr "Dekooderin käynnistysviive"
-
-msgid "Decoder start timeout"
-msgstr "Dekooderin käynnistysaikakatkaisu"
 
 msgid "Decryption & Parental Control"
 msgstr "Salauksen purku & Lapsilukko"
@@ -6016,6 +6023,9 @@ msgstr "Poista loki"
 
 msgid "Delete only highlighted file"
 msgstr "Poista vain korostettu tiedosto"
+
+msgid "Delete only movies not being recorded"
+msgstr ""
 
 msgid "Delete play list entry"
 msgstr "Poista soittolistan valittu kohde"
@@ -7240,9 +7250,6 @@ msgstr "Ota käyttöön OpenTV ohjelmaopas"
 msgid "Enable Quad PiP"
 msgstr "Aktivoi 4 Kanavan PIP"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 msgid "Enable Swap at startup"
 msgstr "Aktivoi swap käynnistettäessä"
 
@@ -8202,6 +8209,9 @@ msgstr "Poistu tiedosto hallinnasta"
 
 msgid "Exit Movie Selection"
 msgstr "Poistu tallenneluettelosta"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr ""
 
 msgid "Exit Quad Channel Selection"
 msgstr "Poistu neljän kanavan valinnasta"
@@ -9856,9 +9866,6 @@ msgstr "Tunnit Minuutit"
 
 msgid "Hours Minutes Seconds"
 msgstr "Tunnit Minuutit Sekunnit"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Määrittää, miten laitteiston dekooderi vapautetaan siirryttäessä ohjelmalliseen salauksen purkuun. 'Nopea' vapauttaa sen heti (nopeampi kanavanvaihto). 'Normaali' tekee ensin hallitun sulkemisen (vakavampi ja vakaampi joillakin laitteilla). 'Aggressiivinen' suorittaa täyden salauksenpurkuyksikön nollauksen salattujen kanavien välillä."
 
 msgid "Http(s) stream start delay"
 msgstr "Http/https streamin käynnistysviive"
@@ -11826,9 +11833,6 @@ msgstr "Ohjelmaoppaassa päiviä enintään"
 
 msgid "Maximum space used (MB)"
 msgstr "Käytä levytilaa lokeille enintään (MB):"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Enimmäisaika on odottamassa ensimmäistä descrambling avainta (CW) ennen dekooderin aloittamista. \"Disabled\" alkaa heti odottamatta."
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14009,6 +14013,9 @@ msgid "Open file sort menu"
 msgstr "Avaa tiedostojen lajittelu valikko"
 
 msgid "Open selected movie or series"
+msgstr ""
+
+msgid "Open selected movie or series / Mark or unmark movie"
 msgstr ""
 
 msgid "Open service list and select next service"
@@ -18310,9 +18317,6 @@ msgstr "Valitse kuinka nopeasti antennin pitäisi liikkua satelliittien välill�
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Valitse, miten nuolipainikkeet ('YLÖS', 'ALAS', 'VASEN' ja 'OIKEA') toimivat haun aikana."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Valitse, miten purettu tietovirta käsitellään. Automaattinen käyttää asynkronisia kirjoituksia (pienempi prosessorikuorma) ja vaihtaa automaattisesti synkronisiin, jos kernelin AIO ei ole tuettu. Synkroninen pakottaa estävät kirjoitukset (vakaa, yhteensopivin useimmilla laitteilla)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Valitse, miten numero näppäimet toimivat haun aikana."
 
@@ -18399,8 +18403,8 @@ msgstr ""
 msgid "Select maintenance candidates"
 msgstr ""
 
-msgid "Select movie"
-msgstr "Valitse tallenne"
+msgid "Select movie / Mark or unmark movie"
+msgstr ""
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr ""
@@ -19946,6 +19950,9 @@ msgstr "Näytä CCcam tiedot"
 msgid "Show CI messages"
 msgstr "Näytä CI-viestit"
 
+msgid "Show CW notifications"
+msgstr ""
+
 msgid "Show Capabilities"
 msgstr "Näytä ominaisuudet"
 
@@ -20663,6 +20670,9 @@ msgid "Shows Plugins Browser. Here you can setup installed Plugin"
 msgstr "Täältä voit selata asennettuja lisäosia"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
+msgstr ""
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
 msgstr ""
 
 msgid "Shows available plugins. Here you can download and install them"
@@ -21480,6 +21490,9 @@ msgstr "Aloita offline purkaminen"
 msgid "Start or Stop service"
 msgstr "Aloita tai lopeta palvelu"
 
+msgid "Start or end multi selection"
+msgstr ""
+
 msgid "Start or stop the selected swap"
 msgstr ""
 
@@ -22121,9 +22134,6 @@ msgstr "Synkronoi aika käyttäen"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Synkronoi laitteen kello käyttäen lähettimen aikaa tai NTP-palvelinta."
 
-msgid "Synchronous"
-msgstr "Synkroninen"
-
 msgid "Syrian Arab Republic"
 msgstr "Syrian Arab Republic"
 
@@ -22636,6 +22646,9 @@ msgid "The complete movie is at the destination, but some source files could not
 msgstr ""
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
+msgstr ""
+
+msgid "The control word received does not open this channel"
 msgstr ""
 
 msgid "The current time shift buffer is no longer available."
@@ -25343,6 +25356,9 @@ msgstr "Odotetaan IP osoitetta..."
 msgid "Waiting for partition"
 msgstr "Odotetaan osiointia"
 
+msgid "Waiting for recording to stop..."
+msgstr ""
+
 msgid "Wake from Shutdown allowed"
 msgstr "Herätys valmiustilasta on sallittu"
 
@@ -25765,9 +25781,6 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Kun päällä, tämä ohittaa ensisijainen viritin valinnan"
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
-msgstr ""
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
@@ -26989,6 +27002,33 @@ msgstr "kyllä (pidä syötteet)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Aggressiivinen"
+
+#~ msgid "Back"
+#~ msgstr "Takaisin"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Dekooderin julkaisu strategia"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Dekooderin käynnistysaikakatkaisu"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Määrittää, miten laitteiston dekooderi vapautetaan siirryttäessä ohjelmalliseen salauksen purkuun. 'Nopea' vapauttaa sen heti (nopeampi kanavanvaihto). 'Normaali' tekee ensin hallitun sulkemisen (vakavampi ja vakaampi joillakin laitteilla). 'Aggressiivinen' suorittaa täyden salauksenpurkuyksikön nollauksen salattujen kanavien välillä."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Enimmäisaika on odottamassa ensimmäistä descrambling avainta (CW) ennen dekooderin aloittamista. \"Disabled\" alkaa heti odottamatta."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Valitse, miten purettu tietovirta käsitellään. Automaattinen käyttää asynkronisia kirjoituksia (pienempi prosessorikuorma) ja vaihtaa automaattisesti synkronisiin, jos kernelin AIO ei ole tuettu. Synkroninen pakottaa estävät kirjoitukset (vakaa, yhteensopivin useimmilla laitteilla)."
+
+#~ msgid "Select movie"
+#~ msgstr "Valitse tallenne"
+
+#~ msgid "Synchronous"
+#~ msgstr "Synkroninen"
 
 #, python-format
 #~ msgid "%d minutes"

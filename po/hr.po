@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
-"PO-Revision-Date: 2026-12-12 21:33+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
+"PO-Revision-Date: 2026-12-13 09:36+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/hr/>\n"
 "Language: hr\n"
@@ -370,6 +370,10 @@ msgstr "%d od %d kanala sadržavalo je DAB+ zajedno"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d od %d feedova dovršeno"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr "%d od %d odabranih filmova se snima."
 
 #, python-format
 msgid "%d package found."
@@ -1019,6 +1023,12 @@ msgstr "Dovršeni zadatak će postaviti vaš %s %s u stanje pripravnosti. Učini
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Dovršeni zadatak će isključiti vaš %s %s. Isključuje se sada?"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr "Kontrolna riječ je stigla prekasno, reprodukciju se više ne može odgoditi"
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr "Kontrolna riječ je stigla prekasno, reprodukcija je sada dodatno odgođena"
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1692,9 +1702,6 @@ msgstr "Dobna granica"
 
 msgid "Aggregate data only"
 msgstr "Samo zbirni podaci"
-
-msgid "Aggressive"
-msgstr "Agresivan"
 
 msgid "Akan"
 msgstr "Akan"
@@ -2527,8 +2534,8 @@ msgstr "PLAVI prekidač: PLAVI/PLAVI(dugo)"
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "Nazad"
+msgid "Back / Clear movie selection"
+msgstr "Natrag / Očisti odabir filma"
 
 msgid "Back USB"
 msgstr "Zadnji USB"
@@ -3222,6 +3229,9 @@ msgstr "CPU brzina/jezgre"
 
 msgid "CPU temperature"
 msgstr "CPU temperatura"
+
+msgid "CW delay compensation"
+msgstr "CW kompenzacija kašnjenja"
 
 msgid "CaID: "
 msgstr "CaID: "
@@ -4291,6 +4301,9 @@ msgstr "Prateće datoteke dijele više medijskih datoteka. Preimenujte ili premj
 
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilnost i emulacija"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr "Kompenzira ključeve za dešifriranje (CW) koji stižu prekasno tako što odgađa reprodukciju. 'Automatski' počinje s desetinom sekunde i povećava kašnjenje kada ključ stigne prekasno, do pet sekundi. Fiksna vrijednost umjesto toga odgađa svaku promjenu kanala za taj vremenski period. Stupa na snagu prilikom sljedeće promjene kanala."
 
 msgid "Compiled by"
 msgstr "Sastavio"
@@ -5729,14 +5742,8 @@ msgstr "Evidencija otklanjanja grešaka"
 msgid "Debug log time format *"
 msgstr "Format vremena otklanjanja grešaka *"
 
-msgid "Decoder release strategy"
-msgstr "Strategija izlaska dekodera"
-
 msgid "Decoder start delay"
 msgstr "Kašnjenje pokretanja dekodera"
-
-msgid "Decoder start timeout"
-msgstr "Isteklo vrijeme pokretanja dekodera"
 
 msgid "Decryption & Parental Control"
 msgstr "Emu & Roditeljska Kontrola"
@@ -6047,6 +6054,9 @@ msgstr "Izbriši log"
 
 msgid "Delete only highlighted file"
 msgstr "Brisanje samo istaknute datoteke"
+
+msgid "Delete only movies not being recorded"
+msgstr "Obriši samo filmove koji se ne snimaju"
 
 msgid "Delete play list entry"
 msgstr "Brisanje unosa popisa za reprodukciju"
@@ -7274,9 +7284,6 @@ msgstr "Omogući OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Omogući 4X PiP"
 
-msgid "Enable SoftCSA"
-msgstr "Omogući SoftCSA"
-
 msgid "Enable Swap at startup"
 msgstr "Omogućite zamjenu pri pokretanju"
 
@@ -8238,6 +8245,9 @@ msgstr "Izlaz iz Zapovjednika Datoteka"
 
 msgid "Exit Movie Selection"
 msgstr "Izlaz iz Izbora Filmova"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr "Izađi iz odabira filma / Očisti odabir filma"
 
 msgid "Exit Quad Channel Selection"
 msgstr "Izlaz iz odabira četverokanalnih kanala"
@@ -9893,9 +9903,6 @@ msgstr "Sat Minute"
 
 msgid "Hours Minutes Seconds"
 msgstr "Sat Minute Sekunde"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Kako osloboditi hardverski dekoder prilikom prelaska na softversko dešifriranje. 'Brzo' oslobađa odmah (brže prebacivanje kanala). 'Normalno' prvo izvodi uredno gašenje (stabilnije na nekim uređajima). 'Agresivno' izvršava potpuno resetiranje dešifratora između šifriranih kanala."
 
 msgid "Http(s) stream start delay"
 msgstr "Kašnjenje početka http strima"
@@ -11859,9 +11866,6 @@ msgstr "Maksimalni broj dana u EPG"
 
 msgid "Maximum space used (MB)"
 msgstr "Maksimalno iskorišćen prostor (MB)"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Maksimalno vrijeme čekanja na prvi ključ za dešifriranje (CW) prije pokretanja dekodera. 'Onemogućeno' pokreće dekoder odmah bez čekanja."
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14035,6 +14039,9 @@ msgstr "Otvorite menu za sortiranje datoteka"
 
 msgid "Open selected movie or series"
 msgstr "Otvori odabrani film ili seriju"
+
+msgid "Open selected movie or series / Mark or unmark movie"
+msgstr "Otvori odabrani film ili seriju / Označi ili ukloni oznaku filma"
 
 msgid "Open service list and select next service"
 msgstr "Otvorite listu servisa i izaberite sljedeći servis"
@@ -18332,9 +18339,6 @@ msgstr "Odaberi koliko brzo bi antena trebala da se kreće između satelita."
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Odaberite kako će tipke sa strelicama 'GORE', 'DOLJE', 'LIJEVO' ili 'DESNO' djelovati tijekom traženja."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Odaberite kako se procesira dešifrirani podatkovni stream. 'Automatski' koristi asinhrone zapise (manja upotreba CPU-a) s automatskim prelaskom na sinhrone ako kernel AIO nije podržan. 'Sinhroni' prisiljava blokirajuće zapise (stabilno, najkompatibilnije)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Odaberi kako će se numerička dugmad ponašati tokom pretraživanja."
 
@@ -18419,8 +18423,8 @@ msgstr "Odaberi posljednju pregledanu uslugu"
 msgid "Select maintenance candidates"
 msgstr "Odaberi kandidate za održavanje"
 
-msgid "Select movie"
-msgstr "Odaberi film"
+msgid "Select movie / Mark or unmark movie"
+msgstr "Odaberi film / Označi ili opozovi označavanje filma"
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Odaberite informacije o filmu ili umjetnički materijal za prikaz primatelja. Mali zasloni prelaze na tekstualni izgled."
@@ -19964,6 +19968,9 @@ msgstr "Pokaži info o CCcam"
 msgid "Show CI messages"
 msgstr "Pokaži CI poruku"
 
+msgid "Show CW notifications"
+msgstr "Prikaži CW obavijesti"
+
 msgid "Show Capabilities"
 msgstr "Prikaži mogućnosti"
 
@@ -20682,6 +20689,9 @@ msgstr "Pokaži Plugin Pregledač. Ovdje možete podesiti instalirani Plugin"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Prikazuje QR kod za otvaranje online uputa na tvom telefonu ili računalu"
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
+msgstr "Prikazuje kratku poruku na ekranu kada ključ za dešifriranje (CW) stigne prekasno ili ne otvori kanal. Detalji se uvijek zapisuju u debug zapis."
 
 msgid "Shows available plugins. Here you can download and install them"
 msgstr "Pokaži dostupne plugine. Ovdje ih možete preuzeti i instalirati"
@@ -21502,6 +21512,9 @@ msgstr "Započni dešifrovanje van mreže"
 msgid "Start or Stop service"
 msgstr "Pokreni ili Zaustavi servis"
 
+msgid "Start or end multi selection"
+msgstr "Započni ili završi višestruki odabir"
+
 msgid "Start or stop the selected swap"
 msgstr "Pokreni ili zaustavi odabranu razmjenu"
 
@@ -22143,9 +22156,6 @@ msgstr "Vreme sinhronizacije koristi se"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Sinhronizujte sistemsko vrijeme koristeći transponder ili Internet."
 
-msgid "Synchronous"
-msgstr "Istovremeno"
-
 msgid "Syrian Arab Republic"
 msgstr "Syrian Arab Republic"
 
@@ -22659,6 +22669,9 @@ msgstr "Cijeli film je na odredištu, ali neke izvorne datoteke nisu se mogle uk
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
 msgstr "Nije se moglo sigurno identificirati nastavak snimke. Obje snimke su sačuvane i neće se spajati."
+
+msgid "The control word received does not open this channel"
+msgstr "Primljena kontrolna riječ ne otvara ovaj kanal"
 
 msgid "The current time shift buffer is no longer available."
 msgstr "Trenutni međuspremnik za pomak vremena više nije dostupan."
@@ -25366,6 +25379,9 @@ msgstr "Čekanje IP adrese..."
 msgid "Waiting for partition"
 msgstr "Čekanje na particiju"
 
+msgid "Waiting for recording to stop..."
+msgstr "Čekam da snimanje završi..."
+
 msgid "Wake from Shutdown allowed"
 msgstr "Buđenje iz duboke pripravnosti je dozvoljeno"
 
@@ -25789,9 +25805,6 @@ msgstr "Kada je omogućena, ova postavka ima veću težinu od 'Preferirani tuner
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Kad je omogućeno, pomak vremena automatski počinje u pozadini nakon odabranog vremena."
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
-msgstr "Kad je uključeno, uključi softversko dešifriranje CSA-ALT usluga."
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Kada je uključeno, neiskorišteni međuspremnici za pomak vremena brišu se pri promjeni usluga. Kada je isključeno, međuspremnici se upravljaju normalno. Zadržavanje privremenih međuspremnika ne stvara trajne snimke. Spremljeni snimci nisu pogođeni."
@@ -27009,6 +27022,39 @@ msgstr "da (zadrži fidove)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Agresivan"
+
+#~ msgid "Back"
+#~ msgstr "Nazad"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Strategija izlaska dekodera"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Isteklo vrijeme pokretanja dekodera"
+
+#~ msgid "Enable SoftCSA"
+#~ msgstr "Omogući SoftCSA"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Kako osloboditi hardverski dekoder prilikom prelaska na softversko dešifriranje. 'Brzo' oslobađa odmah (brže prebacivanje kanala). 'Normalno' prvo izvodi uredno gašenje (stabilnije na nekim uređajima). 'Agresivno' izvršava potpuno resetiranje dešifratora između šifriranih kanala."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Maksimalno vrijeme čekanja na prvi ključ za dešifriranje (CW) prije pokretanja dekodera. 'Onemogućeno' pokreće dekoder odmah bez čekanja."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Odaberite kako se procesira dešifrirani podatkovni stream. 'Automatski' koristi asinhrone zapise (manja upotreba CPU-a) s automatskim prelaskom na sinhrone ako kernel AIO nije podržan. 'Sinhroni' prisiljava blokirajuće zapise (stabilno, najkompatibilnije)."
+
+#~ msgid "Select movie"
+#~ msgstr "Odaberi film"
+
+#~ msgid "Synchronous"
+#~ msgstr "Istovremeno"
+
+#~ msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+#~ msgstr "Kad je uključeno, uključi softversko dešifriranje CSA-ALT usluga."
 
 #~ msgid "Select a connected HDD or USB device for the picons."
 #~ msgstr "Odaberi povezani HDD ili USB uređaj za pikone."

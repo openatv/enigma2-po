@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
 "PO-Revision-Date: 2026-08-17 22:31+0000\n"
 "Last-Translator: jbleyel <jbleyel@gmx.net>\n"
 "Language-Team: Hungarian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/hu/>\n"
@@ -352,6 +352,10 @@ msgstr ""
 
 #, python-format
 msgid "%d of %d feeds completed"
+msgstr ""
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
 msgstr ""
 
 #, python-format
@@ -984,6 +988,12 @@ msgstr ""
 
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
+msgstr ""
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr ""
+
+msgid "A control word arrived too late, playback is now delayed further"
 msgstr ""
 
 #, python-format
@@ -1660,9 +1670,6 @@ msgid "Age rating"
 msgstr ""
 
 msgid "Aggregate data only"
-msgstr ""
-
-msgid "Aggressive"
 msgstr ""
 
 msgid "Akan"
@@ -2502,8 +2509,8 @@ msgstr "Kék gomb: Kék röviden/Kék hosszan"
 msgid "BSSID"
 msgstr ""
 
-msgid "Back"
-msgstr "Vissza"
+msgid "Back / Clear movie selection"
+msgstr ""
 
 msgid "Back USB"
 msgstr "Vissza USB"
@@ -3197,6 +3204,9 @@ msgid "CPU speed/cores"
 msgstr ""
 
 msgid "CPU temperature"
+msgstr ""
+
+msgid "CW delay compensation"
 msgstr ""
 
 msgid "CaID: "
@@ -4261,6 +4271,9 @@ msgid "Companion files are shared by multiple media files. Rename or move the va
 msgstr ""
 
 msgid "Compatibility And Emulation"
+msgstr ""
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
 msgstr ""
 
 msgid "Compiled by"
@@ -5686,13 +5699,7 @@ msgstr "Hibakeresési naplók"
 msgid "Debug log time format *"
 msgstr ""
 
-msgid "Decoder release strategy"
-msgstr ""
-
 msgid "Decoder start delay"
-msgstr ""
-
-msgid "Decoder start timeout"
 msgstr ""
 
 msgid "Decryption & Parental Control"
@@ -6003,6 +6010,9 @@ msgid "Delete log"
 msgstr ""
 
 msgid "Delete only highlighted file"
+msgstr ""
+
+msgid "Delete only movies not being recorded"
 msgstr ""
 
 msgid "Delete play list entry"
@@ -7224,9 +7234,6 @@ msgstr "OpenTV EPG engedélyezése"
 msgid "Enable Quad PiP"
 msgstr "Négy csatornás Kép-a-Képben engedélyezése"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 msgid "Enable Swap at startup"
 msgstr "A Swap engedélyezése indításkor"
 
@@ -8179,6 +8186,9 @@ msgstr ""
 
 msgid "Exit Movie Selection"
 msgstr "Kilépés a Felvételek listájából"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr ""
 
 msgid "Exit Quad Channel Selection"
 msgstr "Kilépés a Quad Kép-a-Képben választásból"
@@ -9849,9 +9859,6 @@ msgstr "Óra Perc"
 
 msgid "Hours Minutes Seconds"
 msgstr "Óra Perc Másodperc"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr ""
 
 msgid "Http(s) stream start delay"
 msgstr "Http(s) stream indítás késleltetése"
@@ -11845,9 +11852,6 @@ msgstr "Maximális napok száma az EPG-ben"
 
 msgid "Maximum space used (MB)"
 msgstr "Maximális hely használata (MB):"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr ""
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14059,6 +14063,9 @@ msgid "Open file sort menu"
 msgstr ""
 
 msgid "Open selected movie or series"
+msgstr ""
+
+msgid "Open selected movie or series / Mark or unmark movie"
 msgstr ""
 
 msgid "Open service list and select next service"
@@ -18362,9 +18369,6 @@ msgstr "Válassza ki, hogy milyen gyorsan mozogjon az 'dish' a műholdak közöt
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr ""
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr ""
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr ""
 
@@ -18449,8 +18453,8 @@ msgstr ""
 msgid "Select maintenance candidates"
 msgstr ""
 
-msgid "Select movie"
-msgstr "Felvétel kiválasztása"
+msgid "Select movie / Mark or unmark movie"
+msgstr ""
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr ""
@@ -19992,6 +19996,9 @@ msgstr ""
 msgid "Show CI messages"
 msgstr "CI üzenetek mutatása"
 
+msgid "Show CW notifications"
+msgstr ""
+
 msgid "Show Capabilities"
 msgstr ""
 
@@ -20712,6 +20719,9 @@ msgid "Shows Plugins Browser. Here you can setup installed Plugin"
 msgstr "Bővítménykezelő mutatása. Itt tudja beállítani a telepített bővítményeket"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
+msgstr ""
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
 msgstr ""
 
 msgid "Shows available plugins. Here you can download and install them"
@@ -21534,6 +21544,9 @@ msgstr "Offline dekódolás indítása"
 msgid "Start or Stop service"
 msgstr ""
 
+msgid "Start or end multi selection"
+msgstr ""
+
 msgid "Start or stop the selected swap"
 msgstr ""
 
@@ -22180,9 +22193,6 @@ msgstr "Az idő szinkronizálás módja"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "A rendszer idő szinkronizálása a Transzponder ideje alapján vagy az internetről (NTP szerver) történjen."
 
-msgid "Synchronous"
-msgstr ""
-
 msgid "Syrian Arab Republic"
 msgstr "Szíriai Arab Köztársaság"
 
@@ -22691,6 +22701,9 @@ msgid "The complete movie is at the destination, but some source files could not
 msgstr ""
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
+msgstr ""
+
+msgid "The control word received does not open this channel"
 msgstr ""
 
 msgid "The current time shift buffer is no longer available."
@@ -25368,6 +25381,9 @@ msgstr ""
 msgid "Waiting for partition"
 msgstr "Várakozás a partícióra"
 
+msgid "Waiting for recording to stop..."
+msgstr ""
+
 msgid "Wake from Shutdown allowed"
 msgstr ""
 
@@ -25788,9 +25804,6 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Ha engedélyezi, ez a beállítás felülírja az 'Előnyben részesített tuner'-t."
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
-msgstr ""
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
@@ -27014,6 +27027,12 @@ msgstr "igen (állapotok megtartása)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Back"
+#~ msgstr "Vissza"
+
+#~ msgid "Select movie"
+#~ msgstr "Felvétel kiválasztása"
 
 #, python-format
 #~ msgid "%d minutes"

@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
 "PO-Revision-Date: 2026-08-21 14:51+0000\n"
 "Last-Translator: jbleyel <jbleyel@gmx.net>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/es/>\n"
@@ -367,6 +367,10 @@ msgstr ""
 
 #, python-format
 msgid "%d of %d feeds completed"
+msgstr ""
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
 msgstr ""
 
 #, python-format
@@ -1029,6 +1033,12 @@ msgstr "Una tarea completada quiere poner su %s %s en espera. ¿Quieres hacerlo 
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Una tarea completada quiere apagar su %s %s. ¿Apagar ahora?"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr ""
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr ""
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1744,9 +1754,6 @@ msgstr ""
 
 msgid "Aggregate data only"
 msgstr "Solo datos agregados"
-
-msgid "Aggressive"
-msgstr "Agresivo"
 
 msgid "Akan"
 msgstr "Akan"
@@ -2611,9 +2618,8 @@ msgstr "Pulsación tecla azul: corta / larga"
 msgid "BSSID"
 msgstr "BSSID"
 
-#
-msgid "Back"
-msgstr "Atrás"
+msgid "Back / Clear movie selection"
+msgstr ""
 
 msgid "Back USB"
 msgstr "USB posterior"
@@ -3334,6 +3340,9 @@ msgstr "Velocidad/núcleos de la CPU"
 
 msgid "CPU temperature"
 msgstr "Temperatura de la CPU"
+
+msgid "CW delay compensation"
+msgstr ""
 
 msgid "CaID: "
 msgstr "CaID: "
@@ -4430,6 +4439,9 @@ msgid "Companion files are shared by multiple media files. Rename or move the va
 msgstr ""
 
 msgid "Compatibility And Emulation"
+msgstr ""
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
 msgstr ""
 
 msgid "Compiled by"
@@ -5909,14 +5921,8 @@ msgstr "Logs de depuración"
 msgid "Debug log time format *"
 msgstr "Formato tiempo del log de depuración *"
 
-msgid "Decoder release strategy"
-msgstr "Estrategia de lanzamiento del decodificador"
-
 msgid "Decoder start delay"
 msgstr "Retardo de inicio del decodificador"
-
-msgid "Decoder start timeout"
-msgstr "Tiempo de espera de inicio del decodificador"
 
 #
 msgid "Decryption & Parental Control"
@@ -6238,6 +6244,9 @@ msgstr "Eliminar registro"
 
 msgid "Delete only highlighted file"
 msgstr "Eliminar solo archivo resaltado"
+
+msgid "Delete only movies not being recorded"
+msgstr ""
 
 #
 msgid "Delete play list entry"
@@ -7532,9 +7541,6 @@ msgstr "Habilitar la EPG de OpenTV"
 msgid "Enable Quad PiP"
 msgstr "Habilitar Quad PiP"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 #
 msgid "Enable Swap at startup"
 msgstr "Activar Swap al inicio"
@@ -8525,6 +8531,9 @@ msgstr "Salir del administrador de archivos"
 #
 msgid "Exit Movie Selection"
 msgstr "Salir de la lista de películas"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr ""
 
 msgid "Exit Quad Channel Selection"
 msgstr "Salir de la selección de canal quad"
@@ -10252,9 +10261,6 @@ msgstr "Horas Minutos"
 
 msgid "Hours Minutes Seconds"
 msgstr "Horas Minutos Segundos"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr ""
 
 msgid "Http(s) stream start delay"
 msgstr "Retraso en el inicio del stream http(s)"
@@ -12321,9 +12327,6 @@ msgstr "Número máximo de días en EPG"
 
 msgid "Maximum space used (MB)"
 msgstr "Espacio máximo utilizado (MB):"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Tiempo máximo de espera para la primera clave de descifrado (CW) antes de iniciar el decodificador. Si se selecciona 'Desactivado', el decodificador se inicia inmediatamente sin esperar."
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14601,6 +14604,9 @@ msgid "Open file sort menu"
 msgstr "Abrir el menú de ordenación de archivos"
 
 msgid "Open selected movie or series"
+msgstr ""
+
+msgid "Open selected movie or series / Mark or unmark movie"
 msgstr ""
 
 #
@@ -19124,9 +19130,6 @@ msgstr "Seleccione la velocidad con la que la antena parabólica debe moverse en
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Seleccione cómo actuarán los botones de flecha 'ARRIBA', 'ABAJO', 'IZQUIERDA' y 'DERECHA' durante las acciones de búsqueda."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Seleccione cómo se procesa el stream de datos descifrados. 'Automático' utiliza escrituras asíncronas (menor consumo de CPU) con retorno automático a escrituras síncronas si no se admite AIO del kernel. 'Síncrono' fuerza escrituras bloqueantes (estable, máxima compatibilidad)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Seleccione cómo actuarán los botones numéricos durante las acciones de búsqueda."
 
@@ -19212,9 +19215,8 @@ msgstr ""
 msgid "Select maintenance candidates"
 msgstr ""
 
-#
-msgid "Select movie"
-msgstr "Seleccionar película"
+msgid "Select movie / Mark or unmark movie"
+msgstr ""
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr ""
@@ -20809,6 +20811,9 @@ msgstr "Mostrar Info CCcam"
 msgid "Show CI messages"
 msgstr "Mostrar mensajes CI"
 
+msgid "Show CW notifications"
+msgstr ""
+
 msgid "Show Capabilities"
 msgstr "Mostrar capacidades"
 
@@ -21553,6 +21558,9 @@ msgid "Shows Plugins Browser. Here you can setup installed Plugin"
 msgstr "Muestra el Explorador de Plugins. Puedes configurar los plugins instalados"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
+msgstr ""
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
 msgstr ""
 
 msgid "Shows available plugins. Here you can download and install them"
@@ -22409,6 +22417,9 @@ msgstr "Iniciar descodificación offline"
 msgid "Start or Stop service"
 msgstr "Iniciar o parar servicio"
 
+msgid "Start or end multi selection"
+msgstr ""
+
 msgid "Start or stop the selected swap"
 msgstr ""
 
@@ -23087,9 +23098,6 @@ msgstr "Sincronizar hora usando"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Sincronizar hora de sistema mediante transpondedor o internet."
 
-msgid "Synchronous"
-msgstr "Síncrono"
-
 msgid "Syrian Arab Republic"
 msgstr "República Árabe Siria"
 
@@ -23618,6 +23626,9 @@ msgid "The complete movie is at the destination, but some source files could not
 msgstr ""
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
+msgstr ""
+
+msgid "The control word received does not open this channel"
 msgstr ""
 
 msgid "The current time shift buffer is no longer available."
@@ -26447,6 +26458,9 @@ msgstr "Esperando dirección IP..."
 msgid "Waiting for partition"
 msgstr "Esperando partición"
 
+msgid "Waiting for recording to stop..."
+msgstr ""
+
 msgid "Wake from Shutdown allowed"
 msgstr "Se permite reactivar desde el apagado"
 
@@ -26879,9 +26893,6 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Cuando esté activada, esta configuración tiene más peso que 'Sintonizador preferido'."
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
-msgstr ""
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
 msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
@@ -28216,6 +28227,32 @@ msgstr "Sí (conservar fuentes)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Agresivo"
+
+#
+#~ msgid "Back"
+#~ msgstr "Atrás"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Estrategia de lanzamiento del decodificador"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Tiempo de espera de inicio del decodificador"
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Tiempo máximo de espera para la primera clave de descifrado (CW) antes de iniciar el decodificador. Si se selecciona 'Desactivado', el decodificador se inicia inmediatamente sin esperar."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Seleccione cómo se procesa el stream de datos descifrados. 'Automático' utiliza escrituras asíncronas (menor consumo de CPU) con retorno automático a escrituras síncronas si no se admite AIO del kernel. 'Síncrono' fuerza escrituras bloqueantes (estable, máxima compatibilidad)."
+
+#
+#~ msgid "Select movie"
+#~ msgstr "Seleccionar película"
+
+#~ msgid "Synchronous"
+#~ msgstr "Síncrono"
 
 #, python-format
 #~ msgid "%d minutes"

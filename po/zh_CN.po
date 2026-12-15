@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
-"PO-Revision-Date: 2026-12-11 18:30+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
+"PO-Revision-Date: 2026-12-14 13:45+0000\n"
 "Last-Translator: Mark Stone <mstone@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -353,6 +353,10 @@ msgstr "%d/%d 个频道包含DAB+ Ensemble（复用集）"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d/%d 个传送源已完成"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr "%d 部（共 %d 部）所选影片正在录制中。"
 
 #, python-format
 msgid "%d package found."
@@ -985,6 +989,12 @@ msgstr "一项已完成的任务要将您的 %s%s 置为待机状态。是否执
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "一项已完成的任务要关闭您的 %s%s。现在关机吗？"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr "控制字到达过晚，播放无法再进一步延迟"
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr "控制字到达过晚，播放现已被进一步延迟"
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1658,9 +1668,6 @@ msgstr "年龄分级"
 
 msgid "Aggregate data only"
 msgstr "仅限汇总数据"
-
-msgid "Aggressive"
-msgstr "激进"
 
 msgid "Akan"
 msgstr "库阿语"
@@ -2493,8 +2500,8 @@ msgstr "蓝键切换：蓝键/长按蓝键"
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "返回"
+msgid "Back / Clear movie selection"
+msgstr "返回 / 清除影片选择"
 
 msgid "Back USB"
 msgstr "背面 USB"
@@ -2743,7 +2750,7 @@ msgid "Blank screen"
 msgstr "空白屏幕"
 
 msgid "Blink the power LED while recording"
-msgstr ""
+msgstr "录制时闪烁电源指示灯"
 
 msgid "Blinking REC"
 msgstr "REC 闪烁"
@@ -3189,6 +3196,9 @@ msgstr "CPU 速度/核心"
 msgid "CPU temperature"
 msgstr "CPU 温度"
 
+msgid "CW delay compensation"
+msgstr "控制字（CW）延迟补偿"
+
 msgid "CaID: "
 msgstr "CaID: "
 
@@ -3613,7 +3623,7 @@ msgstr "频道"
 
 #, python-format
 msgid "Channel %d is not a valid channel!"
-msgstr ""
+msgstr "频道 %d 不是有效频道！"
 
 msgid "Channel +/- button mode"
 msgstr "频道+/-键 模式"
@@ -4255,6 +4265,9 @@ msgstr "关联文件被多个媒体文件共用。请先处理各自的关联文
 
 msgid "Compatibility And Emulation"
 msgstr "兼容性与模拟"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr "通过延迟播放来补偿到达过晚的解扰密钥（CW）。选择“自动”时，初始延迟为 0.1 秒；密钥到达过晚时会增加延迟，上限 5 秒。若使用固定值，则每次切换频道都会按该值进行延迟。下次切换频道时生效。"
 
 msgid "Compiled by"
 msgstr "编译"
@@ -4993,7 +5006,7 @@ msgid "Could not save configuration file %s!"
 msgstr "无法保存配置文件 %s!"
 
 msgid "Could not save the channel list. Check the free space in internal storage."
-msgstr ""
+msgstr "无法保存频道列表。请检查内部存储可用空间。"
 
 msgid ""
 "Could not verify the saved Wi-Fi network.\n"
@@ -5239,7 +5252,7 @@ msgstr "当前 CPU 频率其他核心：%s MHz"
 
 #, python-format
 msgid "Current CPU frequency: %s MHz"
-msgstr ""
+msgstr "当前 CPU 频率：%s MHz"
 
 msgid "Current CPU speed"
 msgstr "当前 CPU 速度"
@@ -5286,7 +5299,7 @@ msgid "Current folder and subfolders"
 msgstr "当前文件夹及子文件夹"
 
 msgid "Current image (/)"
-msgstr ""
+msgstr "当前镜像（/）"
 
 msgid "Current installed"
 msgstr "当前已安装"
@@ -5495,7 +5508,7 @@ msgstr ""
 "是否现在更新？"
 
 msgid "DTS Digital Surround (DTS Core)"
-msgstr ""
+msgstr "DTS 数字环绕声（DTS Core）"
 
 msgid "DTS HD downmix"
 msgstr "DTS HD 音轨缩混"
@@ -5625,7 +5638,7 @@ msgstr "日期/时间 输入"
 
 #, python-format
 msgid "Date: %s   Author & Commit: %s"
-msgstr ""
+msgstr "日期：%s   作者与提交：%s"
 
 #, python-format
 msgid "Date: %s   Author: %s"
@@ -5633,7 +5646,7 @@ msgstr "日期：%s 作者：%s"
 
 #, python-format
 msgid "Date: %s   Author: %s   Commit by: %s"
-msgstr ""
+msgstr "日期：%s   作者：%s   提交者：%s"
 
 msgid "Day Date Month Year"
 msgstr "星期 日 月 年"
@@ -5693,14 +5706,8 @@ msgstr "调试日志"
 msgid "Debug log time format *"
 msgstr "调试日志时间格式 *"
 
-msgid "Decoder release strategy"
-msgstr "解码器发布策略"
-
 msgid "Decoder start delay"
 msgstr "解码器启动延迟"
-
-msgid "Decoder start timeout"
-msgstr "解码器启动超时"
 
 msgid "Decryption & Parental Control"
 msgstr "解密 / 家长控制"
@@ -6011,6 +6018,9 @@ msgstr "删除日志"
 
 msgid "Delete only highlighted file"
 msgstr "仅删除突出显示的文件"
+
+msgid "Delete only movies not being recorded"
+msgstr "仅删除未在录制的影片"
 
 msgid "Delete play list entry"
 msgstr "删除播放列表条目"
@@ -7237,9 +7247,6 @@ msgstr "启用 OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "启用四画中画"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 msgid "Enable Swap at startup"
 msgstr "启动时启用交换空间"
 
@@ -7287,7 +7294,7 @@ msgid "Enable autorefresh templates."
 msgstr "启用自动刷新模板。"
 
 msgid "Enable blinking of the power LED during recordings."
-msgstr ""
+msgstr "启用录制期间闪烁电源指示灯。"
 
 msgid "Enable blinking rec symbol on the LCD Display in Standby."
 msgstr "在待机状态下启用 LCD 显示屏上闪烁的录制符号。"
@@ -8200,6 +8207,9 @@ msgstr "退出文件指挥官"
 msgid "Exit Movie Selection"
 msgstr "退出影片列表"
 
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr "退出影片选择 / 清除影片选择"
+
 msgid "Exit Quad Channel Selection"
 msgstr "退出四路频道选择"
 
@@ -8926,7 +8936,7 @@ msgid "Follow linked folders in snapshots"
 msgstr "在快照中跟随链接文件夹"
 
 msgid "Follow symbolic links during the read-only movie snapshot task. Loops and duplicate directory targets are skipped. Cleanup tasks never follow symbolic links."
-msgstr ""
+msgstr "只读影片快照任务执行时跟随符号链接。会跳过循环链接与重复目录目标。清理任务始终不跟随符号链接。"
 
 msgid "Font size"
 msgstr "字体大小"
@@ -9474,7 +9484,7 @@ msgid "HDMI Recording Settings"
 msgstr "HDMI 录制设置"
 
 msgid "HDMI audio output"
-msgstr ""
+msgstr "HDMI 音频输出"
 
 msgid "HDMI color depth"
 msgstr "HDMI 色深"
@@ -9853,13 +9863,6 @@ msgstr "小时 分钟"
 
 msgid "Hours Minutes Seconds"
 msgstr "小时 分钟 秒"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr ""
-"如何在切换到软件解扰时释放硬件解码器：\n"
-"- **快速模式**：立即释放（切换频道更快）。\n"
-"- **正常模式**：先执行彻底关闭（在某些设备上更稳定）。\n"
-"- **激进模式**：在加密频道之间完全重置解扰器。"
 
 msgid "Http(s) stream start delay"
 msgstr "Http(s)串流启动延迟"
@@ -10560,7 +10563,7 @@ msgid "Internal flash"
 msgstr "内部闪存"
 
 msgid "Internal flash allows up to 8,000 files and 10 MiB per picon package. Select a disk or SD card in Plugin Browser settings for larger packages."
-msgstr ""
+msgstr "内部闪存中每个频道图标包最多支持 8000 个文件、10 MiB。如需更大的包，请在“插件浏览器”设置中选择磁盘或 SD 卡。"
 
 msgid "Internal flash only allows small picon packages."
 msgstr "内部闪存只允许存放小型频道图标包。"
@@ -10790,7 +10793,7 @@ msgid "Keep the newest recordings up to this limit before applying the selected 
 msgstr "在应用所选显示顺序之前，保留最新的录制内容直至达到此上限。"
 
 msgid "Keep the play queue across GUI restarts. The queue is stored in the receiver configuration without accessing movie storage."
-msgstr ""
+msgstr "重启用户界面后保留播放队列。队列存储在接收机配置中，不访问影片存储。"
 
 msgid "Keep warning"
 msgid_plural "Keep warnings"
@@ -11763,7 +11766,7 @@ msgid "Mark selected movies as watched"
 msgstr "标记所选影片为已观看"
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
-msgstr ""
+msgstr "将最近 24 小时内或自上次访问以来的录制标记为未观看。从播放返回时仍视为同一次访问。"
 
 msgid "Marker Actions"
 msgstr "标签操作"
@@ -11808,7 +11811,7 @@ msgid "Maxdown: "
 msgstr "最多下来："
 
 msgid "Maximum CPU frequency"
-msgstr ""
+msgstr "CPU 最高频率"
 
 #, python-format
 msgid "Maximum minutes to jump %d!"
@@ -11822,9 +11825,6 @@ msgstr "EPG 最大天数"
 
 msgid "Maximum space used (MB)"
 msgstr "使用的最大空间（MB）"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "在启动解码器之前等待第一个解扰密钥（CW）的最长时间。选择\"禁用\"将立即启动解码器，无需等待。"
 
 msgid "Mayotte"
 msgstr "马约特岛"
@@ -11987,7 +11987,7 @@ msgid "MiniTV with OSD"
 msgstr "带 OSD 的小窗电视"
 
 msgid "Minimum CPU frequency"
-msgstr ""
+msgstr "CPU 最低频率"
 
 #, python-format
 msgid "Minimum age %d years"
@@ -12000,10 +12000,10 @@ msgid "Minimum difference between idle and moving current."
 msgstr "静止与转动状态电流的最小差值。"
 
 msgid "Minimum playback percentage for the in-progress status. A movie without a playback position remains unwatched."
-msgstr ""
+msgstr "视为“播放中”状态的最低播放进度百分比。没有播放记录位置的影片仍标记为未观看。"
 
 msgid "Minimum playback percentage for the watched status, watched-movie restart and manual maintenance."
-msgstr ""
+msgstr "判定“已观看”状态、已观看影片重播及手动维护所需的最低播放百分比。"
 
 msgid "Minimum recordings per virtual folder"
 msgstr "每个虚拟文件夹的最少录制数"
@@ -12634,7 +12634,7 @@ msgid "Multiple service support"
 msgstr "多频道支持"
 
 msgid "Multiple transponders"
-msgstr ""
+msgstr "多转发器"
 
 msgid "Multisat"
 msgstr "多星"
@@ -13522,7 +13522,7 @@ msgid "Not enough free space for this swap file."
 msgstr "此交换文件没有足够的可用空间。"
 
 msgid "Not enough free space to install the channel list. Please free up space and try again."
-msgstr ""
+msgstr "可用空间不足，无法安装频道列表。请释放空间后重试。"
 
 msgid "Not found"
 msgstr "未发现"
@@ -13871,7 +13871,7 @@ msgid "Open DVD images individually with the DVD player."
 msgstr "使用 DVD 播放器单独打开各个 DVD 镜像。"
 
 msgid "Open DVD images individually with the DVD player. Play queues support video and audio files."
-msgstr ""
+msgstr "使用 DVD 播放器单独打开各个 DVD 镜像。播放队列支持视频和音频文件。"
 
 msgid "Open EPG"
 msgstr "打开 EPG"
@@ -13976,7 +13976,7 @@ msgid "Open VideoMode"
 msgstr "显示格式设置"
 
 msgid "Open a movie directly when its filename matches its containing folder. File operations still treat the containing folder as a folder."
-msgstr ""
+msgstr "当影片文件名与其所在文件夹名称相匹配时，直接打开该影片。文件操作仍将所在文件夹视为文件夹。"
 
 msgid "Open collection"
 msgstr "打开合集"
@@ -13998,6 +13998,9 @@ msgstr "打开文件排序菜单"
 
 msgid "Open selected movie or series"
 msgstr "打开所选影片或剧集"
+
+msgid "Open selected movie or series / Mark or unmark movie"
+msgstr "打开所选影片或剧集 / 标记或取消标记影片"
 
 msgid "Open service list and select next service"
 msgstr "打开频道列表并选择下一个频道"
@@ -14051,7 +14054,7 @@ msgid "Open the context menu"
 msgstr "打开上下文菜单"
 
 msgid "Open the last folder, the default movie location, or return to the default location after standby. Returning from playback keeps the selected movie."
-msgstr ""
+msgstr "打开上次的文件夹、默认影片位置，或在待机后返回默认位置。从播放返回时会保留所选影片。"
 
 msgid "Open the multi service EPG view"
 msgstr "打开多频道 EPG 视图"
@@ -14502,7 +14505,7 @@ msgstr "句点和空格“。 ”"
 
 #, python-format
 msgid "Permanently delete %d selected movies and their companion files?"
-msgstr ""
+msgstr "要永久删除 %d 部所选影片及其关联文件吗？"
 
 #, python-format
 msgid "Permanently delete %d selected orphaned companion files?"
@@ -16112,6 +16115,8 @@ msgid ""
 "Recording failed because the channel's programme information could not be received.\n"
 "%s"
 msgstr ""
+"录制失败，因为无法接收该频道的节目信息。\n"
+"%s"
 
 msgid "Recording finished"
 msgstr "录制完成"
@@ -16532,7 +16537,7 @@ msgstr "重命名"
 
 #, python-format
 msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr ""
+msgstr "要重命名 %(count)d 部影片及其关联文件吗？已跳过 %(skipped)d 个未更改或不完整的条目。"
 
 msgid "Rename Directory"
 msgstr "重命名目录"
@@ -16544,7 +16549,7 @@ msgid "Rename all related files"
 msgstr "重命名所有相关文件"
 
 msgid "Rename collection"
-msgstr ""
+msgstr "重命名合集"
 
 msgid "Rename directory/file"
 msgstr "重命名目录/文件"
@@ -16941,7 +16946,7 @@ msgid "Return to previous service"
 msgstr "返回到上一频道"
 
 msgid "Reuse recently read folders for this duration. The cache is limited to 32 folders and 10000 entries. Refresh from the context menu to see external changes immediately."
-msgstr ""
+msgstr "在此时间段内复用最近读取过的文件夹。缓存上限为 32 个文件夹和 10000 个条目。如需立即看到外部更改，请通过上下文菜单刷新。"
 
 msgid "Reverse bouquet buttons"
 msgstr "反转频道分组按钮"
@@ -17317,7 +17322,7 @@ msgid "Save and stop"
 msgstr "保存并停止"
 
 msgid "Save available movie information beside video files, including MKV. Existing EIT files are kept. Automatic creation applies to selected files in the folder view; database browsing does not write to sleeping storage."
-msgstr ""
+msgstr "将可用的影片信息保存到视频文件旁（包括 MKV）；现有 EIT 文件保留。自动创建仅作用于文件夹视图中选中的文件，数据库浏览不会向休眠存储设备写入数据。"
 
 msgid "Save directory on EXIT"
 msgstr "退出时保存目录"
@@ -18079,7 +18084,7 @@ msgid "Select a bouquet"
 msgstr "选择一个频道分组"
 
 msgid "Select a connected disk or SD card for the picons."
-msgstr ""
+msgstr "为频道图标选择一个已连接的磁盘或 SD 卡。"
 
 msgid "Select a debug log file to view:"
 msgstr "选择要查看的调试日志文件："
@@ -18112,7 +18117,7 @@ msgid "Select a folder to show again. This does not change database scan paths."
 msgstr "请选择要重新显示的文件夹。这不会更改数据库扫描路径。"
 
 msgid "Select a list or grid style. Text styles also work without a movie database. Poster styles require an installed metadata provider. Select legacy mode to use the existing list settings."
-msgstr ""
+msgstr "选择列表或网格样式；文本样式无需影片数据库即可使用，海报样式则需要已安装的元数据提供商。选择旧版模式可沿用现有列表设置。"
 
 #, python-format
 msgid "Select a location into which to extract '%s':"
@@ -18288,9 +18293,6 @@ msgstr "选择天线在卫星之间移动的速度。"
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "设置方向键（‘上’、‘下’、‘左’、‘右’）在跳转操作时的行为。"
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "选择如何处理解扰后的数据流。'自动'模式使用异步写入（CPU占用更低），如果内核不支持异步I/O则自动回退到同步模式。'同步'模式强制使用阻塞式写入（稳定，兼容性最好）。"
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "设置数字键在跳转操作时的行为。"
 
@@ -18375,11 +18377,11 @@ msgstr "选择上次浏览的频道"
 msgid "Select maintenance candidates"
 msgstr "选择维护候选对象"
 
-msgid "Select movie"
-msgstr "选择影片"
+msgid "Select movie / Mark or unmark movie"
+msgstr "选择影片 / 标记或取消标记影片"
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
-msgstr ""
+msgstr "选择接收机显示屏上显示的影片信息或海报。小尺寸显示屏会回退为文本布局。"
 
 msgid "Select movies inside or outside the trashcan separately."
 msgstr "分别选择回收站内或回收站外的影片。"
@@ -18708,7 +18710,7 @@ msgid "Select the initial position of the timeline marker. The marker is the ver
 msgstr "选择时间线标记的初始位置。 标记是在 EPG 上绘制的显示当前时间的垂直线。值越大，标记越向右移动，显示的历史记录越多，即将发生的事件越少。"
 
 msgid "Select the initial view when a movie database is enabled. The View action switches between local folders and the movie library."
-msgstr ""
+msgstr "选择启用影片数据库时的初始视图。“视图”操作可在本地文件夹和影片库之间切换。"
 
 msgid "Select the input connector you want to use."
 msgstr "选择要使用的输入连接器。"
@@ -18741,7 +18743,7 @@ msgid "Select the location where the picon files will be installed."
 msgstr "选择频道图标文件的安装位置。"
 
 msgid "Select the lowest frequency these CPU cores may run at."
-msgstr ""
+msgstr "选择这些 CPU 核心可运行的最低频率。"
 
 msgid "Select the lowest frequency these CPU cores may run at. This frequency is also used in standby."
 msgstr "选择这些 CPU 核心可运行的最低频率。此频率也用于待机状态。"
@@ -19920,6 +19922,9 @@ msgstr "显示 CCcam 信息"
 msgid "Show CI messages"
 msgstr "显示 CI 消息"
 
+msgid "Show CW notifications"
+msgstr "显示 CW 通知"
+
 msgid "Show Capabilities"
 msgstr "显示功能列表"
 
@@ -20116,7 +20121,7 @@ msgid "Show Web Link packages"
 msgstr "显示网页链接包"
 
 msgid "Show a dynamic collection across movie folders. With a movie database it uses indexed files; otherwise a read-only background task creates a snapshot."
-msgstr ""
+msgstr "跨影片文件夹显示动态合集；有影片数据库时使用已索引文件，否则由只读后台任务生成快照。"
 
 msgid "Show a spinning logo when the system is busy."
 msgstr "系统繁忙时显示旋转徽标。"
@@ -20161,7 +20166,7 @@ msgid "Show build information"
 msgstr "显示构建信息"
 
 msgid "Show cached movie counts and sizes. Update the cache explicitly from Movie maintenance in the context menu. Browsing does not scan subfolders."
-msgstr ""
+msgstr "显示缓存的影片数量和大小。可在上下文菜单中的“影片维护”手动更新缓存。浏览时不会扫描子文件夹。"
 
 #, python-format
 msgid "Show cards with uphop %s"
@@ -20246,7 +20251,7 @@ msgid "Show eventinfo plugins"
 msgstr "显示事件信息插件"
 
 msgid "Show existing movie bookmarks as virtual folder entries. Their targets are accessed only when opened."
-msgstr ""
+msgstr "将现有影片书签显示为虚拟文件夹条目。仅在打开时才访问其目标文件。"
 
 msgid "Show extended description"
 msgstr "显示扩展描述"
@@ -20400,7 +20405,7 @@ msgid "Show persistent InfoBar while paused"
 msgstr "暂停时永久显示信息栏"
 
 msgid "Show physical folders. Parent navigation, the trashcan, bookmarks, virtual collections and recognized movie structures remain accessible."
-msgstr ""
+msgstr "显示物理文件夹。上级导航、回收站、书签、虚拟合集以及已识别的影片结构仍可访问。"
 
 msgid "Show picon background color"
 msgstr "显示频道图标背景颜色"
@@ -20559,7 +20564,7 @@ msgid "Show the about screen"
 msgstr "显示关于界面"
 
 msgid "Show the cut copy suffix, such as _001, even when the recording title comes from metadata. This is not the number of chapter markers."
-msgstr ""
+msgstr "显示剪切副本后缀（如 _001），即使录制标题来自元数据也是如此。此编号并非章节标记的数量。"
 
 msgid "Show the last opkg command's output"
 msgstr "显示最后一个 opkg 命令的输出"
@@ -20638,6 +20643,9 @@ msgstr "显示插件浏览器。可在此设置已安装的插件"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "显示二维码，可在手机或电脑上打开在线手册"
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
+msgstr "当解扰密钥（CW）送达延迟或无法解锁频道时，屏幕弹出简短提示。详细信息始终写入调试日志。"
 
 msgid "Shows available plugins. Here you can download and install them"
 msgstr "显示可用插件。可在此下载和安装它们"
@@ -21454,6 +21462,9 @@ msgstr "开始离线解码"
 msgid "Start or Stop service"
 msgstr "启动或停止服务"
 
+msgid "Start or end multi selection"
+msgstr "开始或结束多选"
+
 msgid "Start or stop the selected swap"
 msgstr "启动或停止所选交换项"
 
@@ -22006,7 +22017,7 @@ msgid "Switch movie and file information"
 msgstr "切换影片和文件信息"
 
 msgid "Switch off HDMI sound when listening through an optical receiver."
-msgstr ""
+msgstr "通过光纤接收机收听时，关闭 HDMI 声音输出。"
 
 msgid "Switch off the TV to correct input"
 msgstr "关闭电视以纠正输入"
@@ -22094,9 +22105,6 @@ msgstr "时间同步方式"
 
 msgid "Synchronize system time using transponder or Internet."
 msgstr "使用转发器或互联网同步系统时间。"
-
-msgid "Synchronous"
-msgstr "同步"
 
 msgid "Syrian Arab Republic"
 msgstr "阿拉伯叙利亚共和国"
@@ -22612,6 +22620,9 @@ msgstr "完整影片已到达目标位置，但部分源文件无法移除。"
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
 msgstr "无法安全识别续录片段，两段录像均保留，不会合并。"
 
+msgid "The control word received does not open this channel"
+msgstr "收到的控制字无法解密此频道"
+
 msgid "The current time shift buffer is no longer available."
 msgstr "当前时移缓冲已不再可用。"
 
@@ -22747,16 +22758,16 @@ msgid "The panic channel was not found. Please select it again in Channel Select
 msgstr "未找到应急频道。请在频道选择设置中重新选择。"
 
 msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
-msgstr ""
+msgstr "频道图标目标位置的可用文件条目（inode）太少。请选择更小的频道图标包或其他存储设备。"
 
 msgid "The picon destination is read-only or does not have enough free space."
-msgstr ""
+msgstr "频道图标目标位置为只读或可用空间不足。"
 
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "频道图标目标位置必须位于现有频道图标目录之外。"
 
 msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
-msgstr ""
+msgstr "无法安装频道图标包。请检查镜像和目标位置上的安装位置、可用空间以及可用的文件条目（inode）。"
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -22822,7 +22833,7 @@ msgid "The running Enigma2 version cannot safely save an active time shift buffe
 msgstr "当前运行的Enigma2版本无法安全保存活动的时移缓冲。"
 
 msgid "The running image slot could not be identified. Nothing was flashed."
-msgstr ""
+msgstr "无法识别正在运行的镜像槽位，未刷写任何内容。"
 
 msgid "The running system's file system cannot be checked."
 msgstr "无法检查正在运行系统的文件系统。"
@@ -24111,7 +24122,7 @@ msgstr "乌克兰语"
 
 #, python-format
 msgid "Unable to access '%s'."
-msgstr ""
+msgstr "无法访问“%s”。"
 
 msgid "Unable to access the script directory."
 msgstr "无法访问脚本目录。"
@@ -25317,6 +25328,9 @@ msgstr "正在等待获取 IP 地址…"
 msgid "Waiting for partition"
 msgstr "正在等待分区"
 
+msgid "Waiting for recording to stop..."
+msgstr "正在等待录制停止……"
+
 msgid "Wake from Shutdown allowed"
 msgstr "允许从深度待机唤醒"
 
@@ -25740,9 +25754,6 @@ msgstr "启用时，此设置的权重大于“首选调谐器”。"
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "启用后，时移将在所选时间过后自动在后台启动。"
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
-msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "启用后，切换频道时会删除未使用的时移缓冲。禁用后，缓冲将按常规方式管理。保留临时缓冲不会生成永久录制。已保存的录制不受影响。"
@@ -26959,6 +26970,37 @@ msgstr "是（保留订阅源）"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "激进"
+
+#~ msgid "Back"
+#~ msgstr "返回"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "解码器发布策略"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "解码器启动超时"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr ""
+#~ "如何在切换到软件解扰时释放硬件解码器：\n"
+#~ "- **快速模式**：立即释放（切换频道更快）。\n"
+#~ "- **正常模式**：先执行彻底关闭（在某些设备上更稳定）。\n"
+#~ "- **激进模式**：在加密频道之间完全重置解扰器。"
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "在启动解码器之前等待第一个解扰密钥（CW）的最长时间。选择\"禁用\"将立即启动解码器，无需等待。"
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "选择如何处理解扰后的数据流。'自动'模式使用异步写入（CPU占用更低），如果内核不支持异步I/O则自动回退到同步模式。'同步'模式强制使用阻塞式写入（稳定，兼容性最好）。"
+
+#~ msgid "Select movie"
+#~ msgstr "选择影片"
+
+#~ msgid "Synchronous"
+#~ msgstr "同步"
 
 #~ msgid "Select a connected HDD or USB device for the picons."
 #~ msgstr "为频道图标选择一个已连接的 HDD 或 USB 设备。"
