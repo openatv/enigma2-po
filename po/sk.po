@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
-"PO-Revision-Date: 2026-12-12 21:33+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
+"PO-Revision-Date: 2026-12-14 13:45+0000\n"
 "Last-Translator: Marián Hikaník <marian-sk@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sk/>\n"
 "Language: sk\n"
@@ -373,6 +373,10 @@ msgstr "%d z %d kanálov obsiahnutých v DAB+ multiplexe"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "Dokončené zdroje: %d z %d"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr "%d z %d vybraných filmov sa práve nahráva."
 
 #, python-format
 msgid "%d package found."
@@ -1022,6 +1026,12 @@ msgstr "Dokončená úloha chce prepnúť zariadenie %s %s do pohotovostného re
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Dokončená úloha chce vypnúť zariadenie %s %s. Chcete ho vypnúť hneď?"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr "Kontrolné slovo bolo prijaté neskoro, prehrávanie už nemožno oddialiť"
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr "Kontrolné slovo bolo prijaté neskoro, prehrávanie je teraz oddialené"
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1695,9 +1705,6 @@ msgstr "Vekové hodnotenie"
 
 msgid "Aggregate data only"
 msgstr "Len zoskupiť údaje"
-
-msgid "Aggressive"
-msgstr "Agresívne"
 
 msgid "Akan"
 msgstr "akančina"
@@ -2530,8 +2537,8 @@ msgstr "Modré tlačidlo: krátke/dlhé stlačenie"
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "Späť"
+msgid "Back / Clear movie selection"
+msgstr "Späť / vyčistiť výber filmu"
 
 msgid "Back USB"
 msgstr "USB vzadu"
@@ -3225,6 +3232,9 @@ msgstr "Rýchlosť/jadrá CPU"
 
 msgid "CPU temperature"
 msgstr "Teplota CPU"
+
+msgid "CW delay compensation"
+msgstr "Kompenzácia oneskorenia CW"
 
 msgid "CaID: "
 msgstr "CaID: "
@@ -4294,6 +4304,9 @@ msgstr "Sprievodné súbory sú zdieľané viacerými mediálnymi súbormi. Vari
 
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilita a emulácia"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr "Oddialením prehrávania sa vykompenzujú neskoro doručené dekódovacie kľúče (CW). Voľba 'Automaticky' začína na desatine sekundy a oneskorenie sa zvyšuje, ak kľúč dorazil neskoro, až na päť sekúnd. Fixnou hodnotou sa každé prepnutie kanála oneskorí o daný čas. Prejaví sa to pri ďalšom prepnutí."
 
 msgid "Compiled by"
 msgstr "Skompiloval"
@@ -5732,14 +5745,8 @@ msgstr "Denníky o ladení"
 msgid "Debug log time format *"
 msgstr "Formát času v denníku pre ladenie *"
 
-msgid "Decoder release strategy"
-msgstr "Stratégia uvoľnenia dekodéra"
-
 msgid "Decoder start delay"
 msgstr "Oneskorenie spustenia dekodéra"
-
-msgid "Decoder start timeout"
-msgstr "Časový limit pre spustenie dekodéra"
 
 msgid "Decryption & Parental Control"
 msgstr "Dekódovanie a rodičovská kontrola"
@@ -6050,6 +6057,9 @@ msgstr "Vymazať denník"
 
 msgid "Delete only highlighted file"
 msgstr "Vymazať len zvýraznený súbor"
+
+msgid "Delete only movies not being recorded"
+msgstr "Vymazať iba filmy, ktoré nie sú nahrávané"
 
 msgid "Delete play list entry"
 msgstr "Vymazať položku playlistu"
@@ -7277,9 +7287,6 @@ msgstr "Povoliť OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Zapnúť Quad PiP"
 
-msgid "Enable SoftCSA"
-msgstr "Povoliť SoftCSA"
-
 msgid "Enable Swap at startup"
 msgstr "Povoliť odkladací súbor pri spúšťaní"
 
@@ -8241,6 +8248,9 @@ msgstr "Ukončiť Správcu súborov"
 
 msgid "Exit Movie Selection"
 msgstr "Zatvoriť zoznam filmov"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr "Opustiť výber filmu/vyčistiť výber filmu"
 
 msgid "Exit Quad Channel Selection"
 msgstr "Ukončiť výber Quad-kanála"
@@ -9896,9 +9906,6 @@ msgstr "Hodiny Minúty"
 
 msgid "Hours Minutes Seconds"
 msgstr "Hodiny Minúty Sekundy"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Spôsob uvoľnenia hardvérového dekodéra pri prepnutí na softvérové dekódovanie. Voľbou 'Rýchlo' dôjde k okamžitému uvoľneniu (rýchlejšie prepínanie). Voľba 'Normálne' vykoná najskôr čisté vypnutie (stabilnejšie pri niektorých prijímačoch). Voľba 'Agresívne' vykoná úplný reset súčasti na dekódovanie medzi kódovanými kanálmi."
 
 msgid "Http(s) stream start delay"
 msgstr "Oneskorenie spustenia http(s) streamu"
@@ -11862,9 +11869,6 @@ msgstr "Maximálny počet dní v EPG"
 
 msgid "Maximum space used (MB)"
 msgstr "Maximálna použitá veľkosť (MB):"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Max. čas čakania na prvý dekódovací kľúč (CW) pred spustením dekodéra. Voľbou 'Vypnuté' spustíte dekodér ihneď, bez čakania."
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14038,6 +14042,9 @@ msgstr "Otvoriť menu pre zoraďovanie súborov"
 
 msgid "Open selected movie or series"
 msgstr "Otvoriť vybraný film alebo seriál"
+
+msgid "Open selected movie or series / Mark or unmark movie"
+msgstr "Otvoriť vybraný film alebo seriál/označiť alebo odznačiť film"
 
 msgid "Open service list and select next service"
 msgstr "Otvoriť zoznam staníc a vybrať ďalší kanál"
@@ -18335,9 +18342,6 @@ msgstr "Vyberte, ako rýchlo sa má parabola presúvať medzi družicami."
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Vyberte, ako sa budú tlačidlá so šípkami („NAHOR“, „NADOL“, „DOĽAVA“ a „DOPRAVA“) správať počas vyhľadávania."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Vyberte, ako sa spracuje tok dekódovaných údajov. Pri voľbe 'Automaticky' sú zápisy asynchrónne (menšie vyťaženie CPU) s automatickým návratom na synchrónne, ak nie je podporovaný kernel AIO. Pri voľbe 'Synchrónne' sa vynútia blokové zápisy (stabilné, najlepšia kompatibilita)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Vyberte, ako sa budú počas vyhľadávania správať číselné tlačidlá."
 
@@ -18422,8 +18426,8 @@ msgstr "Vybrať poslednú prehliadanú stanicu"
 msgid "Select maintenance candidates"
 msgstr "Vybrať kandidátov na údržbu"
 
-msgid "Select movie"
-msgstr "Vyberte film"
+msgid "Select movie / Mark or unmark movie"
+msgstr "Vybrať film/označiť alebo odznačiť film"
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Vyberte informáciu o filme alebo obale/grafike pre displej prijímača. Menšie displeje zobrazia text."
@@ -19967,6 +19971,9 @@ msgstr "Zobraziť informácie o CCcam"
 msgid "Show CI messages"
 msgstr "Zobraziť správy CI"
 
+msgid "Show CW notifications"
+msgstr "Zobraziť notifikácie pre CW"
+
 msgid "Show Capabilities"
 msgstr "Zobraziť schopnosti"
 
@@ -20685,6 +20692,9 @@ msgstr "Zobrazenie prehliadača pluginov. Tu môžete nastaviť nainštalované 
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Zobrazí sa QR kód na otvorenie online manuálu na vašom telefóne alebo PC"
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
+msgstr "Zobrazí krátku správu pri oneskorenom doručení dekódovacieho kľúča (CW), alebo ak sa kanál neotvorí. Podrobnosti sa zapíšu do záznamu pre ladenie."
 
 msgid "Shows available plugins. Here you can download and install them"
 msgstr "Zobrazenie dostupných pluginov. Tu ich môžete stiahnuť a nainštalovať"
@@ -21505,6 +21515,9 @@ msgstr "Spustiť offline dekódovanie"
 msgid "Start or Stop service"
 msgstr "Spustiť alebo zastaviť službu"
 
+msgid "Start or end multi selection"
+msgstr "Spustiť alebo ukončiť viacnásobný výber"
+
 msgid "Start or stop the selected swap"
 msgstr "Spustiť alebo zastaviť vybraný swap"
 
@@ -22146,9 +22159,6 @@ msgstr "Synchronizovať čas pomocou"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Synchronizácia systémového času pomocou transpondéra alebo internetu."
 
-msgid "Synchronous"
-msgstr "Synchrónne"
-
 msgid "Syrian Arab Republic"
 msgstr "Sýrska arabská republika"
 
@@ -22662,6 +22672,9 @@ msgstr "Celý film je v cieľovom umiestnení, ale niektoré zdrojové súbory s
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
 msgstr "Pokračovanie nahrávania nebolo možné bezpečne identifikovať. Obidve nahrávky boli zachované a nezlúčia sa."
+
+msgid "The control word received does not open this channel"
+msgstr "Prijatým kontrolným slovom sa neotvára tento kanál"
 
 msgid "The current time shift buffer is no longer available."
 msgstr "Aktuálna vyrovnávacia pamäť pre timeshift už nie je dostupná."
@@ -25369,6 +25382,9 @@ msgstr "Čaká sa na IP adresu..."
 msgid "Waiting for partition"
 msgstr "Čaká sa na partíciu"
 
+msgid "Waiting for recording to stop..."
+msgstr "Čaká sa na zastavenie nahrávky..."
+
 msgid "Wake from Shutdown allowed"
 msgstr "Prebudenie zo stavu vypnutia je povolené"
 
@@ -25792,9 +25808,6 @@ msgstr "Ak povolené, toto nastavenie má väčšiu váhu ako 'Preferovaný tune
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Ak je povolené, timeshift sa automaticky spustí na pozadí po vybranom čase."
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
-msgstr "Ak je povolené, zapne sa softvérové dešifrovanie služieb CSA-ALT."
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Ak je povolené, tak sa pri zmene stanice/služby vymažú nepoužité vyrov. pamäte pre timeshift. Ak je vypnuté, budú sa pamäte spravovať bežným spôsobom. Zachovaním dočasných vyrovnávacích pamätí nevznikajú trvalé nahrávky. Uložené nahrávky zostanú neporušené."
@@ -27012,6 +27025,39 @@ msgstr "áno (zachovať zdroje)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Agresívne"
+
+#~ msgid "Back"
+#~ msgstr "Späť"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Stratégia uvoľnenia dekodéra"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Časový limit pre spustenie dekodéra"
+
+#~ msgid "Enable SoftCSA"
+#~ msgstr "Povoliť SoftCSA"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Spôsob uvoľnenia hardvérového dekodéra pri prepnutí na softvérové dekódovanie. Voľbou 'Rýchlo' dôjde k okamžitému uvoľneniu (rýchlejšie prepínanie). Voľba 'Normálne' vykoná najskôr čisté vypnutie (stabilnejšie pri niektorých prijímačoch). Voľba 'Agresívne' vykoná úplný reset súčasti na dekódovanie medzi kódovanými kanálmi."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Max. čas čakania na prvý dekódovací kľúč (CW) pred spustením dekodéra. Voľbou 'Vypnuté' spustíte dekodér ihneď, bez čakania."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Vyberte, ako sa spracuje tok dekódovaných údajov. Pri voľbe 'Automaticky' sú zápisy asynchrónne (menšie vyťaženie CPU) s automatickým návratom na synchrónne, ak nie je podporovaný kernel AIO. Pri voľbe 'Synchrónne' sa vynútia blokové zápisy (stabilné, najlepšia kompatibilita)."
+
+#~ msgid "Select movie"
+#~ msgstr "Vyberte film"
+
+#~ msgid "Synchronous"
+#~ msgstr "Synchrónne"
+
+#~ msgid "When enabled, turn on the software descrambling of CSA-ALT services."
+#~ msgstr "Ak je povolené, zapne sa softvérové dešifrovanie služieb CSA-ALT."
 
 #~ msgid "Select a connected HDD or USB device for the picons."
 #~ msgstr "Vyberte pripojený HDD alebo USB pre pikony."
