@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11 18:41+0000\n"
+"POT-Creation-Date: 2026-12-12 21:01+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: Petr Turek <turekdesign99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/cs/>\n"
@@ -372,6 +372,10 @@ msgstr "%d z %d kanálů obsahovalo soubor DAB+"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "Dokončeno %d z %d kanálů"
+
+#, python-format
+msgid "%d of %d selected movies are being recorded."
+msgstr ""
 
 #, python-format
 msgid "%d package found."
@@ -1021,6 +1025,12 @@ msgstr "Dokončený úkol chce nastavit váš %s %s do pohotovostního režimu. 
 #, python-format
 msgid "A completed task wants to shut down your %s %s. Shutdown now?"
 msgstr "Dokončený úkol chce vypnout váš %s %s. Vypnout nyní?"
+
+msgid "A control word arrived too late, playback cannot be delayed further"
+msgstr ""
+
+msgid "A control word arrived too late, playback is now delayed further"
+msgstr ""
 
 #, python-format
 msgid "A crash log was %s created in '%s'"
@@ -1694,9 +1704,6 @@ msgstr "Věkové omezení"
 
 msgid "Aggregate data only"
 msgstr "Odesílají se pouze souhrnná (anonymní) data"
-
-msgid "Aggressive"
-msgstr "Agresivní"
 
 msgid "Akan"
 msgstr "Akan"
@@ -2529,8 +2536,8 @@ msgstr "Modré tlačítko - stisk: Krátký/Dlouhý"
 msgid "BSSID"
 msgstr "BSSID"
 
-msgid "Back"
-msgstr "Zpět"
+msgid "Back / Clear movie selection"
+msgstr ""
 
 msgid "Back USB"
 msgstr "Zadní USB port"
@@ -3224,6 +3231,9 @@ msgstr "CPU rychlost/jádra"
 
 msgid "CPU temperature"
 msgstr "Teplota CPU"
+
+msgid "CW delay compensation"
+msgstr ""
 
 msgid "CaID: "
 msgstr "CaID "
@@ -4293,6 +4303,9 @@ msgstr "Doprovodné soubory sdílí více mediálních souborů. Po vyřešení 
 
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilita a emulace"
+
+msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+msgstr ""
 
 msgid "Compiled by"
 msgstr "Zkompiloval"
@@ -5731,14 +5744,8 @@ msgstr "Zprávy chyb"
 msgid "Debug log time format *"
 msgstr "Formát času protokolu ladění *"
 
-msgid "Decoder release strategy"
-msgstr "Strategie uvolnění dekodéru"
-
 msgid "Decoder start delay"
 msgstr "Zpoždění spuštění dekodéru"
-
-msgid "Decoder start timeout"
-msgstr "Časový limit spuštění dekodéru"
 
 msgid "Decryption & Parental Control"
 msgstr "Dekódování a rodičovská ochrana"
@@ -6049,6 +6056,9 @@ msgstr "Smazat protokol"
 
 msgid "Delete only highlighted file"
 msgstr "Smazat pouze zvýrazněný soubor"
+
+msgid "Delete only movies not being recorded"
+msgstr ""
 
 msgid "Delete play list entry"
 msgstr "Odstranit záznam v seznamu přehrávání"
@@ -7276,9 +7286,6 @@ msgstr "Povolit OpenTV EPG"
 msgid "Enable Quad PiP"
 msgstr "Povolit Quad PiP"
 
-msgid "Enable SoftCSA"
-msgstr ""
-
 msgid "Enable Swap at startup"
 msgstr "Zapnout odkládání při startu"
 
@@ -8240,6 +8247,9 @@ msgstr "Ukončit File Commander"
 
 msgid "Exit Movie Selection"
 msgstr "Zavřít seznam filmů"
+
+msgid "Exit Movie Selection / Clear movie selection"
+msgstr ""
 
 msgid "Exit Quad Channel Selection"
 msgstr "Ukončit výběr čtyř kanálů"
@@ -9895,9 +9905,6 @@ msgstr "Hod Min"
 
 msgid "Hours Minutes Seconds"
 msgstr "Hod Min Sek"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Jak uvolnit hardwarový dekodér při přepnutí na softwarové dekodování. „Rychlé“ uvolní okamžitě (rychlejší přepínání). „Normální“ provede nejprve čisté vypnutí (u některých přijímačů stabilnější). „Agresivní“ provede úplný reset dekodéru mezi šifrovanými kanály."
 
 msgid "Http(s) stream start delay"
 msgstr "Zpoždění spuštění streamu Http(s)"
@@ -11861,9 +11868,6 @@ msgstr "Maximální počet dní EPG"
 
 msgid "Maximum space used (MB)"
 msgstr "Maximální použitá velikost (MB):"
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Maximální doba čekání na první dekódovací klíč (CW) před spuštěním dekodéru. „Zakázáno“ spustí dekodér okamžitě bez čekání."
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -14037,6 +14041,9 @@ msgstr "Otevřít nabídku řazení souborů"
 
 msgid "Open selected movie or series"
 msgstr "Otevřít vybraný film nebo seriál"
+
+msgid "Open selected movie or series / Mark or unmark movie"
+msgstr ""
 
 msgid "Open service list and select next service"
 msgstr "Otevřít přehled programů a vybrat další kanál"
@@ -18334,9 +18341,6 @@ msgstr "Vyberte, jak rychle se má parabola pohybovat mezi satelity."
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Vyberte, jak se budou tlačítka se šipkami („NAHORU“, „DOLŮ“, „VLEVO“ a „VPRAVO“) chovat během vyhledávání."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Vyberte, jak se má zpracovávat dekódovaný datový proud. Možnost „Automaticky“ používá asynchronní zápisy (nižší využití CPU) s automatickým návratem k synchronnímu režimu, pokud není podporován jádrový AIO. Možnost „Synchronně“ vynutí blokování zápisů (stabilní, nejvíce kompatibilní)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Vyberte, jak se budou číselná tlačítka chovat během vyhledávání."
 
@@ -18421,8 +18425,8 @@ msgstr "Vyberte naposledy prohlíženou službu"
 msgid "Select maintenance candidates"
 msgstr "Vyberte kandidáty na údržbu"
 
-msgid "Select movie"
-msgstr "Vyberte film"
+msgid "Select movie / Mark or unmark movie"
+msgstr ""
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Vyberte informace o filmu nebo kresbu pro displej přijímače. Malé displeje se vrátí k rozložení textu."
@@ -19966,6 +19970,9 @@ msgstr "Zobrazit informace CCcam"
 msgid "Show CI messages"
 msgstr "Zobrazit zprávy CI"
 
+msgid "Show CW notifications"
+msgstr ""
+
 msgid "Show Capabilities"
 msgstr "Zobrazit možnosti"
 
@@ -20684,6 +20691,9 @@ msgstr "Zobrazí pluginy a můžete je zde i nainstalovat a nastavit"
 
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Zobrazí QR kód pro otevření online manuálu v telefonu nebo počítači"
+
+msgid "Shows a short message on screen when a descrambling key (CW) arrives too late or does not open the channel. The details are always written to the debug log."
+msgstr ""
 
 msgid "Shows available plugins. Here you can download and install them"
 msgstr "Zobrazí dostupné pluginy. Zde si je můžete stáhnout a nainstalovat"
@@ -21504,6 +21514,9 @@ msgstr "Spustit offline dekódování"
 msgid "Start or Stop service"
 msgstr "Spustit nebo zastavit službu"
 
+msgid "Start or end multi selection"
+msgstr ""
+
 msgid "Start or stop the selected swap"
 msgstr "Spustit nebo zastavit vybraný swap"
 
@@ -22145,9 +22158,6 @@ msgstr "Čas synchronizovat s"
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Synchronizovat systémový čas pomocí transpondéru nebo internetu."
 
-msgid "Synchronous"
-msgstr "Synchronní"
-
 msgid "Syrian Arab Republic"
 msgstr "Syrská Arabská republika"
 
@@ -22661,6 +22671,9 @@ msgstr "Celý film je v cílovém umístění, ale některé zdrojové soubory s
 
 msgid "The continuation recording could not be identified safely. Both recordings have been kept and will not be merged."
 msgstr "Pokračovací záznam nebylo možné bezpečně identifikovat. Obě nahrávky byly uchovány a nebudou sloučeny."
+
+msgid "The control word received does not open this channel"
+msgstr ""
 
 msgid "The current time shift buffer is no longer available."
 msgstr "Aktuální vyrovnávací paměť časového posunu již není k dispozici."
@@ -25368,6 +25381,9 @@ msgstr "Čekání na IP adresu..."
 msgid "Waiting for partition"
 msgstr "Čeká se na oddíl"
 
+msgid "Waiting for recording to stop..."
+msgstr ""
+
 msgid "Wake from Shutdown allowed"
 msgstr "Probuzení z hlubokého spánku je povoleno"
 
@@ -25791,9 +25807,6 @@ msgstr "Jestliže je povoleno, toto nastavení má větší váhu než 'Preferov
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Je-li povoleno, časový posun se po uplynutí vybraného času automaticky spustí na pozadí."
-
-msgid "When enabled, turn on the software descrambling of CSA-ALT services."
-msgstr ""
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Je-li povoleno, nepoužité vyrovnávací paměti časového posunu se při změně služeb smažou. Když je zakázáno, jsou vyrovnávací paměti spravovány jako obvykle. Uchovávání dočasných vyrovnávacích pamětí nevytváří trvalé záznamy. Uložené nahrávky nejsou ovlivněny."
@@ -27011,6 +27024,33 @@ msgstr "ano (uchovat zdroje)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Aggressive"
+#~ msgstr "Agresivní"
+
+#~ msgid "Back"
+#~ msgstr "Zpět"
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Strategie uvolnění dekodéru"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Časový limit spuštění dekodéru"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Jak uvolnit hardwarový dekodér při přepnutí na softwarové dekodování. „Rychlé“ uvolní okamžitě (rychlejší přepínání). „Normální“ provede nejprve čisté vypnutí (u některých přijímačů stabilnější). „Agresivní“ provede úplný reset dekodéru mezi šifrovanými kanály."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Maximální doba čekání na první dekódovací klíč (CW) před spuštěním dekodéru. „Zakázáno“ spustí dekodér okamžitě bez čekání."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Vyberte, jak se má zpracovávat dekódovaný datový proud. Možnost „Automaticky“ používá asynchronní zápisy (nižší využití CPU) s automatickým návratem k synchronnímu režimu, pokud není podporován jádrový AIO. Možnost „Synchronně“ vynutí blokování zápisů (stabilní, nejvíce kompatibilní)."
+
+#~ msgid "Select movie"
+#~ msgstr "Vyberte film"
+
+#~ msgid "Synchronous"
+#~ msgstr "Synchronní"
 
 #~ msgid "Select a connected HDD or USB device for the picons."
 #~ msgstr "Vyberte připojený pevný disk nebo USB zařízení pro picony."
