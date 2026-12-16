@@ -22,8 +22,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:01+0000\n"
-"PO-Revision-Date: 2026-12-13 09:36+0000\n"
+"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"PO-Revision-Date: 2026-12-16 00:56+0000\n"
 "Last-Translator: Makumbo <makumbo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/de/>\n"
 "Language: de\n"
@@ -536,6 +536,10 @@ msgstr "%s (zwischengespeichert)"
 #, python-format
 msgid "%s (motor)"
 msgstr "%s (Motor)"
+
+#, python-format
+msgid "%s (second attempt)"
+msgstr "%s (zweiter Versuch)"
 
 #, python-format
 msgid "%s - Setup"
@@ -2534,6 +2538,9 @@ msgstr "Automatischer Suchlauf"
 
 msgid "Automatic Service Searching"
 msgstr "Automatischer Sendersuchlauf"
+
+msgid "Automatic frequency correction"
+msgstr "Automatische Frequenzkorrektur"
 
 msgid "Automatic gain"
 msgstr "Automatische Verstärkung"
@@ -6488,6 +6495,9 @@ msgstr "Gerätename:"
 msgid "Device number"
 msgstr "Gerätenummer"
 
+msgid "Device tree"
+msgstr "Gerätebaum"
+
 #, python-format
 msgid "Device: %s"
 msgstr "Gerät: %s"
@@ -7676,6 +7686,9 @@ msgstr "Debug-Log aktivieren *"
 
 msgid "Enable digital downmix"
 msgstr "Dolby-Digital-Downmix aktivieren"
+
+msgid "Enable dmxcsa"
+msgstr "dmxcsa aktivieren"
 
 msgid "Enable extended cut file support"
 msgstr "Erweiterte Schnittdateiunterstützung aktivieren"
@@ -11602,6 +11615,12 @@ msgstr "Lettisch"
 msgid "Layout And Fonts"
 msgstr "Layout und Schriftarten"
 
+msgid "Learn the USB tuner's frequency offset from a stable DAB+ signal and apply it the next time the tuner starts. Disable this to use a manual offset."
+msgstr "Den Frequenzversatz des USB-Tuners anhand eines stabilen DAB+-Signals ermitteln und diesen beim nächsten Start des Tuners anwenden. Diese Option deaktivieren, um einen manuellen Versatz zu verwenden."
+
+msgid "Learned frequency correction"
+msgstr "Gelernte Frequenzkorrektur"
+
 msgid "Leave"
 msgstr "Trennen"
 
@@ -13928,6 +13947,9 @@ msgstr "Kein Standby"
 msgid "No storage or hard disks detected."
 msgstr "Keine Datenträger gefunden!"
 
+msgid "No suitable MultiBoot slots are available for flashing."
+msgstr "Keine passenden MultiBoot-Steckplätze zum Flashen verfügbar."
+
 msgid "No suitable backup locations found!"
 msgstr "Keinen passenden Speicherort für die Sicherung gefunden!"
 
@@ -14179,6 +14201,9 @@ msgstr "Nicht festgelegt"
 
 msgid "Not tested:"
 msgstr "Nicht getestet:"
+
+msgid "Not yet measured"
+msgstr "Noch nicht gemessen"
 
 msgid "Nothing"
 msgstr "Nichts"
@@ -17465,6 +17490,10 @@ msgstr ""
 
 msgid "Replace the static radio background with pictures transmitted by the current DAB+ station."
 msgstr "Den statischen Radiohintergrund durch Bilder ersetzen, die vom aktuell empfangenen DAB+-Sender übertragen werden."
+
+#, python-format
+msgid "Repository: %s"
+msgstr "Repository: %s"
 
 msgid "Require a PIN code before resetting the receiver configuration."
 msgstr "Vor dem Zurücksetzen der Receiverkonfiguration eine PIN abfragen."
@@ -23937,6 +23966,9 @@ msgstr "Das Dateisystem des laufenden Systems kann nicht überprüft werden."
 msgid "The saved PIN was cleared."
 msgstr "Die PIN wurde zurückgesetzt."
 
+msgid "The selected MultiBoot slot is unavailable. Nothing was flashed."
+msgstr "Der ausgewählte MultiBoot-Steckplatz ist nicht verfügbar! Es wurde nichts geflasht."
+
 msgid ""
 "The selected channel doesn't support VPS for manually programmed timers!\n"
 " Do you really want to enable VPS?"
@@ -27002,6 +27034,9 @@ msgstr "Wenn diese Einstellung aktiviert ist, hat sie eine höhere Priorität al
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Wenn aktiviert, startet Timeshift nach der ausgewählten Zeit automatisch im Hintergrund."
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
+msgstr "Wenn aktiviert, wird die Software-Entschlüsselung von CSA-ALT-Diensten eingeschaltet. Die Änderung wird beim nächsten Senderwechsel wirksam."
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Wenn aktiviert, werden unbenutzte Timeshift-Puffer beim Senderwechsel gelöscht, ansonsten werden sie wie gewohnt verwaltet. Das Aufbewahren temporärer Puffer erzeugt keine dauerhaften Aufnahmen. Gespeicherte Aufnahmen sind davon nicht betroffen."
