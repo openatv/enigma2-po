@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:01+0000\n"
-"PO-Revision-Date: 2026-12-14 13:45+0000\n"
+"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: Mark Stone <mstone@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -517,6 +517,10 @@ msgstr "%s（已缓存）"
 #, python-format
 msgid "%s (motor)"
 msgstr "%s（马达）"
+
+#, python-format
+msgid "%s (second attempt)"
+msgstr "%s（第二次尝试）"
 
 #, python-format
 msgid "%s - Setup"
@@ -2393,6 +2397,9 @@ msgstr "自动扫描"
 
 msgid "Automatic Service Searching"
 msgstr "自动搜索频道"
+
+msgid "Automatic frequency correction"
+msgstr "自动频率校正"
 
 msgid "Automatic gain"
 msgstr "自动增益"
@@ -6209,6 +6216,9 @@ msgstr "设备名:"
 msgid "Device number"
 msgstr "设备编号"
 
+msgid "Device tree"
+msgstr "设备树"
+
 #, python-format
 msgid "Device: %s"
 msgstr "设备：%s"
@@ -7331,6 +7341,9 @@ msgstr "启用调试日志 *"
 
 msgid "Enable digital downmix"
 msgstr "启用数字缩混"
+
+msgid "Enable dmxcsa"
+msgstr "启用 dmxcsa"
 
 msgid "Enable extended cut file support"
 msgstr "启用扩展剪辑文件支持"
@@ -11113,6 +11126,12 @@ msgstr "拉脱维亚语"
 msgid "Layout And Fonts"
 msgstr "布局与字体"
 
+msgid "Learn the USB tuner's frequency offset from a stable DAB+ signal and apply it the next time the tuner starts. Disable this to use a manual offset."
+msgstr "从稳定的 DAB+ 信号中学习 USB 调谐器的频率偏移，并在下次调谐器启动时应用。禁用此项以使用手动偏移。"
+
+msgid "Learned frequency correction"
+msgstr "已学习的频率校正"
+
 msgid "Leave"
 msgstr "离开"
 
@@ -13309,6 +13328,9 @@ msgstr "不待机"
 msgid "No storage or hard disks detected."
 msgstr "未检测到存储或硬盘。"
 
+msgid "No suitable MultiBoot slots are available for flashing."
+msgstr "没有合适的多系统引导槽位可用。"
+
 msgid "No suitable backup locations found!"
 msgstr "找不到合适的备份位置！"
 
@@ -13544,6 +13566,9 @@ msgstr "未设置"
 
 msgid "Not tested:"
 msgstr "未测试："
+
+msgid "Not yet measured"
+msgstr "尚未测量"
 
 msgid "Nothing"
 msgstr "什么也没有"
@@ -16638,6 +16663,10 @@ msgstr ""
 
 msgid "Replace the static radio background with pictures transmitted by the current DAB+ station."
 msgstr "用当前 DAB+ 电台传输的图片替换静态广播背景。"
+
+#, python-format
+msgid "Repository: %s"
+msgstr "仓库：%s"
 
 msgid "Require a PIN code before resetting the receiver configuration."
 msgstr "重置接收机配置前需要输入 PIN 码。"
@@ -22841,6 +22870,9 @@ msgstr "无法检查正在运行系统的文件系统。"
 msgid "The saved PIN was cleared."
 msgstr "已清除保存的 PIN 码。"
 
+msgid "The selected MultiBoot slot is unavailable. Nothing was flashed."
+msgstr "所选的多系统引导槽位不可用。未刷写任何内容。"
+
 msgid ""
 "The selected channel doesn't support VPS for manually programmed timers!\n"
 " Do you really want to enable VPS?"
@@ -25754,6 +25786,9 @@ msgstr "启用时，此设置的权重大于“首选调谐器”。"
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "启用后，时移将在所选时间过后自动在后台启动。"
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
+msgstr "启用后，开启 CSA-ALT 频道的软件解扰。下次切换频道时生效。"
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "启用后，切换频道时会删除未使用的时移缓冲。禁用后，缓冲将按常规方式管理。保留临时缓冲不会生成永久录制。已保存的录制不受影响。"

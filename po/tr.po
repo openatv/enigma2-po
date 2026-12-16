@@ -18,8 +18,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 21:01+0000\n"
-"PO-Revision-Date: 2026-12-14 13:45+0000\n"
+"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: mcilo <mcilo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/tr/>\n"
 "Language: tr\n"
@@ -503,6 +503,10 @@ msgstr "%s (önbelleğe alınmış)"
 #, python-format
 msgid "%s (motor)"
 msgstr "%s (motorlu)"
+
+#, python-format
+msgid "%s (second attempt)"
+msgstr "%s (ikinci deneme)"
 
 #, python-format
 msgid "%s - Setup"
@@ -2473,6 +2477,9 @@ msgstr "Otomatik Tarama"
 
 msgid "Automatic Service Searching"
 msgstr "Otomatik Kanal Arama"
+
+msgid "Automatic frequency correction"
+msgstr "Otomatik frekans düzeltme"
 
 msgid "Automatic gain"
 msgstr "Otomatik kazanım"
@@ -6407,6 +6414,9 @@ msgstr "Cihaz ismi:"
 msgid "Device number"
 msgstr "Cihaz numarası"
 
+msgid "Device tree"
+msgstr "Aygıt ağacı"
+
 #, python-format
 msgid "Device: %s"
 msgstr "Cihaz: %s"
@@ -7584,6 +7594,9 @@ msgstr "Hata ayıklama günlüğünü etkinleştir *"
 
 msgid "Enable digital downmix"
 msgstr "Dijital downmix'i etkinleştir"
+
+msgid "Enable dmxcsa"
+msgstr "dmxcsa'yı etkinleştir"
 
 msgid "Enable extended cut file support"
 msgstr "Genişletilmiş kesim dosyası desteğini etkinleştirin"
@@ -11508,6 +11521,12 @@ msgstr "Letonca"
 msgid "Layout And Fonts"
 msgstr "Düzen ve Yazı Tipleri"
 
+msgid "Learn the USB tuner's frequency offset from a stable DAB+ signal and apply it the next time the tuner starts. Disable this to use a manual offset."
+msgstr "USB tunerin frekans sapmasını kararlı bir DAB+ sinyalinden öğrenin ve tuner bir sonraki kez başlatıldığında bu değeri uygulayın. Manuel bir sapma değeri kullanmak için bu özelliği devre dışı bırakın."
+
+msgid "Learned frequency correction"
+msgstr "Öğrenilmiş frekans düzeltmesi"
+
 msgid "Leave"
 msgstr "Ayrılmak"
 
@@ -13809,6 +13828,9 @@ msgstr "Bekleme yok"
 msgid "No storage or hard disks detected."
 msgstr "Herhangi bir depolama aygıtı veya sabit disk algılanmadı."
 
+msgid "No suitable MultiBoot slots are available for flashing."
+msgstr "Yükleme işlemi için uygun MultiBoot yuvası bulunmuyor."
+
 msgid "No suitable backup locations found!"
 msgstr "Uygun yedekleme konumu bulunamadı!"
 
@@ -14059,6 +14081,9 @@ msgstr "Ayarlanmadı"
 
 msgid "Not tested:"
 msgstr "Test edilmedi:"
+
+msgid "Not yet measured"
+msgstr "Henüz ölçülmedi"
 
 msgid "Nothing"
 msgstr "Yok"
@@ -17290,6 +17315,10 @@ msgstr ""
 
 msgid "Replace the static radio background with pictures transmitted by the current DAB+ station."
 msgstr "Statik radyo arka planını, mevcut DAB+ istasyonu tarafından iletilen resimlerle değiştirin."
+
+#, python-format
+msgid "Repository: %s"
+msgstr "Depo: %s"
 
 msgid "Require a PIN code before resetting the receiver configuration."
 msgstr "Alıcının yapılandırmasını sıfırlamadan önce bir PIN kodu gerektirir."
@@ -23682,6 +23711,9 @@ msgstr "Çalışan sistemin dosya sistemi denetlenemez."
 msgid "The saved PIN was cleared."
 msgstr "Kaydedilen PIN kodu silindi."
 
+msgid "The selected MultiBoot slot is unavailable. Nothing was flashed."
+msgstr "Seçilen MultiBoot yuvası kullanılamıyor. Herhangi bir yazılım yüklemesi gerçekleştirilmedi."
+
 msgid ""
 "The selected channel doesn't support VPS for manually programmed timers!\n"
 " Do you really want to enable VPS?"
@@ -26694,6 +26726,9 @@ msgstr "Bu özellik etkinleştirildiğinde, bu ayar 'Tercih edilen tuner' ayarı
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Etkinleştirildiğinde, zaman kaydırma seçilen sürenin ardından arka planda otomatik olarak başlar."
+
+msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
+msgstr "Etkinleştirildiğinde, CSA-ALT hizmetlerinin yazılımsal şifre çözme işlemini açar. Bir sonraki kanal değişiminde geçerli olur."
 
 msgid "When enabled, unused time shift buffers are deleted when changing services. When disabled, the buffers are managed as normal. Keeping temporary buffers does not create permanent recordings. Saved recordings are not affected."
 msgstr "Etkinleştirildiğinde, kanal değiştirilirken kullanılmayan zaman kaydırma arabellekleri silinir. Devre dışı bırakıldığında arabellekler normal şekilde yönetilir. Geçici arabelleklerin tutulması kalıcı kayıtlar oluşturmaz. Kaydedilen kayıtlar etkilenmez."
