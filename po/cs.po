@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: Petr Turek <turekdesign99@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/cs/>\n"
@@ -339,12 +339,15 @@ msgid "%d min recorded"
 msgstr "Zaznamenáno %d minut"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d filmů"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "Vybráno %d filmů"
+msgid "%d movies"
+msgstr "%d filmů"
 
 #, python-format
 msgid "%d ms"
@@ -4311,9 +4314,6 @@ msgstr "Doprovodné soubory sdílí více mediálních souborů. Po vyřešení 
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilita a emulace"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr ""
-
 msgid "Compiled by"
 msgstr "Zkompiloval"
 
@@ -5960,6 +5960,9 @@ msgstr "Zpoždění:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Prodleva: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Smazat"
@@ -8545,6 +8548,10 @@ msgstr "Rodina"
 #, python-format
 msgid "Fan %d"
 msgstr "Vent. %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Fantasy"
@@ -13317,8 +13324,11 @@ msgstr "Nebyly nalezeny žádné odpovídající názvy míst"
 msgid "No movie description is available to create an EIT file."
 msgstr "Pro vytvoření souboru EIT není k dispozici žádný popis filmu."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Nebyly nalezeny žádné filmy. Chcete-li zobrazit nenaskenované nahrávky, vyberte soubory a složky z nabídky Zobrazit."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Nejsou povoleny/dostupné žádné síťové adaptéry!"
@@ -16298,9 +16308,6 @@ msgstr "Obnovit informace o stavu ZeroTier"
 msgid "Refresh every"
 msgstr "Obnova každých (v hod.)"
 
-msgid "Refresh library"
-msgstr "Obnovit knihovnu"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Obnovit seznam USB tunerů RTL-SDR"
 
@@ -16381,6 +16388,9 @@ msgstr "Znovu načíst 'black list'"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Při přepínání skinů znovu načtěte skin bez restartu grafického rozhraní."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "Obnova EPG Cache..."
@@ -22103,6 +22113,9 @@ msgstr ""
 msgid "Switch off the TV to correct input"
 msgstr "Vypněte televizor, aby vstup byl správný"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "Přepnout na 720p video"
 
@@ -22749,6 +22762,10 @@ msgstr ""
 "Časovač energie chce nastavit %s %s na %s.\n"
 "\n"
 "Stiskněte tlačítko OK a pokračujte pomocí %s %s."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24306,9 +24323,6 @@ msgstr "Nelze aktualizovat vyrovnávací paměť časového posunu."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Nelze ověřit pozici Unicable pro LNB %d: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Nelze zapsat informace o události časového posunu."
 
 msgid "Unassigned / pending recordings"
 msgstr "Nepřiřazené / čekající nahrávky"
@@ -27059,6 +27073,19 @@ msgstr "ano (uchovat zdroje)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "Vybráno %d filmů"
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Nebyly nalezeny žádné filmy. Chcete-li zobrazit nenaskenované nahrávky, vyberte soubory a složky z nabídky Zobrazit."
+
+#~ msgid "Refresh library"
+#~ msgstr "Obnovit knihovnu"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Nelze zapsat informace o události časového posunu."
 
 #~ msgid "Aggressive"
 #~ msgstr "Agresivní"
