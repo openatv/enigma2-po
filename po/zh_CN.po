@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: Mark Stone <mstone@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/zh_Hans/>\n"
@@ -321,12 +321,14 @@ msgid "%d min recorded"
 msgstr "已录制 %d 分钟"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d 部影片"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "已选择 %d 部影片"
+msgid "%d movies"
+msgstr "%d 部影片"
 
 #, python-format
 msgid "%d ms"
@@ -4273,9 +4275,6 @@ msgstr "关联文件被多个媒体文件共用。请先处理各自的关联文
 msgid "Compatibility And Emulation"
 msgstr "兼容性与模拟"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "通过延迟播放来补偿到达过晚的解扰密钥（CW）。选择“自动”时，初始延迟为 0.1 秒；密钥到达过晚时会增加延迟，上限 5 秒。若使用固定值，则每次切换频道都会按该值进行延迟。下次切换频道时生效。"
-
 msgid "Compiled by"
 msgstr "编译"
 
@@ -5922,6 +5921,9 @@ msgstr "延迟："
 #, python-format
 msgid "Delay: %s"
 msgstr "延迟：%s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "删除"
@@ -8504,6 +8506,10 @@ msgstr "家庭"
 #, python-format
 msgid "Fan %d"
 msgstr "风扇 %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "幻想"
@@ -13274,8 +13280,11 @@ msgstr "没有找到匹配的地名"
 msgid "No movie description is available to create an EIT file."
 msgstr "没有可用来创建 EIT 文件的影片描述。"
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "未找到影片。请通过“视图”选择文件和文件夹，以查看未扫描的录制内容。"
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "没有启用/可用的网络适配器！"
@@ -16253,9 +16262,6 @@ msgstr "刷新 ZeroTier 状态信息"
 msgid "Refresh every"
 msgstr "刷新每（小时）"
 
-msgid "Refresh library"
-msgstr "刷新媒体库"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "刷新 RTL-SDR USB 调谐器列表"
 
@@ -16336,6 +16342,9 @@ msgstr "重新加载黑名单"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "切换皮肤时，无需重启用户界面即可重载皮肤。"
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "正在重新载入 EPG 缓存..."
@@ -22051,6 +22060,9 @@ msgstr "通过光纤接收机收听时，关闭 HDMI 声音输出。"
 msgid "Switch off the TV to correct input"
 msgstr "关闭电视以纠正输入"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "切换到 720p 视频"
 
@@ -22697,6 +22709,10 @@ msgstr ""
 "能源定时器想要将 %s %s 设置为 %s。\n"
 "\n"
 "按 OK 继续使用 %s %s。"
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24253,9 +24269,6 @@ msgstr "无法更新时移缓冲。"
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "无法验证高频头 %d的 Unicable 位置：%s！"
-
-msgid "Unable to write the time shift event information."
-msgstr "无法写入时移事件信息。"
 
 msgid "Unassigned / pending recordings"
 msgstr "未分配/待处理的录制"
@@ -27005,6 +27018,22 @@ msgstr "是（保留订阅源）"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "已选择 %d 部影片"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "通过延迟播放来补偿到达过晚的解扰密钥（CW）。选择“自动”时，初始延迟为 0.1 秒；密钥到达过晚时会增加延迟，上限 5 秒。若使用固定值，则每次切换频道都会按该值进行延迟。下次切换频道时生效。"
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "未找到影片。请通过“视图”选择文件和文件夹，以查看未扫描的录制内容。"
+
+#~ msgid "Refresh library"
+#~ msgstr "刷新媒体库"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "无法写入时移事件信息。"
 
 #~ msgid "Aggressive"
 #~ msgstr "激进"
