@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2 Official Greek Translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-14 13:45+0000\n"
 "Last-Translator: MCelliotG <mcelliotg@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/el/>\n"
@@ -321,12 +321,14 @@ msgid "%d min recorded"
 msgstr "έχουν εγγραφεί %d λεπτα"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d ταινίες"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "επιλέχτηκαν %d ταινίες"
+msgid "%d movies"
+msgstr "%d ταινίες"
 
 #, python-format
 msgid "%d ms"
@@ -4273,9 +4275,6 @@ msgstr "Τα συνοδευτικά αρχεία μοιράζονται από �
 msgid "Compatibility And Emulation"
 msgstr "Συμβατότητα και προσομοίωση"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "Αντιστάθμιση για κλειδιά αποκρυπτοποίησης (CW) που λαμβάνονται πολύ αργά με καθυστέρηση της αναπαραγωγής. Το 'Αυτόματο' ξεκινάει ένα δέκατο του δευτερολέπτου και αυξάνει την καθυστέρηση όταν ένα κλειδί λήφθηκε πολύ αργά, έως πέντε δευτερόλεπτα. Μία σταθερή τιμή καθυστερεί κάθε αλλαγή καναλιού έως τόσο αντ' αυτού. Εφαρμόζεται κατά την επόμενη αλλαγή καναλιού."
-
 msgid "Compiled by"
 msgstr "Συντέθηκε από"
 
@@ -5922,6 +5921,9 @@ msgstr "Καθυστέρηση:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Καθυστέρηση: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Διαγραφή"
@@ -8504,6 +8506,10 @@ msgstr "Οικογένεια"
 #, python-format
 msgid "Fan %d"
 msgstr "Ανεμιστήρας %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Φαντασία"
@@ -13274,8 +13280,11 @@ msgstr "Δεν βρέθηκαν συσχετισμένα ονόματα θέσε
 msgid "No movie description is available to create an EIT file."
 msgstr "Δεν υπάρχει διαθέσιμη περιγραφή ταινίας για τη δημιουργία ενός αρχείου ΕΙΤ."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Δεν βρέθηκαν ταινίες. Επιλέξτε αρχεία και φακέλους από την προβολή για να δείτε τις εγγραφές που δεν έχουν σαρωθεί."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Μη ενεργοί/διαθέσιμοι προσαρμογείς δικτύου!"
@@ -16253,9 +16262,6 @@ msgstr "Ανανέωση των πληροφοριών κατάστασης το
 msgid "Refresh every"
 msgstr "Ανανέωση κάθε (σε ώρες)"
 
-msgid "Refresh library"
-msgstr "Ανανέωση βιβλιοθήκης"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Ανανέωση της λίστας των RTL-SDR USB tuners"
 
@@ -16336,6 +16342,9 @@ msgstr "Επαναφόρτωση μαύρων λιστών"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Επαναφόρτωση του θέματος χωρίς επανεκκίνηση του GUI κατά την εναλλαγή τους."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "Επαναφόρτωση προσωρινής μνήμης EPG..."
@@ -22051,6 +22060,9 @@ msgstr "Απενεργοποίηση του ήχου HDMI κατά την ακρ
 msgid "Switch off the TV to correct input"
 msgstr "Αλλαγή της TV στη σωστή είσοδο"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "Αλλαγή σε 720p βίντεο"
 
@@ -22697,6 +22709,10 @@ msgstr ""
 "Ο χρονοδιακόπτης ενέργειας θέλει να θέσει τον %s %s σε %s.\n"
 "\n"
 "Πιέστε ΟΚ για να συνεχίσετε τη χρήση του %s %s."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24253,9 +24269,6 @@ msgstr "Αδυναμία ενημέρωσης του αρχείου προφόρ
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Αδυναμία επικύρωσης της θέσης Unicable για το LNB %d: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Αδυναμία εγγραφής των πληροφοριών συμβάντος της χρονομετατόπισης."
 
 msgid "Unassigned / pending recordings"
 msgstr "Μη ανατεθειμένες/σε αναμονή εγγραφές"
@@ -27005,6 +27018,22 @@ msgstr "ναι (διατήρηση των feeds)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "επιλέχτηκαν %d ταινίες"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "Αντιστάθμιση για κλειδιά αποκρυπτοποίησης (CW) που λαμβάνονται πολύ αργά με καθυστέρηση της αναπαραγωγής. Το 'Αυτόματο' ξεκινάει ένα δέκατο του δευτερολέπτου και αυξάνει την καθυστέρηση όταν ένα κλειδί λήφθηκε πολύ αργά, έως πέντε δευτερόλεπτα. Μία σταθερή τιμή καθυστερεί κάθε αλλαγή καναλιού έως τόσο αντ' αυτού. Εφαρμόζεται κατά την επόμενη αλλαγή καναλιού."
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Δεν βρέθηκαν ταινίες. Επιλέξτε αρχεία και φακέλους από την προβολή για να δείτε τις εγγραφές που δεν έχουν σαρωθεί."
+
+#~ msgid "Refresh library"
+#~ msgstr "Ανανέωση βιβλιοθήκης"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Αδυναμία εγγραφής των πληροφοριών συμβάντος της χρονομετατόπισης."
 
 #~ msgid "Aggressive"
 #~ msgstr "Επιθετικός"
