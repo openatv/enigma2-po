@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-08-16 15:55+0000\n"
 "Last-Translator: rimasx <riks_12@hot.ee>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/et/>\n"
@@ -315,11 +315,13 @@ msgid "%d min recorded"
 msgstr ""
 
 #, python-format
-msgid "%d movies"
-msgstr ""
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "%d movies selected"
+msgid "%d movies"
 msgstr ""
 
 #, python-format
@@ -4321,9 +4323,6 @@ msgstr ""
 msgid "Compatibility And Emulation"
 msgstr ""
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr ""
-
 msgid "Compiled by"
 msgstr ""
 
@@ -5980,6 +5979,9 @@ msgstr "Viiteaeg:"
 
 #, python-format
 msgid "Delay: %s"
+msgstr ""
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
 msgstr ""
 
 msgid "Delete"
@@ -8587,6 +8589,10 @@ msgstr ""
 #, python-format
 msgid "Fan %d"
 msgstr "Vent. %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr ""
@@ -13507,7 +13513,10 @@ msgstr "Asukoha vastet ei leitud"
 msgid "No movie description is available to create an EIT file."
 msgstr ""
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
 msgstr ""
 
 msgid "No network adapters enabled/available!"
@@ -16574,9 +16583,6 @@ msgstr ""
 msgid "Refresh every"
 msgstr "Värskenda iga (tund)"
 
-msgid "Refresh library"
-msgstr ""
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr ""
 
@@ -16658,6 +16664,9 @@ msgid "Reload blacklists"
 msgstr "Värskenda mustad nimekirjad"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
+msgstr ""
+
+msgid "Reload view"
 msgstr ""
 
 msgid "Reloading EPG Cache..."
@@ -22467,6 +22476,9 @@ msgstr ""
 msgid "Switch off the TV to correct input"
 msgstr "Lülita teler õigele sisendile"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr ""
 
@@ -23108,6 +23120,10 @@ msgid ""
 "The energy timer wants to set the %s %s to %s.\n"
 "\n"
 "Press OK to continue using the %s %s."
+msgstr ""
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
 msgstr ""
 
 #, python-format
@@ -24695,9 +24711,6 @@ msgstr ""
 
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
-msgstr ""
-
-msgid "Unable to write the time shift event information."
 msgstr ""
 
 msgid "Unassigned / pending recordings"

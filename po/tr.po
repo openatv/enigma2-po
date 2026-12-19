@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: mcilo <mcilo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/tr/>\n"
@@ -322,12 +322,13 @@ msgid "%d min recorded"
 msgstr "%d dk. kaydedildi"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d film"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "%d film seçildi"
+msgid "%d movies"
+msgstr "%d film"
 
 #
 #, python-format
@@ -4416,9 +4417,6 @@ msgstr "Tamamlayıcı dosyalar, birden fazla medya dosyası tarafından paylaş�
 msgid "Compatibility And Emulation"
 msgstr "Uyumluluk ve Emülasyon"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "Şifre çözme anahtarlarının (CW) çok geç ulaşması durumunu, oynatmayı geciktirerek telafi eder. 'Otomatik' ayarı, gecikmeyi saniyenin onda biri kadar bir süreyle başlatır; bir anahtarın çok geç gelmesi durumunda ise bu gecikme süresini beş saniyeye kadar artırır. Sabit bir değer belirlendiğinde ise, her kanal değişiminde belirtilen süre kadar gecikme uygulanır. Yapılan değişiklik, bir sonraki kanal değişiminden itibaren geçerli olur."
-
 msgid "Compiled by"
 msgstr "Derleyen"
 
@@ -6109,6 +6107,9 @@ msgstr "Gecikme:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Gecikme: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 #
 msgid "Delete"
@@ -8796,6 +8797,10 @@ msgstr "Aile"
 #, python-format
 msgid "Fan %d"
 msgstr "Fan %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Fantezi"
@@ -13770,8 +13775,11 @@ msgstr "Eşleşen yer adı bulunamadı"
 msgid "No movie description is available to create an EIT file."
 msgstr "EIT dosyası oluşturmak için herhangi bir film açıklaması mevcut değil."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Film bulunamadı. Taranmamış kayıtları görmek için Görünüm kısmından dosya ve klasörler seçin."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Hiçbir ağ bağdaştırıcısı etkin/kullanılabilir değil!"
@@ -16879,9 +16887,6 @@ msgstr "ZeroTier durum bilgilerini yenile"
 msgid "Refresh every"
 msgstr "Yenileme zamanı"
 
-msgid "Refresh library"
-msgstr "Kitaplığı yenile"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "RTL-SDR USB tuner listesini yenile"
 
@@ -16964,6 +16969,9 @@ msgstr "Kara listeyi yeniden yükle"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Arayüz değiştirirken, Kullanıcı Arayüzünü Yeniden Başlatmadan arayüzü yeniden yükleyin."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "EPG önbelleğini yeniden yüklüyor..."
@@ -22874,6 +22882,9 @@ msgstr "Optik bir alıcı üzerinden dinleme yaparken HDMI sesini kapatın."
 msgid "Switch off the TV to correct input"
 msgstr "Giriş sorununu düzeltmek için TV'yi kapat"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "720p görüntüye geç"
 
@@ -23536,6 +23547,10 @@ msgstr ""
 "Enerji zamanlayıcısı, %s %s öğesini %s olarak ayarlamak istiyor.\n"
 "\n"
 "%s %s ile devam etmek için OK tuşuna basın."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -25146,9 +25161,6 @@ msgstr "Zaman kaydırma arabelleği güncellenemiyor."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "LNB %d için Unicable konumunu doğrulayamadı: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Zaman kaydırma etkinlik bilgileri yazılamıyor."
 
 msgid "Unassigned / pending recordings"
 msgstr "Atanmamış / bekleyen kayıtlar"
@@ -28041,6 +28053,22 @@ msgstr "evet (kaynakları tut)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "%d film seçildi"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "Şifre çözme anahtarlarının (CW) çok geç ulaşması durumunu, oynatmayı geciktirerek telafi eder. 'Otomatik' ayarı, gecikmeyi saniyenin onda biri kadar bir süreyle başlatır; bir anahtarın çok geç gelmesi durumunda ise bu gecikme süresini beş saniyeye kadar artırır. Sabit bir değer belirlendiğinde ise, her kanal değişiminde belirtilen süre kadar gecikme uygulanır. Yapılan değişiklik, bir sonraki kanal değişiminden itibaren geçerli olur."
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Film bulunamadı. Taranmamış kayıtları görmek için Görünüm kısmından dosya ve klasörler seçin."
+
+#~ msgid "Refresh library"
+#~ msgstr "Kitaplığı yenile"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Zaman kaydırma etkinlik bilgileri yazılamıyor."
 
 #~ msgid "Aggressive"
 #~ msgstr "Agresif"

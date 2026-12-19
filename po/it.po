@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Italian translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/it/>\n"
@@ -321,12 +321,14 @@ msgid "%d min recorded"
 msgstr "%d min registrati"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d registrazioni"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "%d registrazioni selezionate"
+msgid "%d movies"
+msgstr "%d registrazioni"
 
 #, python-format
 msgid "%d ms"
@@ -4273,9 +4275,6 @@ msgstr "I file associati sono condivisi da più file multimediali. Rinomina o sp
 msgid "Compatibility And Emulation"
 msgstr "Compatibilità ed emulazione"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "Compensa le chiavi di decodifica (CW) che arrivano troppo tardi ritardando la riproduzione. 'Automatico' parte da un decimo di secondo e aumenta il ritardo quando una chiave è arrivata in ritardo, fino a cinque secondi. Un valore fisso ritarda invece ogni cambio canale di tale valore. Ha effetto dal prossimo cambio canale."
-
 msgid "Compiled by"
 msgstr "Compilato da"
 
@@ -5922,6 +5921,9 @@ msgstr "Ritardo:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Ritardo: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Elimina"
@@ -8504,6 +8506,10 @@ msgstr "Famiglia"
 #, python-format
 msgid "Fan %d"
 msgstr "Ventola %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Fantasia"
@@ -13274,8 +13280,11 @@ msgstr "Non è stato trovato nessun nome di luogo"
 msgid "No movie description is available to create an EIT file."
 msgstr "Nessuna descrizione disponibile per creare un file EIT."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Nessuna registrazione trovata. Seleziona file e cartelle da Vista per vedere le registrazioni non scansionate."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Nessun adattatore di rete abilitato/disponibile!"
@@ -16253,9 +16262,6 @@ msgstr "Aggiorna informazioni sullo stato di ZeroTier"
 msgid "Refresh every"
 msgstr "Aggiorna ogni (in ore)"
 
-msgid "Refresh library"
-msgstr "Aggiorna libreria"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Aggiorna elenco tuner USB RTL-SDR"
 
@@ -16336,6 +16342,9 @@ msgstr "Ricarica blacklists"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Ricarica skin senza riavviare l'interfaccia grafica quando cambi skin."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "Ricarico EPG Cache..."
@@ -22051,6 +22060,9 @@ msgstr "Disattiva l'audio HDMI quando si ascolta tramite un ricevitore ottico."
 msgid "Switch off the TV to correct input"
 msgstr "Spegni la TV per correggere l'ingresso"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "Passa a video 720p"
 
@@ -22697,6 +22709,10 @@ msgstr ""
 "Il timer di energia vuole impostare %s %s a %s.\n"
 "\n"
 "Premi OK per continuare a usare %s %s."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24253,9 +24269,6 @@ msgstr "Impossibile aggiornare il buffer timeshift."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Impossibile convalidare la posizione Unicable per LNB %d: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Impossibile scrivere le informazioni sull'evento del timeshift."
 
 msgid "Unassigned / pending recordings"
 msgstr "Non assegnate / registrazioni in sospeso"
@@ -27005,6 +27018,22 @@ msgstr "sì (mantieni feed)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "%d registrazioni selezionate"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "Compensa le chiavi di decodifica (CW) che arrivano troppo tardi ritardando la riproduzione. 'Automatico' parte da un decimo di secondo e aumenta il ritardo quando una chiave è arrivata in ritardo, fino a cinque secondi. Un valore fisso ritarda invece ogni cambio canale di tale valore. Ha effetto dal prossimo cambio canale."
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Nessuna registrazione trovata. Seleziona file e cartelle da Vista per vedere le registrazioni non scansionate."
+
+#~ msgid "Refresh library"
+#~ msgstr "Aggiorna libreria"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Impossibile scrivere le informazioni sull'evento del timeshift."
 
 #~ msgid "Aggressive"
 #~ msgstr "Aggressivo"

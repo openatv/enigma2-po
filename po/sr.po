@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-16 10:55+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sr/>\n"
@@ -337,12 +337,15 @@ msgid "%d min recorded"
 msgstr "%d min snimljeno"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d filmova"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "%d odabrano filmova"
+msgid "%d movies"
+msgstr "%d filmova"
 
 #, python-format
 msgid "%d ms"
@@ -4309,9 +4312,6 @@ msgstr "Pomoćne datoteke se dele između više medijskih datoteka. Preimenuj il
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilnost i Emulacija"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "Kompenzuje za ključeve za dešifrovanje (CW) koji stignu prekasno tako što odlaže reprodukciju. 'Automatski' počinje sa desetinom sekunde i povećava kašnjenje kada ključ stigne prekasno, do pet sekundi. Fiksna vrednost odlaže svaku promenu kanala za toliko. Stupa na snagu prilikom sledeće promene kanala."
-
 msgid "Compiled by"
 msgstr "Sastavio"
 
@@ -5958,6 +5958,9 @@ msgstr "Odlaganje:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Odlaganje: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Izbriši"
@@ -8543,6 +8546,10 @@ msgstr "Familija"
 #, python-format
 msgid "Fan %d"
 msgstr "Ventilator %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Fantazija"
@@ -13315,8 +13322,11 @@ msgstr "Imena mesta koja se podudaraju nisu pronađena"
 msgid "No movie description is available to create an EIT file."
 msgstr "Nema opisa filma koji bi se koristio za kreiranje EIT datoteke."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Nema pronađenih filmova. Odaberi datoteke i fascikle iz Pregleda da vidiš neskeniranje snimke."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Mrežna veza nije dostupna!"
@@ -16296,9 +16306,6 @@ msgstr "Osveži informacije o statusu ZeroTier-a"
 msgid "Refresh every"
 msgstr "Osveži svakih"
 
-msgid "Refresh library"
-msgstr "Osveži biblioteku"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Osveži listu RTL-SDR USB tunera"
 
@@ -16379,6 +16386,9 @@ msgstr "Ponovno učitavanje crnih lista"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Ponovo učitaj skin bez restartovanja GUI kada menjaš skinove."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "Ponovno učitavanje EPG keša..."
@@ -22101,6 +22111,9 @@ msgstr "Isključi HDMI zvuk kada slušaš preko optičkog prijemnika."
 msgid "Switch off the TV to correct input"
 msgstr "Isključi TV radi ispravljanja ulaza"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "Prebaci na 720p video"
 
@@ -22747,6 +22760,10 @@ msgstr ""
 "Energetski tajmer želi da postavi %s %s на %s.\n"
 "\n"
 "Pritisni OK da bi nastavili koristiti %s %s."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24304,9 +24321,6 @@ msgstr "Nije moguće ažurirati bafer vremenskog pomeranja."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Ne mogu da potvrdim Unicable poziciju za LNB %d: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Ne mogu da zapišem informacije o vremenskom pomaku."
 
 msgid "Unassigned / pending recordings"
 msgstr "Ne dodeljeni / na čekanju snimci"
@@ -27057,6 +27071,22 @@ msgstr "da (zadrži fidove)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "%d odabrano filmova"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "Kompenzuje za ključeve za dešifrovanje (CW) koji stignu prekasno tako što odlaže reprodukciju. 'Automatski' počinje sa desetinom sekunde i povećava kašnjenje kada ključ stigne prekasno, do pet sekundi. Fiksna vrednost odlaže svaku promenu kanala za toliko. Stupa na snagu prilikom sledeće promene kanala."
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Nema pronađenih filmova. Odaberi datoteke i fascikle iz Pregleda da vidiš neskeniranje snimke."
+
+#~ msgid "Refresh library"
+#~ msgstr "Osveži biblioteku"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Ne mogu da zapišem informacije o vremenskom pomaku."
 
 #~ msgid "Aggressive"
 #~ msgstr "Agresivan"

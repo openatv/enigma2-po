@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: igorrrrr <igorrrrr@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/uk/>\n"
@@ -340,12 +340,15 @@ msgid "%d min recorded"
 msgstr "Записано %d хв"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d фільмів"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "Вибрано %d фільмів"
+msgid "%d movies"
+msgstr "%d фільмів"
 
 #, python-format
 msgid "%d ms"
@@ -4312,9 +4315,6 @@ msgstr "Супутні файли використовуються кілько�
 msgid "Compatibility And Emulation"
 msgstr "Сумісність та емуляція"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr ""
-
 msgid "Compiled by"
 msgstr "Зроблено"
 
@@ -5961,6 +5961,9 @@ msgstr "Затримка:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Затримка: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Видалити"
@@ -8546,6 +8549,10 @@ msgstr "Сімейний"
 #, python-format
 msgid "Fan %d"
 msgstr "Вентилятор %d"
+
+#, python-format
+msgid "Fan: %s"
+msgstr ""
 
 msgid "Fantasy"
 msgstr "Фантазія"
@@ -13318,8 +13325,11 @@ msgstr "Не знайдено відповідних назв"
 msgid "No movie description is available to create an EIT file."
 msgstr "Для створення файлу EIT немає доступного опису фільму."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Фільмів не знайдено. Виберіть файли та папки в розділі 'Перегляд', щоб побачити нескановані записи."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Немає ввімкнених/доступних мережевих адаптерів!"
@@ -16299,9 +16309,6 @@ msgstr "Оновити інформацію про стан ZeroTier"
 msgid "Refresh every"
 msgstr "Інтервал оновлення (в годинах)"
 
-msgid "Refresh library"
-msgstr "Оновити бібліотеку"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Оновити список USB-тюнерів RTL-SDR"
 
@@ -16382,6 +16389,9 @@ msgstr "Перезавантажити чорні списки"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Перезавантажте скін без перезапуску графічного інтерфейсу під час перемикання скінів."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "Перезавантаження кешу ЕПГ..."
@@ -22104,6 +22114,9 @@ msgstr ""
 msgid "Switch off the TV to correct input"
 msgstr "Виключити ТВ для виправлення входу"
 
+msgid "Switch the fan on at"
+msgstr ""
+
 msgid "Switch to 720p video"
 msgstr "Переключитися на відео 720p"
 
@@ -22750,6 +22763,10 @@ msgstr ""
 "Таймер енергії хоче встановити %s %s на %s.\n"
 "\n"
 "Натисніть OK, щоб продовжити використання %s %s."
+
+#, python-format
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr ""
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -24307,9 +24324,6 @@ msgstr "Не вдалося оновити буфер зсуву в часі."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Не вдалося перевірити положення Unicable для LNB %d: %s!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Не вдалося записати інформацію про подію зсуву в часі."
 
 msgid "Unassigned / pending recordings"
 msgstr ""
@@ -27060,6 +27074,19 @@ msgstr "так (зберігати фіди)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "Вибрано %d фільмів"
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Фільмів не знайдено. Виберіть файли та папки в розділі 'Перегляд', щоб побачити нескановані записи."
+
+#~ msgid "Refresh library"
+#~ msgstr "Оновити бібліотеку"
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Не вдалося записати інформацію про подію зсуву в часі."
 
 #~ msgid "Aggressive"
 #~ msgstr "Агресивний"
