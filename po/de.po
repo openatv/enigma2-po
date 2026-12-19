@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 21:46+0000\n"
+"POT-Creation-Date: 2026-12-19 20:45+0000\n"
 "PO-Revision-Date: 2026-12-16 00:56+0000\n"
 "Last-Translator: Makumbo <makumbo@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/de/>\n"
@@ -338,12 +338,14 @@ msgid "%d min recorded"
 msgstr "%d Min. aufgenommen"
 
 #, python-format
-msgid "%d movies"
-msgstr "%d Filme"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "%d movies selected"
-msgstr "%d Filme ausgewählt"
+msgid "%d movies"
+msgstr "%d Filme"
 
 #
 #, python-format
@@ -4485,9 +4487,6 @@ msgstr "Begleitdateien werden von mehreren Mediendateien gemeinsam genutzt. Die 
 msgid "Compatibility And Emulation"
 msgstr "Kompatibilität und Emulation"
 
-msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
-msgstr "Gleicht zu spät eintreffende Entschlüsselungsschlüssel (CW) durch eine Verzögerung der Wiedergabe aus. 'Automatisch' beginnt bei einer Zehntelsekunde und erhöht die Verzögerung – falls eine Taste zu spät betätigt wurde – auf bis zu fünf Sekunden. Ein fester Wert hingegen verzögert jeden Senderwechsel um genau diesen Zeitraum. Tritt beim nächsten Senderwechsel in Kraft."
-
 msgid "Compiled by"
 msgstr "Kompiliert von"
 
@@ -5975,14 +5974,8 @@ msgstr "Debug-Logs"
 msgid "Debug log time format *"
 msgstr "Debug-Log-Zeitformat *"
 
-msgid "Decoder release strategy"
-msgstr "Strategie zur Freigabe des Decoders"
-
 msgid "Decoder start delay"
 msgstr "Decoderstartverzögerung"
-
-msgid "Decoder start timeout"
-msgstr "Decoderstart-Timeout"
 
 msgid "Decryption & Parental Control"
 msgstr "Entschlüsselung / Jugendschutz"
@@ -6195,6 +6188,9 @@ msgstr "Verzögerung:"
 #, python-format
 msgid "Delay: %s"
 msgstr "Verzögerung: %s"
+
+msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
+msgstr ""
 
 msgid "Delete"
 msgstr "Löschen"
@@ -9928,17 +9924,14 @@ msgstr "HD-Liste"
 msgid "HDMI"
 msgstr "HDMI"
 
-msgid "HDMI audio output"
-msgstr "HDMI-Tonausgabe"
-
-msgid "Switch off HDMI sound when listening through an optical receiver."
-msgstr "Den HDMI-Ton ausschalten, wenn der Ton über den optischen Ausgang wiedergegeben wird."
-
 msgid "HDMI HDR Type"
 msgstr "HDMI-HDR-Modus"
 
 msgid "HDMI Recording Settings"
 msgstr "HDMI-Aufnahme"
+
+msgid "HDMI audio output"
+msgstr "HDMI-Tonausgabe"
 
 msgid "HDMI color depth"
 msgstr "HDMI-Farbtiefe"
@@ -10327,9 +10320,6 @@ msgstr "Stunden Minuten"
 
 msgid "Hours Minutes Seconds"
 msgstr "Stunden Minuten Sekunden"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
-msgstr "Den Hardware-Decoder freigeben, wenn zur Software-Entschlüsselung gewechselt wird. 'Schnell' gibt ihn sofort frei (schnelleres Umschalten). 'Normal' führt zuerst ein sauberes Herunterfahren durch (bei einigen Receivern stabiler). 'Aggressiv' führt zwischen verschlüsselten Kanälen einen vollständigen Entschlüsseler-Reset durch."
 
 msgid "Http(s) stream start delay"
 msgstr "Startverzögerung für HTTP(S)-Streams"
@@ -12391,9 +12381,6 @@ msgstr "Maximale Anzahl von Tagen im EPG"
 msgid "Maximum space used (MB)"
 msgstr "Maximale Speicherplatznutzung (MB):"
 
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Maximale Wartezeit für den ersten Entschlüsselungsschlüssel (CW) vor dem Start des Decoders. Bei „Deaktiviert” startet der Decoder sofort ohne Wartezeit."
-
 msgid "Mayotte"
 msgstr "Mayotte"
 
@@ -13907,8 +13894,11 @@ msgstr "Keine übereinstimmenden Ortsnamen gefunden!"
 msgid "No movie description is available to create an EIT file."
 msgstr "Keine Filmbeschreibung verfügbar, um eine EIT-Datei zu erstellen."
 
-msgid "No movies found. Select files and folders from View to see unscanned recordings."
-msgstr "Keine Filme gefunden. Unter 'Ansicht' Dateien und Ordner auswählen, um noch nicht erfasste Aufnahmen anzuzeigen."
+msgid "No movies found."
+msgstr ""
+
+msgid "No movies found. Scan them in the movie database plugin."
+msgstr ""
 
 msgid "No network adapters enabled/available!"
 msgstr "Kein Netzwerkadapter vorhanden oder aktiviert!"
@@ -17069,9 +17059,6 @@ msgstr "ZeroTier-Status aktualisieren"
 msgid "Refresh every"
 msgstr "Aktualisierungsintervall"
 
-msgid "Refresh library"
-msgstr "Bibliothek aktualisieren"
-
 msgid "Refresh list of RTL-SDR USB tuners"
 msgstr "Liste der RTL-SDR-USB-Tuner aktualisieren"
 
@@ -17155,6 +17142,9 @@ msgstr "Sperrlisten neu laden"
 
 msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Den Skin neu laden ohne die Benutzeroberfläche beim Skinwechsel neu zu starten."
+
+msgid "Reload view"
+msgstr ""
 
 msgid "Reloading EPG Cache..."
 msgstr "EPG-Cache neu laden …"
@@ -19036,8 +19026,8 @@ msgstr "Eine Softcam aus der Liste auswählen."
 msgid "Select a bouquet"
 msgstr "Bouquet auswählen"
 
-msgid "Select a connected HDD or USB device for the picons."
-msgstr "Eine angeschlossene HDD oder einen USB-Stick für die Picons auswählen."
+msgid "Select a connected disk or SD card for the picons."
+msgstr ""
 
 msgid "Select a debug log file to view:"
 msgstr "Ein Debug-Log zur Ansicht auswählen:"
@@ -19250,9 +19240,6 @@ msgstr "Auswählen, wie schnell sich die Antenne zwischen den Satelliten bewegen
 msgid "Select how the arrow buttons 'UP', 'DOWN', 'LEFT' or 'RIGHT' will act during seek actions."
 msgstr "Das Verhalten der Tasten 'Hoch', 'Runter, 'Links' und 'Rechts' für die Sprungaktionen auswählen."
 
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Auswählen, wie der entschlüsselte Datenstrom verarbeitet werden soll. 'Automatisch' verwendet asynchrone Schreibvorgänge (geringere CPU-Auslastung) mit automatischer Umschaltung auf synchron, wenn Kernel-AIO nicht unterstützt wird. 'Synchron' erzwingt blockierende Schreibvorgänge (stabil und am kompatibelsten)."
-
 msgid "Select how the number buttons will act during seek actions."
 msgstr "Das Verhalten der Nummerntasten für die Sprungaktionen auswählen."
 
@@ -19340,9 +19327,8 @@ msgstr "Zuletzt aufgerufenen Sender auswählen"
 msgid "Select maintenance candidates"
 msgstr "Wartungskandidaten auswählen"
 
-#
-msgid "Select movie"
-msgstr "Einen Film auswählen"
+msgid "Select movie / Mark or unmark movie"
+msgstr ""
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Filminformationen oder Bildmaterial für das Display des Receivers auswählen. Bei kleinen Displays wird stattdessen ein textbasiertes Layout verwendet."
@@ -22168,9 +22154,6 @@ msgstr "Softrock"
 msgid "Soft mount"
 msgstr "Soft Mount"
 
-msgid "SoftCSA"
-msgstr "SoftCSA"
-
 msgid "SoftCSA Settings"
 msgstr "SoftCSA-Einstellungen"
 
@@ -23141,6 +23124,9 @@ msgstr "Konfiguration umschalten"
 msgid "Switch movie and file information"
 msgstr "Film- und Dateiinformationen tauschen"
 
+msgid "Switch off HDMI sound when listening through an optical receiver."
+msgstr "Den HDMI-Ton ausschalten, wenn der Ton über den optischen Ausgang wiedergegeben wird."
+
 msgid "Switch off the TV to correct input"
 msgstr "TV ausschalten, um den Eingang zu korrigieren"
 
@@ -23235,9 +23221,6 @@ msgstr "Zeitsynchronisierung mit"
 # Zeitenstellung
 msgid "Synchronize system time using transponder or Internet."
 msgstr "Auswählen, ob die Zeitsynchronisierung über die Transponderzeit oder über einen NTP-Server erfolgen soll."
-
-msgid "Synchronous"
-msgstr "Synchron"
 
 msgid "Syrian Arab Republic"
 msgstr "Syrien"
@@ -23820,12 +23803,8 @@ msgstr ""
 "OK drücken, um mit %s %s fortzufahren."
 
 #, python-format
-msgid ""
-"The fan switches on when the SoC or the RAM reaches this temperature and off "
-"again %d °C below it."
-msgstr ""
-"Der Lüfter schaltet ein, wenn SoC oder RAM diese Temperatur erreichen, und %d "
-"°C darunter wieder aus."
+msgid "The fan switches on when the SoC or the RAM reaches this temperature and off again %d °C below it."
+msgstr "Der Lüfter schaltet ein, wenn SoC oder RAM diese Temperatur erreichen, und %d °C darunter wieder aus."
 
 #, python-format
 msgid "The file '%s' has been changed. Do you want to discard the changes?"
@@ -23916,17 +23895,17 @@ msgstr "Der ursprüngliche Standort ist unbekannt. 'Verschieben' verwenden, um e
 msgid "The panic channel was not found. Please select it again in Channel Selection Settings."
 msgstr "Der Paniksender wurde nicht gefunden. Bitte erneut in den Einstellungen der Senderliste auswählen."
 
+msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
+msgstr ""
+
+msgid "The picon destination is read-only or does not have enough free space."
+msgstr ""
+
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Das Picon-Ziel muss außerhalb des vorhandenen Picon-Verzeichnisses liegen."
 
-msgid ""
-"The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
-"\n"
-"Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
 msgstr ""
-"Das Picon-Paket konnte nicht installiert werden. Eine Festplatte oder ein USB-Gerät anschließen und dieses in den Einstellungen des Plugin-Browsers als Installationsort für Picons auswählen. Sicherstellen, dass das Gerät eingebunden und beschreibbar ist.\n"
-"\n"
-"Der interne Flash-Speicher erlaubt nur kleine Pakete mit bis zu 1.000 Dateien und einer Größe von bis zu 10 MB, sofern ausreichend freier Speicherplatz und Dateieinträge vorhanden sind."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -25225,9 +25204,6 @@ msgstr "Kontroll-LED einschalten"
 msgid "Turn on the power LED"
 msgstr "Power-LED einschalten"
 
-msgid "Turn the software descrambling of CSA-ALT services on or off."
-msgstr "Die softwarebasierte Entschlüsselung von CSA-ALT-Diensten ein- oder ausschalten."
-
 # satconfig.py
 msgid "Turning step size"
 msgstr "Dreh-Schrittweite"
@@ -25469,9 +25445,6 @@ msgstr "Der Timeshift-Puffer konnte nicht aktualisiert werden."
 #, python-format
 msgid "Unable to validate the Unicable position for LNB %d: %s!"
 msgstr "Die Unicable-Position für LNB %d: %s konnte nicht überprüft werden!"
-
-msgid "Unable to write the time shift event information."
-msgstr "Die Timeshift-Sendungsinformationen konnten nicht geschrieben werden."
 
 msgid "Unassigned / pending recordings"
 msgstr "Nicht zugewiesene / ausstehende Aufnahmen"
@@ -28403,3 +28376,59 @@ msgstr "Ja (Feeds beibehalten)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies selected"
+#~ msgstr "%d Filme ausgewählt"
+
+#~ msgid "Compensates for descrambling keys (CW) that arrive too late by delaying playback. 'Automatic' starts at a tenth of a second and raises the delay when a key came too late, up to five seconds. A fixed value delays every channel switch by that much instead. Takes effect with the next channel switch."
+#~ msgstr "Gleicht zu spät eintreffende Entschlüsselungsschlüssel (CW) durch eine Verzögerung der Wiedergabe aus. 'Automatisch' beginnt bei einer Zehntelsekunde und erhöht die Verzögerung – falls eine Taste zu spät betätigt wurde – auf bis zu fünf Sekunden. Ein fester Wert hingegen verzögert jeden Senderwechsel um genau diesen Zeitraum. Tritt beim nächsten Senderwechsel in Kraft."
+
+#~ msgid "Decoder release strategy"
+#~ msgstr "Strategie zur Freigabe des Decoders"
+
+#~ msgid "Decoder start timeout"
+#~ msgstr "Decoderstart-Timeout"
+
+#~ msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs a clean shutdown first (more stable on some boxes). 'Aggressive' performs a full descrambler reset between encrypted channels."
+#~ msgstr "Den Hardware-Decoder freigeben, wenn zur Software-Entschlüsselung gewechselt wird. 'Schnell' gibt ihn sofort frei (schnelleres Umschalten). 'Normal' führt zuerst ein sauberes Herunterfahren durch (bei einigen Receivern stabiler). 'Aggressiv' führt zwischen verschlüsselten Kanälen einen vollständigen Entschlüsseler-Reset durch."
+
+#~ msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
+#~ msgstr "Maximale Wartezeit für den ersten Entschlüsselungsschlüssel (CW) vor dem Start des Decoders. Bei „Deaktiviert” startet der Decoder sofort ohne Wartezeit."
+
+#~ msgid "No movies found. Select files and folders from View to see unscanned recordings."
+#~ msgstr "Keine Filme gefunden. Unter 'Ansicht' Dateien und Ordner auswählen, um noch nicht erfasste Aufnahmen anzuzeigen."
+
+#~ msgid "Refresh library"
+#~ msgstr "Bibliothek aktualisieren"
+
+#~ msgid "Select a connected HDD or USB device for the picons."
+#~ msgstr "Eine angeschlossene HDD oder einen USB-Stick für die Picons auswählen."
+
+#~ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
+#~ msgstr "Auswählen, wie der entschlüsselte Datenstrom verarbeitet werden soll. 'Automatisch' verwendet asynchrone Schreibvorgänge (geringere CPU-Auslastung) mit automatischer Umschaltung auf synchron, wenn Kernel-AIO nicht unterstützt wird. 'Synchron' erzwingt blockierende Schreibvorgänge (stabil und am kompatibelsten)."
+
+#
+#~ msgid "Select movie"
+#~ msgstr "Einen Film auswählen"
+
+#~ msgid "SoftCSA"
+#~ msgstr "SoftCSA"
+
+#~ msgid "Synchronous"
+#~ msgstr "Synchron"
+
+#~ msgid ""
+#~ "The picon package could not be installed. Connect an HDD or USB device and select it as the picon install location in Plugin Browser settings. Check that the device is mounted and writable.\n"
+#~ "\n"
+#~ "Internal flash only allows small packages with up to 1,000 files and 10 MiB, with enough free space and file entries remaining."
+#~ msgstr ""
+#~ "Das Picon-Paket konnte nicht installiert werden. Eine Festplatte oder ein USB-Gerät anschließen und dieses in den Einstellungen des Plugin-Browsers als Installationsort für Picons auswählen. Sicherstellen, dass das Gerät eingebunden und beschreibbar ist.\n"
+#~ "\n"
+#~ "Der interne Flash-Speicher erlaubt nur kleine Pakete mit bis zu 1.000 Dateien und einer Größe von bis zu 10 MB, sofern ausreichend freier Speicherplatz und Dateieinträge vorhanden sind."
+
+#~ msgid "Turn the software descrambling of CSA-ALT services on or off."
+#~ msgstr "Die softwarebasierte Entschlüsselung von CSA-ALT-Diensten ein- oder ausschalten."
+
+#~ msgid "Unable to write the time shift event information."
+#~ msgstr "Die Timeshift-Sendungsinformationen konnten nicht geschrieben werden."
