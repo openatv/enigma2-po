@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 10:46+0000\n"
 "PO-Revision-Date: 2026-12-10 15:09+0000\n"
 "Last-Translator: Abdulelah Aqeil <dr.romantic@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Arabic <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ar/>\n"
@@ -109,6 +109,16 @@ msgstr "!! ترقية برنامج إقلاع النظام!!"
 
 msgid "# = Reboot required if this item is changed."
 msgstr "# = يتطلب اعادة التشغيل عند تغيير هذا العنصر."
+
+#, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
 msgid "%(title)s (%(count)d)"
@@ -398,8 +408,8 @@ msgid "%d min recorded"
 msgstr ""
 
 #, python-format
-msgid "%d movie selected"
-msgid_plural "%d movies selected"
+msgid "%d movie"
+msgid_plural "%d movies"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
@@ -408,8 +418,14 @@ msgstr[4] ""
 msgstr[5] ""
 
 #, python-format
-msgid "%d movies"
-msgstr ""
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #
 #, python-format
@@ -440,10 +456,6 @@ msgstr ""
 
 #, python-format
 msgid "%d of %d feeds completed"
-msgstr ""
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
 msgstr ""
 
 #, python-format
@@ -628,6 +640,16 @@ msgstr "%d خانة تم انشاؤها على الجهاز.\n"
 #, python-format
 msgid "%d times"
 msgstr "%d مرات"
+
+#, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
 msgid "%d.%03d GB"
@@ -2235,8 +2257,14 @@ msgid "Aperture F number"
 msgstr ""
 
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr ""
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "قم بتطبيق أي تغييرات على اللغة النشطة والخروج"
@@ -3024,6 +3052,12 @@ msgstr "القائمه السوداء"
 #, fuzzy
 msgid "Blank screen"
 msgstr "شاشة سوداء"
+
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
 
 msgid "Blink the power LED while recording"
 msgstr ""
@@ -3946,6 +3980,9 @@ msgstr "تغيير مقاس الخطوه"
 msgid "Change slots"
 msgstr ""
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 #
 msgid "Change step size"
 msgstr "تغيير مقاس الخطوه"
@@ -4096,9 +4133,6 @@ msgstr "فصل."
 
 msgid "Chapter"
 msgstr "فصل"
-
-msgid "Chapter markers and playback position"
-msgstr ""
 
 #
 #, fuzzy
@@ -4640,8 +4674,14 @@ msgid "Complete Backup"
 msgstr "نسخ احتياطي كامل"
 
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr ""
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Complex (allows mixing audio tracks and aspects)"
 msgstr "مركب (يسمح بمزج مسارات الصوت والجوانب)"
@@ -5460,6 +5500,16 @@ msgstr ""
 msgid "Create missing EIT file"
 msgstr ""
 
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
 msgid "Create missing EIT files"
 msgstr ""
 
@@ -5756,6 +5806,9 @@ msgstr "محرر قائمة القطع"
 
 msgid "Cutlist editor..."
 msgstr "محرر قائمة القطع..."
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr ""
@@ -6388,6 +6441,9 @@ msgstr ""
 msgid "Delete only movies not being recorded"
 msgstr ""
 
+msgid "Delete permanently"
+msgstr ""
+
 msgid "Delete play list entry"
 msgstr "حذف قائمة التشغيل المدخلة"
 
@@ -6519,6 +6575,9 @@ msgstr ""
 
 #, python-format
 msgid "Deselected packages usually occur because those packaged are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
+msgstr ""
+
+msgid "Design"
 msgstr ""
 
 #, fuzzy
@@ -7451,8 +7510,14 @@ msgid "Edit play queue"
 msgstr ""
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr ""
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Edit recording information"
 msgstr ""
@@ -9362,6 +9427,12 @@ msgid "Folder sorting"
 msgstr ""
 
 msgid "Folders"
+msgstr ""
+
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
 msgstr ""
 
 msgid "Folders first"
@@ -11854,7 +11925,7 @@ msgstr ""
 msgid "List of storage devices"
 msgstr "قائمة أجهزة التخزين"
 
-msgid "List or grid style"
+msgid "List or grid style for this list"
 msgstr ""
 
 msgid "List style"
@@ -12180,7 +12251,16 @@ msgid "Maintain your multi boot device."
 msgstr "ادارة اداة تعدد الاقلاع."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+msgid "Maintenance scan finished: no candidates found."
 msgstr ""
 
 msgid "Make"
@@ -12324,19 +12404,16 @@ msgstr ""
 msgid "Mark As Dedicated 3D Service"
 msgstr ""
 
-msgid "Mark as unwatched"
+msgid "Mark as unwatched and reset position"
 msgstr ""
 
 msgid "Mark as watched"
 msgstr ""
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
-msgstr ""
-
-msgid "Mark selected movies as unwatched"
-msgstr ""
-
-msgid "Mark selected movies as watched"
 msgstr ""
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
@@ -12773,12 +12850,24 @@ msgid "Move"
 msgstr "تحريك"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -13022,6 +13111,9 @@ msgstr ""
 msgid "Move to the previous item in list"
 msgstr ""
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr ""
 
@@ -13102,6 +13194,12 @@ msgstr "أختيار الأفلام"
 msgid "Movie Selection Actions"
 msgstr "اجراءات اختيار الفيلم"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr ""
 
@@ -13142,9 +13240,6 @@ msgid "Movie library"
 msgstr ""
 
 msgid "Movie maintenance"
-msgstr ""
-
-msgid "Movie play queue"
 msgstr ""
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
@@ -14714,6 +14809,9 @@ msgstr ""
 msgid "Open the Mount Context Menu"
 msgstr ""
 
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
+
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr ""
 
@@ -15206,12 +15304,24 @@ msgid "Period and space '. '"
 msgstr ""
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr ""
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr ""
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -15466,8 +15576,14 @@ msgid "Play queue cleared"
 msgstr ""
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr ""
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Play selected movies"
 msgstr ""
@@ -15503,6 +15619,9 @@ msgid "Playback Time:"
 msgstr ""
 
 msgid "Playback changed. Select the movie again before deleting it."
+msgstr ""
+
+msgid "Playback status and markers"
 msgstr ""
 
 msgid "Playback, Recording & Time Shift"
@@ -16184,7 +16303,7 @@ msgstr "معاينة القائمة"
 msgid "Preview offset (seconds)"
 msgstr ""
 
-msgid "Preview series filenames from the movie database"
+msgid "Preview series filenames"
 msgstr ""
 
 msgid "Preview starting point"
@@ -16270,8 +16389,14 @@ msgid "Processing"
 msgstr ""
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr ""
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Processor information"
 msgstr "معلومات المعالج"
@@ -17260,7 +17385,7 @@ msgstr "قم بإزالة كل بيانات التوقيت"
 msgid "Remove all user interface data"
 msgstr ""
 
-msgid "Remove chapter markers (keep cuts and resume position)"
+msgid "Remove chapter markers"
 msgstr ""
 
 msgid "Remove completed timers after"
@@ -17327,8 +17452,14 @@ msgid "Rename"
 msgstr "إعادة التسميه"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr ""
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Rename Directory"
 msgstr ""
@@ -17347,6 +17478,9 @@ msgstr ""
 
 msgid "Rename failed!"
 msgstr "فشل أعاده التسمية!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr ""
@@ -17548,9 +17682,6 @@ msgstr ""
 
 msgid "Reset persistent PIN code"
 msgstr "إعادة تعيين رمز سري مازال مستمر"
-
-msgid "Reset playback position"
-msgstr "إعادة وضع تشغيل"
 
 msgid "Reset sort order"
 msgstr ""
@@ -18177,6 +18308,9 @@ msgstr ""
 msgid "Save settings and EPG data."
 msgstr ""
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr ""
 
@@ -18410,7 +18544,7 @@ msgstr "الخيال العلمي/الخيال/الرعب"
 msgid "Scope"
 msgstr ""
 
-msgid "Screen layout"
+msgid "Screen layout for this list"
 msgstr ""
 
 msgid "Screen saver mode"
@@ -19092,8 +19226,14 @@ msgid "Select default File Commander directory:"
 msgstr ""
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr ""
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "Select destination for:"
 msgstr "اختر الوجهة التالية:"
@@ -23222,6 +23362,9 @@ msgstr ""
 msgid "Tags"
 msgstr "علامات"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 #
 #, fuzzy
 msgid "Tahitian"
@@ -23361,9 +23504,6 @@ msgid "Temporarily mount as %s"
 msgstr ""
 
 msgid "Temporary directory"
-msgstr ""
-
-msgid "Temporary layout and sorting"
 msgstr ""
 
 #, fuzzy
@@ -23765,6 +23905,10 @@ msgstr ""
 msgid "The play queue is empty"
 msgstr ""
 
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
+
 msgid "The playlist contains too many movies."
 msgstr ""
 
@@ -23840,6 +23984,9 @@ msgid "The selected device is too small. At least 3 GB is required."
 msgstr ""
 
 msgid "The selected storage device is no longer available."
+msgstr ""
+
+msgid "The selection has changed. Please open the menu again."
 msgstr ""
 
 msgid "The service list is reloaded."
@@ -25394,6 +25541,9 @@ msgstr ""
 msgid "Unmark As Dedicated 3D Service"
 msgstr ""
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "الغاء الارتباط"
 
@@ -25470,13 +25620,13 @@ msgstr "فشل الكتابه !"
 msgid "Update finished!"
 msgstr "إنتهى التحديث!"
 
-msgid "Update folder movie counts and sizes"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
 msgstr ""
 
 msgid "Update movie folder snapshot"
-msgstr ""
-
-msgid "Update movie folder snapshot / latest recordings"
 msgstr ""
 
 msgid "Update outdated bouquet entries"
@@ -28080,6 +28230,9 @@ msgstr "نعم (احتفظ بالفيدز)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Reset playback position"
+#~ msgstr "إعادة وضع تشغيل"
 
 #~ msgid "Back"
 #~ msgstr "خلف"
