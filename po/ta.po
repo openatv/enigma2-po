@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 10:46+0000\n"
 "PO-Revision-Date: 2026-08-17 05:21+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ta/>\n"
@@ -100,6 +100,12 @@ msgstr "!! துவக்க ஏற்றி மேம்படுத்தல�
 
 msgid "# = Reboot required if this item is changed."
 msgstr "# = மறுதொடக்கம் தேவை"
+
+#, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%(title)s (%(count)d)"
@@ -319,14 +325,16 @@ msgid "%d min recorded"
 msgstr ""
 
 #, python-format
-msgid "%d movie selected"
-msgid_plural "%d movies selected"
+msgid "%d movie"
+msgid_plural "%d movies"
 msgstr[0] ""
 msgstr[1] ""
 
 #, python-format
-msgid "%d movies"
-msgstr ""
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d ms"
@@ -352,10 +360,6 @@ msgstr ""
 
 #, python-format
 msgid "%d of %d feeds completed"
-msgstr ""
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
 msgstr ""
 
 #, python-format
@@ -471,6 +475,12 @@ msgstr "சாதனத்தில் %d ச்லாட்டுகள் உ�
 #, python-format
 msgid "%d times"
 msgstr "%d முறை"
+
+#, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d.%03d GB"
@@ -2002,8 +2012,10 @@ msgid "Aperture F number"
 msgstr "துளை எஃப் எண்"
 
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr ""
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "செயலில் உள்ள இடம்/மொழியில் ஏதேனும் மாற்றங்களைப் பயன்படுத்துங்கள்"
@@ -2748,6 +2760,12 @@ msgstr "தடுப்புப்பட்டியல்"
 
 msgid "Blank screen"
 msgstr "வெற்று திரை"
+
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
 
 msgid "Blink the power LED while recording"
 msgstr ""
@@ -3606,6 +3624,9 @@ msgstr "சருமத்தை மாற்றவும்"
 msgid "Change slots"
 msgstr ""
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 msgid "Change step size"
 msgstr "படி அளவை மாற்றவும்"
 
@@ -3747,9 +3768,6 @@ msgstr "அத்தியாயம்."
 
 msgid "Chapter"
 msgstr "பாடங்கள்"
-
-msgid "Chapter markers and playback position"
-msgstr ""
 
 msgid "Character device"
 msgstr "எழுத்து சாதனம்"
@@ -4276,8 +4294,10 @@ msgid "Complete Backup"
 msgstr "முழுமையான காப்புப்பிரதி"
 
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr ""
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Complex (allows mixing audio tracks and aspects)"
 msgstr "சிக்கலானது (ஆடியோ தடங்கள் மற்றும் அம்சங்களை கலக்க அனுமதிக்கிறது)"
@@ -5088,6 +5108,12 @@ msgstr "கர்னல் டம்பை உருவாக்கவும்.
 msgid "Create missing EIT file"
 msgstr ""
 
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Create missing EIT files"
 msgstr ""
 
@@ -5382,6 +5408,9 @@ msgstr "கட்லிச்ட் ஆசிரியர்"
 
 msgid "Cutlist editor..."
 msgstr "கட்லிச்ட் எடிட்டர் ..."
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr "சியான்"
@@ -6003,6 +6032,9 @@ msgstr "சிறப்பிக்கப்பட்ட கோப்பை ம�
 msgid "Delete only movies not being recorded"
 msgstr ""
 
+msgid "Delete permanently"
+msgstr ""
+
 msgid "Delete play list entry"
 msgstr "பிளே பட்டியல் உள்ளீட்டை நீக்கு"
 
@@ -6133,6 +6165,9 @@ msgstr "சிறப்பிக்கப்பட்ட கோப்பை ம�
 #, python-format
 msgid "Deselected packages usually occur because those packaged are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
 msgstr "தேர்ந்தெடுக்கப்பட்ட தொகுப்புகள் வழக்கமாக நிகழ்கின்றன, ஏனெனில் தொகுக்கப்பட்டவை ஏற்கனவே இருக்கும் தொகுப்புகளுடன் பொருந்தாது. இது பெரும்பாலும் பாதிப்பில்லாதது என்றாலும், உங்கள் %s %s சிக்கல்களை அனுபவிக்கக்கூடும்."
+
+msgid "Design"
+msgstr ""
 
 msgid "Destination of fallback remote receiver for ATSC"
 msgstr "ATSC க்கான குறைவடையும் தொலைநிலை ரிசீவரின் இலக்கு"
@@ -7045,8 +7080,10 @@ msgid "Edit play queue"
 msgstr ""
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr ""
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Edit recording information"
 msgstr ""
@@ -8901,6 +8938,12 @@ msgid "Folder sorting"
 msgstr ""
 
 msgid "Folders"
+msgstr ""
+
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
 msgstr ""
 
 msgid "Folders first"
@@ -11291,7 +11334,7 @@ msgstr "சேமிப்பக சாதனங்களின் பட்ட�
 msgid "List of storage devices"
 msgstr "சேமிப்பக சாதனங்களின் பட்டியல்"
 
-msgid "List or grid style"
+msgid "List or grid style for this list"
 msgstr ""
 
 msgid "List style"
@@ -11604,7 +11647,12 @@ msgid "Maintain your multi boot device."
 msgstr "உங்கள் மல்டி துவக்க சாதனத்தை பராமரிக்கவும்."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Maintenance scan finished: no candidates found."
 msgstr ""
 
 msgid "Make"
@@ -11742,19 +11790,16 @@ msgstr ""
 msgid "Mark As Dedicated 3D Service"
 msgstr "அர்ப்பணிப்பு 3D சேவையாக குறிக்கவும்"
 
-msgid "Mark as unwatched"
+msgid "Mark as unwatched and reset position"
 msgstr ""
 
 msgid "Mark as watched"
 msgstr ""
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
-msgstr ""
-
-msgid "Mark selected movies as unwatched"
-msgstr ""
-
-msgid "Mark selected movies as watched"
 msgstr ""
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
@@ -12172,12 +12217,16 @@ msgid "Move"
 msgstr "நகர்த்தவும்"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -12412,6 +12461,9 @@ msgstr "முந்தைய உருப்படிக்கு நகர்�
 msgid "Move to the previous item in list"
 msgstr "பட்டியலில் முந்தைய உருப்படிக்கு நகர்த்தவும்"
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr ""
 
@@ -12487,6 +12539,12 @@ msgstr "திரைப்படத் தேர்வு"
 msgid "Movie Selection Actions"
 msgstr "திரைப்பட பட்டியல் செயல்கள்"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr "திரைப்பட பட்டியல் அமைப்புகள்"
 
@@ -12527,9 +12585,6 @@ msgid "Movie library"
 msgstr ""
 
 msgid "Movie maintenance"
-msgstr ""
-
-msgid "Movie play queue"
 msgstr ""
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
@@ -14020,6 +14075,9 @@ msgstr "படத் தகவலைத் திறக்கவும்"
 msgid "Open the Mount Context Menu"
 msgstr ""
 
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
+
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr ""
 
@@ -14498,12 +14556,16 @@ msgid "Period and space '. '"
 msgstr ""
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr ""
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr ""
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -14745,8 +14807,10 @@ msgid "Play queue cleared"
 msgstr ""
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr ""
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Play selected movies"
 msgstr ""
@@ -14782,6 +14846,9 @@ msgid "Playback Time:"
 msgstr "பின்னணி நேரம்:"
 
 msgid "Playback changed. Select the movie again before deleting it."
+msgstr ""
+
+msgid "Playback status and markers"
 msgstr ""
 
 msgid "Playback, Recording & Time Shift"
@@ -15427,7 +15494,7 @@ msgstr "முன்னோட்டம் பட்டியல்"
 msgid "Preview offset (seconds)"
 msgstr ""
 
-msgid "Preview series filenames from the movie database"
+msgid "Preview series filenames"
 msgstr ""
 
 msgid "Preview starting point"
@@ -15510,8 +15577,10 @@ msgid "Processing"
 msgstr "செயலாக்கம்"
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr ""
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Processor information"
 msgstr "செயலி செய்தி"
@@ -16461,7 +16530,7 @@ msgstr "அனைத்து நேரங்குறிகருவி தர�
 msgid "Remove all user interface data"
 msgstr "அனைத்து பயனர் இடைமுக தரவையும் அகற்று"
 
-msgid "Remove chapter markers (keep cuts and resume position)"
+msgid "Remove chapter markers"
 msgstr ""
 
 msgid "Remove completed timers after"
@@ -16528,8 +16597,10 @@ msgid "Rename"
 msgstr "மறுபெயரிடுங்கள்"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr ""
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Rename Directory"
 msgstr "கோப்பகத்தை மறுபெயரிடுங்கள்"
@@ -16548,6 +16619,9 @@ msgstr "அடைவு/கோப்பை மறுபெயரிடுங்�
 
 msgid "Rename failed!"
 msgstr "மறுபெயரிட்டது தோல்வியுற்றது!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr ""
@@ -16745,9 +16819,6 @@ msgstr "பிணைய உள்ளமைவை மீட்டமைக்க�
 
 msgid "Reset persistent PIN code"
 msgstr "தொடர்ச்சியான முள் குறியீட்டை மீட்டமைக்கவும்"
-
-msgid "Reset playback position"
-msgstr "பிளேபேக் நிலையை மீட்டமைக்கவும்"
 
 msgid "Reset sort order"
 msgstr "வரிசையை மீட்டமைக்கவும்"
@@ -17348,6 +17419,9 @@ msgstr "வெளியேறும்போது சரியான கோப�
 msgid "Save settings and EPG data."
 msgstr "அமைப்புகள் மற்றும் ஈபிசி தரவை சேமிக்கவும்."
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr "பதிவு கோப்பில் கட்டளைகள் மற்றும் வெளியீட்டைச் சேமிக்கவா?"
 
@@ -17564,7 +17638,7 @@ msgstr "அறிவியல் புனைகதை/கற்பனை/தி
 msgid "Scope"
 msgstr "நோக்கம்"
 
-msgid "Screen layout"
+msgid "Screen layout for this list"
 msgstr ""
 
 msgid "Screen saver mode"
@@ -18241,8 +18315,10 @@ msgid "Select default File Commander directory:"
 msgstr "இயல்புநிலை கோப்பு தளபதி கோப்பகத்தைத் தேர்ந்தெடுக்கவும்:"
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr ""
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Select destination for:"
 msgstr "இதற்கான இலக்கைத் தேர்ந்தெடுக்கவும்:"
@@ -22213,6 +22289,9 @@ msgstr ""
 msgid "Tags"
 msgstr "குறிச்சொற்கள்"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 msgid "Tahitian"
 msgstr "தஇதியன்"
 
@@ -22349,9 +22428,6 @@ msgstr "தற்காலிகமாக %s ஆக ஏற்றவும்"
 
 msgid "Temporary directory"
 msgstr "தற்காலிக அடைவு"
-
-msgid "Temporary layout and sorting"
-msgstr ""
 
 msgid "Tennis"
 msgstr "டென்னிச்"
@@ -22777,6 +22853,10 @@ msgstr ""
 msgid "The play queue is empty"
 msgstr ""
 
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
+
 msgid "The playlist contains too many movies."
 msgstr ""
 
@@ -22853,6 +22933,9 @@ msgid "The selected device is too small. At least 3 GB is required."
 msgstr ""
 
 msgid "The selected storage device is no longer available."
+msgstr ""
+
+msgid "The selection has changed. Please open the menu again."
 msgstr ""
 
 msgid "The service list is reloaded."
@@ -24337,6 +24420,9 @@ msgstr ""
 msgid "Unmark As Dedicated 3D Service"
 msgstr "அர்ப்பணிப்புள்ள 3D சேவையாக குறிக்கப்பட்டுள்ளது"
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "உமிழ்தல்"
 
@@ -24410,13 +24496,13 @@ msgstr "புதுப்பிப்பு தோல்வியடைந்�
 msgid "Update finished!"
 msgstr "புதுப்பிப்பு முடிந்தது!"
 
-msgid "Update folder movie counts and sizes"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
 msgstr ""
 
 msgid "Update movie folder snapshot"
-msgstr ""
-
-msgid "Update movie folder snapshot / latest recordings"
 msgstr ""
 
 msgid "Update outdated bouquet entries"
@@ -26966,6 +27052,9 @@ msgstr "ஆம் (ஊட்டங்களை வைத்திருங்க
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Reset playback position"
+#~ msgstr "பிளேபேக் நிலையை மீட்டமைக்கவும்"
 
 #~ msgid "Back"
 #~ msgstr "பின்"

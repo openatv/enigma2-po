@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 10:46+0000\n"
 "PO-Revision-Date: 2026-12-03 12:51+0000\n"
 "Last-Translator: igorrrrr <igorrrrr@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/uk/>\n"
@@ -104,6 +104,13 @@ msgstr "!! Завантажувач оновлено !!"
 
 msgid "# = Reboot required if this item is changed."
 msgstr "# = Потрібне перезавантаження."
+
+#, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "%(title)s (%(count)d)"
@@ -340,15 +347,18 @@ msgid "%d min recorded"
 msgstr "Записано %d хв"
 
 #, python-format
-msgid "%d movie selected"
-msgid_plural "%d movies selected"
+msgid "%d movie"
+msgid_plural "%d movies"
 msgstr[0] ""
 msgstr[1] ""
 msgstr[2] ""
 
 #, python-format
-msgid "%d movies"
-msgstr "%d фільмів"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "%d ms"
@@ -376,10 +386,6 @@ msgstr "%d із %d каналів містили мультиплекс DAB+"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "Завершено обробку %d із %d стрічок"
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
-msgstr ""
 
 #, python-format
 msgid "%d package found."
@@ -511,6 +517,13 @@ msgstr "На пристрої створено %d слотів.\n"
 #, python-format
 msgid "%d times"
 msgstr "%d рази"
+
+#, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "%d.%03d GB"
@@ -2049,8 +2062,11 @@ msgid "Aperture F number"
 msgstr "Число F діафрагми"
 
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr "Застосувати '%(action)s' до %(count)d вибраних фільмів?"
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "Застосувати зміни до активної локалі/мови і вийти"
@@ -2795,6 +2811,12 @@ msgstr "Чорний список"
 
 msgid "Blank screen"
 msgstr "Blank screen"
+
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
 
 msgid "Blink the power LED while recording"
 msgstr ""
@@ -3653,6 +3675,9 @@ msgstr "Змінити скін"
 msgid "Change slots"
 msgstr "Змінити слоти"
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 msgid "Change step size"
 msgstr "Змінити розмір кроку"
 
@@ -3794,9 +3819,6 @@ msgstr "Розд."
 
 msgid "Chapter"
 msgstr "Розділ"
-
-msgid "Chapter markers and playback position"
-msgstr "Маркери розділів і позиція відтворення"
 
 msgid "Character device"
 msgstr "Властивість пристрою"
@@ -4325,8 +4347,11 @@ msgid "Complete Backup"
 msgstr "Повна копія іміджу"
 
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr "Завершено: %(done)d із %(total)d фільмів"
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Complex (allows mixing audio tracks and aspects)"
 msgstr "Комплексно (дозволяє змішувати аудіо-доріжки і аспекти)"
@@ -5151,6 +5176,13 @@ msgstr "Створення дампу ядра."
 msgid "Create missing EIT file"
 msgstr "Створити відсутній файл EIT"
 
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "Create missing EIT files"
 msgstr "Створити відсутні файли EIT"
 
@@ -5450,6 +5482,9 @@ msgstr "Відео Редактор"
 
 msgid "Cutlist editor..."
 msgstr "Відео-редактор..."
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr "Блакитний"
@@ -6071,6 +6106,9 @@ msgstr "Видалити лише виділений файл"
 msgid "Delete only movies not being recorded"
 msgstr ""
 
+msgid "Delete permanently"
+msgstr ""
+
 msgid "Delete play list entry"
 msgstr "Видалити запис з списку відтворення"
 
@@ -6203,6 +6241,9 @@ msgstr "Скасувати вибір лише виділеного файлу"
 #, python-format
 msgid "Deselected packages usually occur because those packaged are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
 msgstr "Скасування виділених пакетів зазвичай виникає через те, що запаковані несумісні з існуючими. Хоча це в основному нешкідливо, можливо, у Вашого %s %s можуть виникнути проблеми."
+
+msgid "Design"
+msgstr ""
 
 msgid "Destination of fallback remote receiver for ATSC"
 msgstr "Призначення віддаленого резервного приймача для ATSC"
@@ -7119,8 +7160,11 @@ msgid "Edit play queue"
 msgstr "Редагувати чергу відтворення"
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr "Редагувати чергу відтворення (%d фільмів)"
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Edit recording information"
 msgstr "Редагувати інформацію про запис"
@@ -8979,6 +9023,12 @@ msgstr "Сортування папок"
 
 msgid "Folders"
 msgstr "Папки"
+
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
+msgstr ""
 
 msgid "Folders first"
 msgstr "Спочатку папки"
@@ -11369,8 +11419,8 @@ msgstr "Список пристроїв зберігання"
 msgid "List of storage devices"
 msgstr "Список пристроїв зберігання"
 
-msgid "List or grid style"
-msgstr "Стиль списку або сітки"
+msgid "List or grid style for this list"
+msgstr ""
 
 msgid "List style"
 msgstr "Стиль списку"
@@ -11682,8 +11732,14 @@ msgid "Maintain your multi boot device."
 msgstr "Підтимка Вашим пристроєм мультизавантаження."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
-msgstr "Сканування для обслуговування завершено: знайдено %d кандидатів. Перегляньте їх у розділі 'Обслуговування фільмів' у контекстному меню."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+msgid "Maintenance scan finished: no candidates found."
+msgstr ""
 
 msgid "Make"
 msgstr "Модель"
@@ -11820,20 +11876,17 @@ msgstr "Позначити / зняти позначку з фільму"
 msgid "Mark As Dedicated 3D Service"
 msgstr "Позначити даний канал як 3D канал"
 
-msgid "Mark as unwatched"
-msgstr "Позначити як непереглянуте"
+msgid "Mark as unwatched and reset position"
+msgstr ""
 
 msgid "Mark as watched"
 msgstr "Позначити як переглянуте"
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
 msgstr "Позначати нові записи"
-
-msgid "Mark selected movies as unwatched"
-msgstr "Позначити фільми як непереглянуті"
-
-msgid "Mark selected movies as watched"
-msgstr "Позначити фільми як переглянуті"
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
 msgstr "Позначайте непереглянуті записи за останні 24 години або з моменту попереднього візиту. Повернення з режиму відтворення не перериває поточний візит."
@@ -12250,12 +12303,18 @@ msgid "Move"
 msgstr "Переміщення"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr "Перемістити %d вибраних фільмів і пов’язані з ними файли в кошик?"
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr "Перемістити %d вибраних переглянутих фільмів та пов’язані з ними файли до кошика?"
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -12490,6 +12549,9 @@ msgstr "Перейти до попереднього пункту"
 msgid "Move to the previous item in list"
 msgstr "Перейти до попереднього елемента в списку"
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr "Піднятися вгору"
 
@@ -12565,6 +12627,12 @@ msgstr "Вибір записів"
 msgid "Movie Selection Actions"
 msgstr "Дії для списку записів"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr "Налаштування списку записів"
 
@@ -12606,9 +12674,6 @@ msgstr "Бібліотека фільмів"
 
 msgid "Movie maintenance"
 msgstr "Обслуговування фільмів"
-
-msgid "Movie play queue"
-msgstr "Черга відтворення фільмів"
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
 msgstr "Відтворення відео не може використовувати недійсний/невідповідний каталог."
@@ -14105,6 +14170,9 @@ msgstr "Відкрити інформацію про Імідж"
 msgid "Open the Mount Context Menu"
 msgstr "Відкрити контекстне меню монтування"
 
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
+
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr "Відкрийте налаштування мережевого адаптера для вибраного елемента"
 
@@ -14583,12 +14651,18 @@ msgid "Period and space '. '"
 msgstr "Крапка та пробіл '. '"
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr "Безповоротно видалити %d вибраних фільмів і пов’язані з ними файли?"
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr "Остаточно видалити %d вибраних 'сирітських' супутніх файлів?"
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -14830,8 +14904,11 @@ msgid "Play queue cleared"
 msgstr "Чергу відтворення очищено"
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr "Черга відтворення: %d фільмів (максимум 1024)"
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Play selected movies"
 msgstr "Відтворити вибрані фільми"
@@ -14868,6 +14945,9 @@ msgstr "Час відтворення:"
 
 msgid "Playback changed. Select the movie again before deleting it."
 msgstr "Параметри відтворення змінено. Виберіть фільм знову, перш ніж видаляти його."
+
+msgid "Playback status and markers"
+msgstr ""
 
 msgid "Playback, Recording & Time Shift"
 msgstr "Запис і таймшифт"
@@ -15514,8 +15594,8 @@ msgstr "Меню попереднього перегляду"
 msgid "Preview offset (seconds)"
 msgstr "Зсув попереднього перегляду (секунди)"
 
-msgid "Preview series filenames from the movie database"
-msgstr "Попередній перегляд назв файлів серіалів із бази даних фільмів"
+msgid "Preview series filenames"
+msgstr ""
 
 msgid "Preview starting point"
 msgstr "Початкова точка попереднього перегляду"
@@ -15597,8 +15677,11 @@ msgid "Processing"
 msgstr "Обробка"
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr "Обробка %d фільмів у фоновому режимі"
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Processor information"
 msgstr "Інформація про прцесор"
@@ -16550,8 +16633,8 @@ msgstr "Видалити всі дані таймера"
 msgid "Remove all user interface data"
 msgstr "Видалити усі дані інтерфейсу користувача"
 
-msgid "Remove chapter markers (keep cuts and resume position)"
-msgstr "Видалити маркери розділів (зберегти монтажні склейки та позицію відновлення відтворення)"
+msgid "Remove chapter markers"
+msgstr ""
 
 msgid "Remove completed timers after"
 msgstr "Видалення завершених таймерів через (в днях)"
@@ -16617,8 +16700,11 @@ msgid "Rename"
 msgstr "Перейменувати"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr ""
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Rename Directory"
 msgstr "Перейменувати каталог"
@@ -16637,6 +16723,9 @@ msgstr "Перейменувати каталог/файл"
 
 msgid "Rename failed!"
 msgstr "Не вдалося перейменувати!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr ""
@@ -16834,9 +16923,6 @@ msgstr "Скидання конфігурації мережі"
 
 msgid "Reset persistent PIN code"
 msgstr "Скинути надійний пін-код"
-
-msgid "Reset playback position"
-msgstr "Скидання позиції відтворення"
 
 msgid "Reset sort order"
 msgstr "Скинути порядок сортування"
@@ -17437,6 +17523,9 @@ msgstr "Зберегти правий каталог при виході"
 msgid "Save settings and EPG data."
 msgstr "Зберегти налаштування та дані ЕПГ."
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr "Зберегти команди і вивести їх у файл?"
 
@@ -17656,7 +17745,7 @@ msgstr "наукова фантастика/фентезі/жахи"
 msgid "Scope"
 msgstr "Межі"
 
-msgid "Screen layout"
+msgid "Screen layout for this list"
 msgstr ""
 
 msgid "Screen saver mode"
@@ -18333,8 +18422,11 @@ msgid "Select default File Commander directory:"
 msgstr "Вибрати каталог File Commander за замовчуванням:"
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr ""
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
 
 msgid "Select destination for:"
 msgstr "Виберіть призначення для:"
@@ -22312,6 +22404,9 @@ msgstr ""
 msgid "Tags"
 msgstr "Теги"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 msgid "Tahitian"
 msgstr "Таїтянська"
 
@@ -22448,9 +22543,6 @@ msgstr "Тимчасово підключити як %s"
 
 msgid "Temporary directory"
 msgstr "Тимчасовий каталог"
-
-msgid "Temporary layout and sorting"
-msgstr ""
 
 msgid "Tennis"
 msgstr "Теніс"
@@ -22878,6 +22970,10 @@ msgstr ""
 msgid "The play queue is empty"
 msgstr ""
 
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
+
 msgid "The playlist contains too many movies."
 msgstr ""
 
@@ -22958,6 +23054,9 @@ msgstr "Вибраний пристрій замалий. Потрібно що�
 
 msgid "The selected storage device is no longer available."
 msgstr "Вибраний пристрій зберігання більше недоступний."
+
+msgid "The selection has changed. Please open the menu again."
+msgstr ""
 
 msgid "The service list is reloaded."
 msgstr "Список каналів перезавантажений."
@@ -24444,6 +24543,9 @@ msgstr ""
 msgid "Unmark As Dedicated 3D Service"
 msgstr "Зняти мітку з каналу позначеного, як 3D канал"
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "Відключити"
 
@@ -24517,13 +24619,13 @@ msgstr "Помилка оновлення!"
 msgid "Update finished!"
 msgstr "Оновлення завершено!"
 
-msgid "Update folder movie counts and sizes"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
 msgstr ""
 
 msgid "Update movie folder snapshot"
-msgstr ""
-
-msgid "Update movie folder snapshot / latest recordings"
 msgstr ""
 
 msgid "Update outdated bouquet entries"
@@ -27074,6 +27176,77 @@ msgstr "так (зберігати фіди)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies"
+#~ msgstr "%d фільмів"
+
+#, python-format
+#~ msgid "Apply '%(action)s' to %(count)d selected movies?"
+#~ msgstr "Застосувати '%(action)s' до %(count)d вибраних фільмів?"
+
+#~ msgid "Chapter markers and playback position"
+#~ msgstr "Маркери розділів і позиція відтворення"
+
+#, python-format
+#~ msgid "Completed: %(done)d of %(total)d movies"
+#~ msgstr "Завершено: %(done)d із %(total)d фільмів"
+
+#, python-format
+#~ msgid "Edit play queue (%d movies)"
+#~ msgstr "Редагувати чергу відтворення (%d фільмів)"
+
+#~ msgid "List or grid style"
+#~ msgstr "Стиль списку або сітки"
+
+#, python-format
+#~ msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+#~ msgstr "Сканування для обслуговування завершено: знайдено %d кандидатів. Перегляньте їх у розділі 'Обслуговування фільмів' у контекстному меню."
+
+#~ msgid "Mark as unwatched"
+#~ msgstr "Позначити як непереглянуте"
+
+#~ msgid "Mark selected movies as unwatched"
+#~ msgstr "Позначити фільми як непереглянуті"
+
+#~ msgid "Mark selected movies as watched"
+#~ msgstr "Позначити фільми як переглянуті"
+
+#, python-format
+#~ msgid "Move %d selected movies and their companion files to the trashcan?"
+#~ msgstr "Перемістити %d вибраних фільмів і пов’язані з ними файли в кошик?"
+
+#, python-format
+#~ msgid "Move %d selected watched movies and their companion files to the trashcan?"
+#~ msgstr "Перемістити %d вибраних переглянутих фільмів та пов’язані з ними файли до кошика?"
+
+#~ msgid "Movie play queue"
+#~ msgstr "Черга відтворення фільмів"
+
+#, python-format
+#~ msgid "Permanently delete %d selected movies and their companion files?"
+#~ msgstr "Безповоротно видалити %d вибраних фільмів і пов’язані з ними файли?"
+
+#, python-format
+#~ msgid "Permanently delete %d selected orphaned companion files?"
+#~ msgstr "Остаточно видалити %d вибраних 'сирітських' супутніх файлів?"
+
+#, python-format
+#~ msgid "Play queue: %d movies (maximum 1024)"
+#~ msgstr "Черга відтворення: %d фільмів (максимум 1024)"
+
+#~ msgid "Preview series filenames from the movie database"
+#~ msgstr "Попередній перегляд назв файлів серіалів із бази даних фільмів"
+
+#, python-format
+#~ msgid "Processing %d movies in the background"
+#~ msgstr "Обробка %d фільмів у фоновому режимі"
+
+#~ msgid "Remove chapter markers (keep cuts and resume position)"
+#~ msgstr "Видалити маркери розділів (зберегти монтажні склейки та позицію відновлення відтворення)"
+
+#~ msgid "Reset playback position"
+#~ msgstr "Скидання позиції відтворення"
 
 #, python-format
 #~ msgid "%d movies selected"
