@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 10:46+0000\n"
 "PO-Revision-Date: 2026-12-21 11:08+0000\n"
 "Last-Translator: jbleyel <jbleyel@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/de/>\n"
@@ -115,6 +115,12 @@ msgstr "!! Bootloaderupgrade !!"
 
 msgid "# = Reboot required if this item is changed."
 msgstr "# = Neustart erforderlich"
+
+#, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%(title)s (%(count)d)"
@@ -338,14 +344,16 @@ msgid "%d min recorded"
 msgstr "%d Min. aufgenommen"
 
 #, python-format
+msgid "%d movie"
+msgid_plural "%d movies"
+msgstr[0] ""
+msgstr[1] ""
+
+#, python-format
 msgid "%d movie selected"
 msgid_plural "%d movies selected"
 msgstr[0] "%d Film ausgewählt"
 msgstr[1] "%d Filme ausgewählt"
-
-#, python-format
-msgid "%d movies"
-msgstr "%d Filme"
 
 #
 #, python-format
@@ -373,10 +381,6 @@ msgstr "%d von %d Kanälen enthielten ein DAB+-Ensemble"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d von %d Feeds abgeschlossen"
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
-msgstr "%d der %d ausgewählten Filme werden gerade aufgenommen."
 
 #, python-format
 msgid "%d package found."
@@ -491,6 +495,12 @@ msgstr "%d Slots wurden auf dem ausgewählten Gerät erstellt.\n"
 #, python-format
 msgid "%d times"
 msgstr "%d Mal"
+
+#, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d.%03d GB"
@@ -2130,8 +2140,10 @@ msgid "Aperture F number"
 msgstr "Blende F Nummer"
 
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr "'%(action)s' auf %(count)d ausgewählte Filme anwenden?"
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "Änderungen anwenden, um die aktive Sprache zu aktivieren und zu beenden."
@@ -2916,6 +2928,12 @@ msgstr "Sperrliste"
 
 msgid "Blank screen"
 msgstr "Schwarzer Bildschirm"
+
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
 
 msgid "Blink the power LED while recording"
 msgstr "Power-LED blinkt bei Aufnahmen"
@@ -3804,6 +3822,9 @@ msgstr "Skin wechseln"
 msgid "Change slots"
 msgstr "Slots ändern"
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 #
 msgid "Change step size"
 msgstr "Schrittweite ändern"
@@ -3953,9 +3974,6 @@ msgstr "Kap."
 #
 msgid "Chapter"
 msgstr "Kapitel"
-
-msgid "Chapter markers and playback position"
-msgstr "Kapitelmarken und Wiedergabeposition"
 
 msgid "Character device"
 msgstr "Zeichengerät"
@@ -4499,8 +4517,10 @@ msgid "Complete Backup"
 msgstr "Vollständige Sicherung"
 
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr "Abgeschlossen: %(done)d von %(total)d Filmen"
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 #
 msgid "Complex (allows mixing audio tracks and aspects)"
@@ -5357,6 +5377,12 @@ msgstr "Kernel-Dump erstellen."
 msgid "Create missing EIT file"
 msgstr "Fehlende EIT-Datei erstellen"
 
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Create missing EIT files"
 msgstr "Fehlende EIT-Dateien erstellen"
 
@@ -5665,6 +5691,9 @@ msgstr "Schnitteditor"
 
 msgid "Cutlist editor..."
 msgstr "Schnitteditor …"
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr "Cyan"
@@ -6302,6 +6331,9 @@ msgstr "Nur markierte Datei löschen"
 msgid "Delete only movies not being recorded"
 msgstr "Nur Filme löschen, die nicht gerade aufgenommen werden"
 
+msgid "Delete permanently"
+msgstr ""
+
 #
 msgid "Delete play list entry"
 msgstr "Playlist-Eintrag löschen"
@@ -6440,6 +6472,9 @@ msgid "Deselected packages usually occur because those packaged are incompatible
 msgstr ""
 "Die Abwahl von Paketen erfolgt in der Regel, weil die Pakete mit bestehenden Paketen nicht kompatibel sind.\n"
 "Dies ist meist harmlos, aber es kann sein, dass %s %s Probleme bekommt."
+
+msgid "Design"
+msgstr ""
 
 msgid "Destination of fallback remote receiver for ATSC"
 msgstr "Bestimmungsort vom Reservereceiver für ATSC"
@@ -7411,8 +7446,10 @@ msgid "Edit play queue"
 msgstr "Wiedergabeliste bearbeiten"
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr "Wiedergabeliste bearbeiten (%d Filme)"
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Edit recording information"
 msgstr "Aufnahmeinformationen bearbeiten"
@@ -9337,6 +9374,12 @@ msgstr "Ordnersortierung"
 
 msgid "Folders"
 msgstr "Ordner"
+
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
+msgstr ""
 
 msgid "Folders first"
 msgstr "Ordner zuerst"
@@ -11824,8 +11867,8 @@ msgstr "Liste der Datenträger"
 msgid "List of storage devices"
 msgstr "Liste der Datenträger"
 
-msgid "List or grid style"
-msgstr "Listen- oder Rasteransicht"
+msgid "List or grid style for this list"
+msgstr ""
 
 msgid "List style"
 msgstr "Listenstil"
@@ -12156,8 +12199,13 @@ msgid "Maintain your multi boot device."
 msgstr "Das MultiBoot-Gerät verwalten."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
-msgstr "Wartungsscan abgeschlossen: %d Kandidaten. Kann unter Filmwartung im Kontextmenü überprüft werden."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Maintenance scan finished: no candidates found."
+msgstr ""
 
 msgid "Make"
 msgstr "Marke"
@@ -12303,20 +12351,17 @@ msgstr "Film markieren / Markierung aufheben"
 msgid "Mark As Dedicated 3D Service"
 msgstr "Als 3D-Sender markieren"
 
-msgid "Mark as unwatched"
-msgstr "Als ungesehen markieren"
+msgid "Mark as unwatched and reset position"
+msgstr ""
 
 msgid "Mark as watched"
 msgstr "Als angesehen markieren"
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
 msgstr "Neue Aufnahmen markieren"
-
-msgid "Mark selected movies as unwatched"
-msgstr "Ausgewählte Filme als ungesehen markieren"
-
-msgid "Mark selected movies as watched"
-msgstr "Ausgewählte Filme als angesehen markieren"
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
 msgstr "Ungesehene Aufnahmen aus den letzten 24 Stunden oder seit dem letzten Besuch markieren. Nach der Wiedergabe bleibt die Markierung bestehen."
@@ -12756,12 +12801,16 @@ msgid "Move"
 msgstr "Verschieben"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr "%d ausgewählte Filme und Begleitdateien in den Papierkorb verschieben?"
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr "%d ausgewählte, bereits angesehene Filme und Begleitdateien in den Papierkorb verschieben?"
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -13012,6 +13061,9 @@ msgstr "Zum vorherigen Eintrag gehen"
 msgid "Move to the previous item in list"
 msgstr "Zum vorherigen Eintrag in der Liste gehen"
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr "Nach oben"
 
@@ -13093,6 +13145,12 @@ msgstr "Filmauswahl"
 msgid "Movie Selection Actions"
 msgstr "Filmauswahlaktionen"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr "Filmauswahleinstellungen"
 
@@ -13134,9 +13192,6 @@ msgstr "Filmbibliothek"
 
 msgid "Movie maintenance"
 msgstr "Filmwartung"
-
-msgid "Movie play queue"
-msgstr "Filmwiedergabeliste"
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
 msgstr "Zur Filmwiedergabe darf kein ungültiges/unpassendes Verzeichnis verwenden werden!"
@@ -14727,6 +14782,9 @@ msgstr "Imageinformationen öffnen"
 msgid "Open the Mount Context Menu"
 msgstr "Kontextmenü öffnen"
 
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
+
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr "Netzwerkadaptereinstellungen für das ausgewählte Element öffnen"
 
@@ -15230,12 +15288,16 @@ msgid "Period and space '. '"
 msgstr "Punkt und Leerzeichen '. '"
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr "%d ausgewählte Filme und deren Begleitdateien endgültig löschen?"
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr "%d ausgewählte, verwaiste Begleitdateien endgültig löschen?"
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -15493,8 +15555,10 @@ msgid "Play queue cleared"
 msgstr "Wiedergabeliste gelöscht"
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr "Wiedergabeliste: %d Filme (maximal 1024)"
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Play selected movies"
 msgstr "Ausgewählte Filme abspielen"
@@ -15531,6 +15595,9 @@ msgstr "Laufzeit:"
 
 msgid "Playback changed. Select the movie again before deleting it."
 msgstr "Die Wiedergabe hat sich geändert. Den Film erneut auswählen, bevor er gelöscht wird."
+
+msgid "Playback status and markers"
+msgstr ""
 
 msgid "Playback, Recording & Time Shift"
 msgstr "Aufnahmen / Timeshift"
@@ -16232,8 +16299,8 @@ msgstr "Vorschau des DVD-Menüs"
 msgid "Preview offset (seconds)"
 msgstr "Vorschauoffset (Sekunden)"
 
-msgid "Preview series filenames from the movie database"
-msgstr "Dateinamen für Serien aus der Filmdatenbank in der Vorschau anzeigen"
+msgid "Preview series filenames"
+msgstr ""
 
 msgid "Preview starting point"
 msgstr "Startpunkt der Vorschau"
@@ -16318,8 +16385,10 @@ msgid "Processing"
 msgstr "Bearbeitung läuft"
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr "%d Filme werden im Hintergrund verarbeitet"
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Processor information"
 msgstr "Prozessorinformationen"
@@ -17314,8 +17383,8 @@ msgstr "Alle Timer löschen"
 msgid "Remove all user interface data"
 msgstr "Alle GUI-Daten löschen"
 
-msgid "Remove chapter markers (keep cuts and resume position)"
-msgstr "Kapitelmarken entfernen (Schnitt- und Wiedergabeposition beibehalten)"
+msgid "Remove chapter markers"
+msgstr ""
 
 #
 msgid "Remove completed timers after"
@@ -17387,8 +17456,10 @@ msgid "Rename"
 msgstr "Umbenennen"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr "%(count)d Filme samt Begleitdateien umbenennen? %(skipped)d unveränderte oder unvollständige Einträge wurden übersprungen."
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Rename Directory"
 msgstr "Verzeichnis umbenennen"
@@ -17408,6 +17479,9 @@ msgstr "Verzeichnis/Datei umbenennen"
 
 msgid "Rename failed!"
 msgstr "Umbenennen fehlgeschlagen!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr "Filmdatei oder Begleitdateien umbenennen"
@@ -17617,9 +17691,6 @@ msgstr "Netzwerkkonfiguration zurücksetzen"
 
 msgid "Reset persistent PIN code"
 msgstr "PIN zurücksetzen"
-
-msgid "Reset playback position"
-msgstr "Wiedergabeposition zurücksetzen"
 
 msgid "Reset sort order"
 msgstr "Sortierung zurücksetzen"
@@ -18264,6 +18335,9 @@ msgstr "Verzeichnis der rechten Spalte beim Beenden speichern"
 msgid "Save settings and EPG data."
 msgstr "Einstellungen und EPG-Daten speichern."
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr "Befehle und Ausgaben in die Logdatei speichern?"
 
@@ -18491,8 +18565,8 @@ msgstr "Science-Fiction/Fantasie/Horror"
 msgid "Scope"
 msgstr "Scope"
 
-msgid "Screen layout"
-msgstr "Bildschirmlayout"
+msgid "Screen layout for this list"
+msgstr ""
 
 msgid "Screen saver mode"
 msgstr "Bildschirmschoner-Modus"
@@ -19191,8 +19265,10 @@ msgid "Select default File Commander directory:"
 msgstr "File-Commander-Standardverzeichnis auswählen:"
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr "Speicherort für %d Filme auswählen"
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Select destination for:"
 msgstr "Speicherort auswählen:"
@@ -23339,6 +23415,9 @@ msgstr "Slogan"
 msgid "Tags"
 msgstr "Tags"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 msgid "Tahitian"
 msgstr "Tahitianisch"
 
@@ -23477,9 +23556,6 @@ msgstr "Temporär einhängen als %s"
 
 msgid "Temporary directory"
 msgstr "Temporäres Verzeichnis"
-
-msgid "Temporary layout and sorting"
-msgstr "Vorläufige Anordnung und Sortierung"
 
 #
 msgid "Tennis"
@@ -23917,6 +23993,10 @@ msgstr "Das Picon-Speichergerät ist schreibgeschützt oder voll."
 msgid "The play queue is empty"
 msgstr "Wiedergabeliste ist leer"
 
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
+
 msgid "The playlist contains too many movies."
 msgstr "Die Playlist enthält zu viele Filme."
 
@@ -24000,6 +24080,9 @@ msgstr "Das ausgewählte Gerät ist zu klein. Es werden mindestens 3 GB benötig
 
 msgid "The selected storage device is no longer available."
 msgstr "Das ausgewählte Speichergerät ist nicht mehr verfügbar."
+
+msgid "The selection has changed. Please open the menu again."
+msgstr ""
 
 #
 msgid "The service list is reloaded."
@@ -25574,6 +25657,9 @@ msgstr "Unbegrenzt"
 msgid "Unmark As Dedicated 3D Service"
 msgstr "3D-Markierung entfernen"
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "Aushängen"
 
@@ -25649,14 +25735,14 @@ msgstr "Update fehlgeschlagen!"
 msgid "Update finished!"
 msgstr "Update fertig!"
 
-msgid "Update folder movie counts and sizes"
-msgstr "Anzahl und Größe der Filme in den Ordnern aktualisieren"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
+msgstr ""
 
 msgid "Update movie folder snapshot"
 msgstr "Aktualisierung des Filmordner-Snapshots"
-
-msgid "Update movie folder snapshot / latest recordings"
-msgstr "Aktualisierung des Filmordner-Snapshots / Neueste Aufnahmen"
 
 msgid "Update outdated bouquet entries"
 msgstr "Veraltete Bouquet-Einträge aktualisieren"
@@ -28376,6 +28462,101 @@ msgstr "Ja (Feeds beibehalten)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies"
+#~ msgstr "%d Filme"
+
+#, python-format
+#~ msgid "%d of %d selected movies are being recorded."
+#~ msgstr "%d der %d ausgewählten Filme werden gerade aufgenommen."
+
+#, python-format
+#~ msgid "Apply '%(action)s' to %(count)d selected movies?"
+#~ msgstr "'%(action)s' auf %(count)d ausgewählte Filme anwenden?"
+
+#~ msgid "Chapter markers and playback position"
+#~ msgstr "Kapitelmarken und Wiedergabeposition"
+
+#, python-format
+#~ msgid "Completed: %(done)d of %(total)d movies"
+#~ msgstr "Abgeschlossen: %(done)d von %(total)d Filmen"
+
+#, python-format
+#~ msgid "Edit play queue (%d movies)"
+#~ msgstr "Wiedergabeliste bearbeiten (%d Filme)"
+
+#~ msgid "List or grid style"
+#~ msgstr "Listen- oder Rasteransicht"
+
+#, python-format
+#~ msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+#~ msgstr "Wartungsscan abgeschlossen: %d Kandidaten. Kann unter Filmwartung im Kontextmenü überprüft werden."
+
+#~ msgid "Mark as unwatched"
+#~ msgstr "Als ungesehen markieren"
+
+#~ msgid "Mark selected movies as unwatched"
+#~ msgstr "Ausgewählte Filme als ungesehen markieren"
+
+#~ msgid "Mark selected movies as watched"
+#~ msgstr "Ausgewählte Filme als angesehen markieren"
+
+#, python-format
+#~ msgid "Move %d selected movies and their companion files to the trashcan?"
+#~ msgstr "%d ausgewählte Filme und Begleitdateien in den Papierkorb verschieben?"
+
+#, python-format
+#~ msgid "Move %d selected watched movies and their companion files to the trashcan?"
+#~ msgstr "%d ausgewählte, bereits angesehene Filme und Begleitdateien in den Papierkorb verschieben?"
+
+#~ msgid "Movie play queue"
+#~ msgstr "Filmwiedergabeliste"
+
+#, python-format
+#~ msgid "Permanently delete %d selected movies and their companion files?"
+#~ msgstr "%d ausgewählte Filme und deren Begleitdateien endgültig löschen?"
+
+#, python-format
+#~ msgid "Permanently delete %d selected orphaned companion files?"
+#~ msgstr "%d ausgewählte, verwaiste Begleitdateien endgültig löschen?"
+
+#, python-format
+#~ msgid "Play queue: %d movies (maximum 1024)"
+#~ msgstr "Wiedergabeliste: %d Filme (maximal 1024)"
+
+#~ msgid "Preview series filenames from the movie database"
+#~ msgstr "Dateinamen für Serien aus der Filmdatenbank in der Vorschau anzeigen"
+
+#, python-format
+#~ msgid "Processing %d movies in the background"
+#~ msgstr "%d Filme werden im Hintergrund verarbeitet"
+
+#~ msgid "Remove chapter markers (keep cuts and resume position)"
+#~ msgstr "Kapitelmarken entfernen (Schnitt- und Wiedergabeposition beibehalten)"
+
+#, python-format
+#~ msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
+#~ msgstr "%(count)d Filme samt Begleitdateien umbenennen? %(skipped)d unveränderte oder unvollständige Einträge wurden übersprungen."
+
+#~ msgid "Reset playback position"
+#~ msgstr "Wiedergabeposition zurücksetzen"
+
+#~ msgid "Screen layout"
+#~ msgstr "Bildschirmlayout"
+
+#, python-format
+#~ msgid "Select destination for %d movies"
+#~ msgstr "Speicherort für %d Filme auswählen"
+
+#~ msgid "Temporary layout and sorting"
+#~ msgstr "Vorläufige Anordnung und Sortierung"
+
+#~ msgid "Update folder movie counts and sizes"
+#~ msgstr "Anzahl und Größe der Filme in den Ordnern aktualisieren"
+
+#~ msgid "Update movie folder snapshot / latest recordings"
+#~ msgstr "Aktualisierung des Filmordner-Snapshots / Neueste Aufnahmen"
 
 #, python-format
 #~ msgid "%d movies selected"
