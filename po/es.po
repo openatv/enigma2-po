@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 10:46+0000\n"
+"POT-Creation-Date: 2026-12-21 11:43+0000\n"
 "PO-Revision-Date: 2026-08-21 14:51+0000\n"
 "Last-Translator: jbleyel <jbleyel@gmx.net>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/es/>\n"
@@ -120,6 +120,7 @@ msgid_plural "%(count)d of %(total)d selected movies are being recorded."
 msgstr[0] ""
 msgstr[1] ""
 
+#. TRANSLATORS: Virtual folder title, %(title)s is the folder name and %(count)d the number of movies.
 #, python-format
 msgid "%(title)s (%(count)d)"
 msgstr ""
@@ -145,14 +146,17 @@ msgid_plural "%.2f Seconds"
 msgstr[0] "%.2f Segundo"
 msgstr[1] "%.2f Seconds"
 
+#. TRANSLATORS: Short date, the numbers are day and month.
 #, python-format
 msgid "%02d.%02d."
 msgstr "%02d.%02d."
 
+#. TRANSLATORS: Date, the numbers are day, month and year.
 #, python-format
 msgid "%02d.%02d.%d"
 msgstr "%02d/%02d/%d"
 
+#. TRANSLATORS: Time, the numbers are hours and minutes.
 #, python-format
 msgid "%02d:%02d"
 msgstr "%02d:%02d"
@@ -180,12 +184,14 @@ msgstr "%A %d %B"
 msgid "%H:%M"
 msgstr "%H:%M"
 
+#. TRANSLATORS: This is a strftime date format, translate it to the local date order.
 msgid "%Y-%m-%d"
 msgstr "%Y-%m-%d"
 
 msgid "%a"
 msgstr "%a"
 
+#. TRANSLATORS: This is a strftime format: short weekday and day of the month.
 msgid "%a %d"
 msgstr "%a %d"
 
@@ -195,6 +201,7 @@ msgstr "%a %d %B"
 msgid "%a %d %b"
 msgstr "%a %d %b"
 
+#. TRANSLATORS: Margin before, event duration and margin after the event in minutes.
 #, python-format
 msgid "%d + %d + %d Minute"
 msgid_plural "%d + %d + %d Minutes"
@@ -336,6 +343,7 @@ msgstr "%d kB"
 msgid "%d min"
 msgstr "%d min"
 
+#. TRANSLATORS: %d is the number of minutes recorded so far of a running recording.
 #, python-format
 msgid "%d min recorded"
 msgstr ""
@@ -363,6 +371,7 @@ msgid_plural "%d networks found."
 msgstr[0] ""
 msgstr[1] ""
 
+#. TRANSLATORS: %d is the number of new recordings in the folder, shown in the folder row.
 #, python-format
 msgid "%d new"
 msgstr ""
@@ -510,6 +519,7 @@ msgstr "%d.%B %Y"
 msgid "%e/%m, %-H:%M"
 msgstr "%e/%m, %-H:%M"
 
+#. TRANSLATORS: Short date of the past week, %s is the weekday followed by day and month numbers.
 #, python-format
 msgid "%s %02d.%02d."
 msgstr "%s %02d.%02d."
@@ -534,6 +544,7 @@ msgstr "Ratón IR %s %s"
 msgid "%s %s remote control (native)"
 msgstr "Mando a distancia de %s %s (nativo)"
 
+#. TRANSLATORS: File size, the first %s is the number and the second %s the unit prefix such as "M" or "G".
 #, python-format
 msgid "%s %sB"
 msgstr "%s %sB"
@@ -624,6 +635,7 @@ msgstr ""
 msgid "%s is no longer used. Should it be deleted?"
 msgstr "%s ya no se utiliza. ¿Quiere eliminarlo?"
 
+#. TRANSLATORS: %s is the name of a remote control button, "long" means a long key press.
 #, python-format
 msgid "%s long"
 msgstr "%s prolongado"
@@ -643,6 +655,7 @@ msgstr "Versión de %s"
 msgid "%s webif disabled"
 msgstr ""
 
+#. TRANSLATORS: %s is an optional "+" sign and %d the minutes left of the event.
 #, python-format
 msgid "%s%d min"
 msgstr "%s%d min"
@@ -656,6 +669,7 @@ msgstr "%s%s(Por defecto: %s)"
 msgid "%s. (Lowest)"
 msgstr ""
 
+#. TRANSLATORS: Position in the playlist, number of entries and the movie name.
 #, python-format
 msgid "%s/%s: %s"
 msgstr "%s/%s: %s"
@@ -1056,6 +1070,7 @@ msgstr ""
 msgid "A control word arrived too late, playback is now delayed further"
 msgstr ""
 
+#. TRANSLATORS: The first %s is the word "not" or empty and the second %s the crash log folder.
 #, python-format
 msgid "A crash log was %s created in '%s'"
 msgstr "Se creó un registro de cuelgues %s en '%s'"
@@ -2113,6 +2128,7 @@ msgstr "Cualquier grabación"
 msgid "Aperture F number"
 msgstr "Número de apertura F"
 
+#. TRANSLATORS: %(action)s is the name of the menu action and %(count)d the number of selected movies.
 #, python-format
 msgid "Apply '%(action)s' to %(count)d selected movie?"
 msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
@@ -2164,6 +2180,7 @@ msgstr "¿Seguro que quiere eliminar todos los cortes y marcadores?"
 msgid "Are you sure to purge all deleted user bouquets?"
 msgstr "¿Estás seguro de eliminar definitivamente las listas de usuario eliminadas?"
 
+#. TRANSLATORS: Orbital position of the satellite, for example 19.2°E.
 #, python-format
 msgid "Are you sure to remove all %d.%d%s%s services?"
 msgstr "¿Estás seguro que quiere eliminar todos los servicios %d.%d%s%s?"
@@ -2965,6 +2982,7 @@ msgstr "Favorito añadido."
 msgid "Bookmark removed."
 msgstr "Favorito eliminado."
 
+#. TRANSLATORS: %s is the folder path of the bookmark.
 #, python-format
 msgid "Bookmark: %s"
 msgstr ""
@@ -4479,6 +4497,7 @@ msgstr "Completo"
 msgid "Complete Backup"
 msgstr "Backup completo"
 
+#. TRANSLATORS: %(done)d is the number of finished movies and %(total)d the number of movies in the job.
 #, python-format
 msgid "Completed: %(done)d of %(total)d movie"
 msgid_plural "Completed: %(done)d of %(total)d movies"
@@ -5625,6 +5644,7 @@ msgstr "Personaliza los ajustes de Enigma2"
 msgid "Cut"
 msgstr "Cortar"
 
+#. TRANSLATORS: Number of a cut copy, %s is the three digit number from the filename (for example 001).
 #, python-format
 msgid "Cut %s"
 msgstr ""
@@ -8142,58 +8162,72 @@ msgstr ""
 msgid "Error"
 msgstr "Error"
 
+#. TRANSLATORS: %d is the system error number and %s the system error text.
 #, python-format
 msgid "Error %d: %s"
 msgstr "Error %d: %s"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: File '%s' cannot be opened!  (%s)"
 msgstr "Error %d: No se puede abrir el archivo '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Log file '%s' not deleted!  (%s)"
 msgstr "Error %d: ¡Archivo de registro '%s' no eliminado!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: System information file '%s' can't be read!  (%s)"
 msgstr "Error %d: ¡No se puede leer el archivo de información del sistema '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to change password!  (%s)"
 msgstr "Error %d: ¡No se puede cambiar la contraseña!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to check space!  (%s)"
 msgstr "Error %d Imposible comprobar el espacio!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create directory '%s'!  (%s)"
 msgstr "Error %d: Imposible crear directorio '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create package directory '%s'!  (%s)"
 msgstr "Error %d: Imposible crear directorio '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to delete downloaded image '%s'!  (%s)"
 msgstr "Error %d: ¡No se pudo eliminar la imagen descargada '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to link '%s' as '%s'!  (%s)"
 msgstr "Error %d: Imposible enlazar '%s' como '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to read '%s'!  (%s)"
 msgstr "Error %d: Imposible leer '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename directory/file '%s' to '%s'!  (%s)"
 msgstr ""
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename related file '%s' to '%s'!  (%s)"
 msgstr "Error %d: Imposible renombrar archivo relacionado '%s' a '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to set access mode on '%s'!  (%s)"
 msgstr "Error %d: Imposible configurar el modo de acceso a '%s'! (%s)"
@@ -8202,10 +8236,12 @@ msgstr "Error %d: Imposible configurar el modo de acceso a '%s'! (%s)"
 msgid "Error %d: Unable to start 'passwd' command!"
 msgstr "Error %d: ¡No se pudo iniciar el comando 'passwd'!"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to get information for '%s'!  (%s)"
 msgstr "Error %s: Imposible conseguir información de '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to retrieve the '%s' file!  (%s)"
 msgstr "Error %s: ¡No se pudo recuperar el archivo '%s'!  (%s)"
@@ -12243,10 +12279,12 @@ msgstr "Organizar y explorar directorios y archivos."
 msgid "Manage network mounts"
 msgstr "Administra tus montajes en red"
 
+#. TRANSLATORS: %s is the package type, for example "plugin".
 #, python-format
 msgid "Manage the highlighted %s"
 msgstr "Administrar el %s seleccionado"
 
+#. TRANSLATORS: %s is the singular and the second %s the plural of the package type, for example "plugin" and "plugins".
 #, python-format
 msgid "Manage the highlighted %s / list of %s"
 msgstr "Administrar el %s / lista de %s seleccionados"
@@ -15051,9 +15089,12 @@ msgstr "Paquetes"
 msgid "Packages and associated locales"
 msgstr "Paquetes y locales asociados"
 
+#. TRANSLATORS: %(page)d is the page number and %(count)d the number of entries on this page.
 #, python-format
-msgid "Page %(page)d · %(count)d entries"
-msgstr ""
+msgid "Page %(page)d · %(count)d entry"
+msgid_plural "Page %(page)d · %(count)d entries"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Page down"
 msgstr "Página abajo"
@@ -16714,6 +16755,7 @@ msgstr "Clasificación definida por la emisora - %d"
 msgid "Rating undefined"
 msgstr "Calificación indefinida"
 
+#. TRANSLATORS: %s is the rating from the movie database, for example 7.5.
 #, python-format
 msgid "Rating: %s"
 msgstr ""
@@ -18044,6 +18086,7 @@ msgstr "Ajuste de la sincronización del SCR, junto con la toma del SCR y el fun
 msgid "SD"
 msgstr "SD"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "SDcard slot %s%s"
 msgstr "Slot para tarjeta SD %s%s"
@@ -18351,6 +18394,7 @@ msgstr "Búsqueda"
 msgid "Scan "
 msgstr "Buscar "
 
+#. TRANSLATORS: %s is a modulation, for example QAM16.
 #, python-format
 msgid "Scan %s"
 msgstr "Buscar %s"
@@ -18574,6 +18618,7 @@ msgstr ""
 msgid "Searching west ..."
 msgstr "Buscando al oeste..."
 
+#. TRANSLATORS: %(season)s is the season number and %(episode)s the episode number.
 #, python-format
 msgid "Season %(season)s · Episode %(episode)s"
 msgstr ""
@@ -21893,6 +21938,7 @@ msgstr "Saltar tiempo para el botón '%s'"
 msgid "Skip time for '%s'/'%s' buttons"
 msgstr "Omitir tiempo para los botones '%s'/'%s'"
 
+#. TRANSLATORS: Both %s are the number key 1 to 9. "%s0%%" becomes 10% to 90% and "%s%%" adds 1% to 9%.
 #, python-format
 msgid "Skip to %s0%% position (Add %s%% on second press)"
 msgstr ""
@@ -22007,10 +22053,12 @@ msgstr "Slot %s: %s (Imagen actual)"
 msgid "Slot %s: %s as USB Recovery"
 msgstr "Slot %s: %s como USB de recuperación"
 
+#. TRANSLATORS: %s is the slot number and the second %s the slot type such as eMMC or USB.
 #, python-format
 msgid "Slot '%s' %s"
 msgstr "Slot '%s' %s"
 
+#. TRANSLATORS: Slot number, slot type, image name and an optional marker for the current image.
 #, python-format
 msgid "Slot '%s' %s: %s%s"
 msgstr ""
@@ -23877,6 +23925,7 @@ msgstr ""
 msgid "The movie or its playback position changed since the maintenance scan. Scan again."
 msgstr ""
 
+#. TRANSLATORS: %s is a comma separated list of file paths.
 #, python-format
 msgid "The operation failed. Some files remain at the destination: %s"
 msgstr ""
@@ -23987,6 +24036,10 @@ msgid "The selected device is not a supported removable block device."
 msgstr ""
 
 msgid "The selected device is too small. At least 3 GB is required."
+msgstr ""
+
+#. TRANSLATORS: %(count)d is the number of movies being recorded and %(total)d the number of selected movies.
+msgid "The selected movie is being recorded."
 msgstr ""
 
 msgid "The selected storage device is no longer available."
@@ -26320,6 +26373,7 @@ msgstr "Clip de vídeo"
 msgid "Video clipping setup"
 msgstr "Configuración del recorte de vídeo"
 
+#. TRANSLATORS: Width x height, "i" or "p" for interlaced or progressive and the frame rate.
 #, python-format
 msgid "Video content: %ix%i%s %iHz"
 msgstr "Contenido de vídeo: %ix%i%s %iHz"
@@ -27811,6 +27865,7 @@ msgstr "Deshabilitado"
 msgid "eMMC"
 msgstr "eMMC"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "eMMC slot %s%s"
 msgstr "Slot eMMC %s %s"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2 Official Greek Translation\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 10:46+0000\n"
+"POT-Creation-Date: 2026-12-21 11:43+0000\n"
 "PO-Revision-Date: 2026-12-21 01:27+0000\n"
 "Last-Translator: MCelliotG <mcelliotg@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/el/>\n"
@@ -109,6 +109,7 @@ msgid_plural "%(count)d of %(total)d selected movies are being recorded."
 msgstr[0] ""
 msgstr[1] ""
 
+#. TRANSLATORS: Virtual folder title, %(title)s is the folder name and %(count)d the number of movies.
 #, python-format
 msgid "%(title)s (%(count)d)"
 msgstr "%(title)s (%(count)d)"
@@ -134,14 +135,17 @@ msgid_plural "%.2f Seconds"
 msgstr[0] "%.2f δευτερόλεπτο"
 msgstr[1] "%.2f δευτερόλεπτα"
 
+#. TRANSLATORS: Short date, the numbers are day and month.
 #, python-format
 msgid "%02d.%02d."
 msgstr "%02d.%02d."
 
+#. TRANSLATORS: Date, the numbers are day, month and year.
 #, python-format
 msgid "%02d.%02d.%d"
 msgstr "%02d.%02d.%d"
 
+#. TRANSLATORS: Time, the numbers are hours and minutes.
 #, python-format
 msgid "%02d:%02d"
 msgstr "%02d:%02d"
@@ -167,12 +171,14 @@ msgstr "%A %d %B"
 msgid "%H:%M"
 msgstr "%H:%M"
 
+#. TRANSLATORS: This is a strftime date format, translate it to the local date order.
 msgid "%Y-%m-%d"
 msgstr "%Y-%m-%d"
 
 msgid "%a"
 msgstr "%a"
 
+#. TRANSLATORS: This is a strftime format: short weekday and day of the month.
 msgid "%a %d"
 msgstr "%a %d"
 
@@ -182,6 +188,7 @@ msgstr "%a %d %B"
 msgid "%a %d %b"
 msgstr "%a %d %b"
 
+#. TRANSLATORS: Margin before, event duration and margin after the event in minutes.
 #, python-format
 msgid "%d + %d + %d Minute"
 msgid_plural "%d + %d + %d Minutes"
@@ -322,6 +329,7 @@ msgstr "%d kB"
 msgid "%d min"
 msgstr "%d λεπτά"
 
+#. TRANSLATORS: %d is the number of minutes recorded so far of a running recording.
 #, python-format
 msgid "%d min recorded"
 msgstr "έχουν εγγραφεί %d λεπτα"
@@ -348,6 +356,7 @@ msgid_plural "%d networks found."
 msgstr[0] "βρέθηκε %d δίκτυο."
 msgstr[1] "βρέθηκαν %d δίκτυα."
 
+#. TRANSLATORS: %d is the number of new recordings in the folder, shown in the folder row.
 #, python-format
 msgid "%d new"
 msgstr "%d νέα"
@@ -494,6 +503,7 @@ msgstr "%d.%B %Y"
 msgid "%e/%m, %-H:%M"
 msgstr "%e/%m, %-H:%M"
 
+#. TRANSLATORS: Short date of the past week, %s is the weekday followed by day and month numbers.
 #, python-format
 msgid "%s %02d.%02d."
 msgstr "%s %02d.%02d."
@@ -518,6 +528,7 @@ msgstr "%s %s ποντίκι υπερύθρων"
 msgid "%s %s remote control (native)"
 msgstr "%s %s τηλεχειριστήριο (αυθεντικό)"
 
+#. TRANSLATORS: File size, the first %s is the number and the second %s the unit prefix such as "M" or "G".
 #, python-format
 msgid "%s %sB"
 msgstr "%s %sB"
@@ -609,6 +620,7 @@ msgstr "Το %s είναι προς το παρόν σταματημένο ή μ
 msgid "%s is no longer used. Should it be deleted?"
 msgstr "Ο δορυφόρος %s δεν χρησιμοποιείται πλέον. Να γίνει διαγραφή του;"
 
+#. TRANSLATORS: %s is the name of a remote control button, "long" means a long key press.
 #, python-format
 msgid "%s long"
 msgstr "%s παρατεταμένο"
@@ -628,6 +640,7 @@ msgstr "%s έκδοση"
 msgid "%s webif disabled"
 msgstr "%s webif ανενεργό"
 
+#. TRANSLATORS: %s is an optional "+" sign and %d the minutes left of the event.
 #, python-format
 msgid "%s%d min"
 msgstr "%s%d min"
@@ -641,6 +654,7 @@ msgstr "%s%s(Προεπιλογή: %s)"
 msgid "%s. (Lowest)"
 msgstr "%s. (Χαμηλότερο όλων)"
 
+#. TRANSLATORS: Position in the playlist, number of entries and the movie name.
 #, python-format
 msgid "%s/%s: %s"
 msgstr "%s/%s: %s"
@@ -1012,6 +1026,7 @@ msgstr "Ένα σήμα ελέγχου λήφθηκε πολύ αργά, η αν
 msgid "A control word arrived too late, playback is now delayed further"
 msgstr "Ένα σήμα ελέγχου λήφθηκε πολύ αργά, η αναπαραγωγή καθυστερεί τώρα περισσότερο"
 
+#. TRANSLATORS: The first %s is the word "not" or empty and the second %s the crash log folder.
 #, python-format
 msgid "A crash log was %s created in '%s'"
 msgstr "Ένα αρχείο καταγραφής %s δημιουργήθηκε στο '%s'"
@@ -2020,6 +2035,7 @@ msgstr "Οποιεσδήποτε εγγραφές"
 msgid "Aperture F number"
 msgstr "Αριθμός διαφράγματος F"
 
+#. TRANSLATORS: %(action)s is the name of the menu action and %(count)d the number of selected movies.
 #, python-format
 msgid "Apply '%(action)s' to %(count)d selected movie?"
 msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
@@ -2071,6 +2087,7 @@ msgstr "Θέλετε σίγουρα να διαγραφούν όλα τα σημ
 msgid "Are you sure to purge all deleted user bouquets?"
 msgstr "Θέλετε σίγουρα να γίνει εκκαθάριση όλων των διαγραμμένων μπουκέτων χρήστη;"
 
+#. TRANSLATORS: Orbital position of the satellite, for example 19.2°E.
 #, python-format
 msgid "Are you sure to remove all %d.%d%s%s services?"
 msgstr "Θέλετε σίγουρα να αφαιρεθούν όλες οι %d.%d%s%s υπηρεσίες;"
@@ -2832,6 +2849,7 @@ msgstr "Ο σελιδοδείκτης προστέθηκε."
 msgid "Bookmark removed."
 msgstr "Ο σελιδοδείκτης αφαιρέθηκε."
 
+#. TRANSLATORS: %s is the folder path of the bookmark.
 #, python-format
 msgid "Bookmark: %s"
 msgstr "Σελιδοδείκτης: %s"
@@ -4302,6 +4320,7 @@ msgstr "Πλήρης"
 msgid "Complete Backup"
 msgstr "Πλήρης εφεδρεία"
 
+#. TRANSLATORS: %(done)d is the number of finished movies and %(total)d the number of movies in the job.
 #, python-format
 msgid "Completed: %(done)d of %(total)d movie"
 msgid_plural "Completed: %(done)d of %(total)d movies"
@@ -5418,6 +5437,7 @@ msgstr "Παραμετροποίηση των προσωπικών ρυθμίσ�
 msgid "Cut"
 msgstr "Αποκοπή"
 
+#. TRANSLATORS: Number of a cut copy, %s is the three digit number from the filename (for example 001).
 #, python-format
 msgid "Cut %s"
 msgstr "Αποκοπή %s"
@@ -7833,58 +7853,72 @@ msgstr "Ερωτικά"
 msgid "Error"
 msgstr "Σφάλμα"
 
+#. TRANSLATORS: %d is the system error number and %s the system error text.
 #, python-format
 msgid "Error %d: %s"
 msgstr "Σφάλμα %d: %s"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: File '%s' cannot be opened!  (%s)"
 msgstr "Σφάλμα %d: Αδύνατο το άνοιγμα του αρχείου '%s'!   (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Log file '%s' not deleted!  (%s)"
 msgstr "Σφάλμα %d: Το αρχείο καταγραφής '%s' δεν διαγράφτηκε!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: System information file '%s' can't be read!  (%s)"
 msgstr "Σφάλμα %d: Το αρχείο πληροφοριών συστήματος '%s' δεν μπορεί να αναγνωστεί!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to change password!  (%s)"
 msgstr "Σφάλμα %d: Αδυναμία αλλαγής κωδικού πρόσβασης!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to check space!  (%s)"
 msgstr "Σφάλμα %d: Αδυναμία αλλαγής κωδικού πρόσβασης!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create directory '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδύνατη η δημιουργία του φακέλου '%s'!   (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to create package directory '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδυναμία δημιουργίας του φακέλου πακέτων '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to delete downloaded image '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδυναμία διαγραφής του ληφθέντος image '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to link '%s' as '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδύνατη η δημιουργία της συντόμευσης '%s' ως '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to read '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδυναμία ανάγνωσης του '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename directory/file '%s' to '%s'!  (%s)"
 msgstr "Σφάλμα %d: Δεν είναι δυνατή η μετονομασία του φακέλου/αρχείου '%s' σε '%s'! (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to rename related file '%s' to '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδύνατη η μετονομασία του σχετιζόμενου αρχείου '%s' σε '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %d: Unable to set access mode on '%s'!  (%s)"
 msgstr "Σφάλμα %d: Αδύνατος ο ορισμός της λειτουργίας πρόσβασης στο '%s'!  (%s)"
@@ -7893,10 +7927,12 @@ msgstr "Σφάλμα %d: Αδύνατος ο ορισμός της λειτου�
 msgid "Error %d: Unable to start 'passwd' command!"
 msgstr "Σφάλμα %d: Αδυναμία εκκίνησης της εντολής 'passwd'!"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to get information for '%s'!  (%s)"
 msgstr "Σφάλμα %s: Αδύνατη η λήψη πληροφοριών για το '%s'!  (%s)"
 
+#. TRANSLATORS: The first placeholder is the system error number and the last one the system error text.
 #, python-format
 msgid "Error %s: Unable to retrieve the '%s' file!  (%s)"
 msgstr "Σφάλμα %s: Αδυναμία ανάκτησης του αρχείου '%s'!  (%s)"
@@ -11749,10 +11785,12 @@ msgstr "Διαχείριση και εξερεύνηση φακέλων και �
 msgid "Manage network mounts"
 msgstr "Διαχείριση κοινόχρηστων στοιχείων δικτύου"
 
+#. TRANSLATORS: %s is the package type, for example "plugin".
 #, python-format
 msgid "Manage the highlighted %s"
 msgstr "Διαχείριση του επιλεγμένου %s"
 
+#. TRANSLATORS: %s is the singular and the second %s the plural of the package type, for example "plugin" and "plugins".
 #, python-format
 msgid "Manage the highlighted %s / list of %s"
 msgstr "Διαχείριση του επιλεγμένου %s / λίστας των %s"
@@ -14425,9 +14463,12 @@ msgstr "Πακέτα"
 msgid "Packages and associated locales"
 msgstr "Πακέτα και σχετιζόμενες διάλεκτοι"
 
+#. TRANSLATORS: %(page)d is the page number and %(count)d the number of entries on this page.
 #, python-format
-msgid "Page %(page)d · %(count)d entries"
-msgstr "Σελίδα %(page)d · %(count)d στοιχεία"
+msgid "Page %(page)d · %(count)d entry"
+msgid_plural "Page %(page)d · %(count)d entries"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Page down"
 msgstr "Σελίδα κάτω"
@@ -15996,6 +16037,7 @@ msgstr "Βαθμολογία καθορισμένη από τον πάροχο -
 msgid "Rating undefined"
 msgstr "Μη καθορισμένη βαθμολογία"
 
+#. TRANSLATORS: %s is the rating from the movie database, for example 7.5.
 #, python-format
 msgid "Rating: %s"
 msgstr "Βαθμολογία: %s"
@@ -17252,6 +17294,7 @@ msgstr "Ρύθμιση χρονισμού του SCR σε συνδυασμό μ�
 msgid "SD"
 msgstr "SD"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "SDcard slot %s%s"
 msgstr "SDcard υποδοχή %s%s"
@@ -17538,6 +17581,7 @@ msgstr "Ανίχνευση"
 msgid "Scan "
 msgstr "Ανίχνευση "
 
+#. TRANSLATORS: %s is a modulation, for example QAM16.
 #, python-format
 msgid "Scan %s"
 msgstr "Ανίχνευση %s"
@@ -17755,6 +17799,7 @@ msgstr "Αναζήτηση για τοπικά images, περιμένετε..."
 msgid "Searching west ..."
 msgstr "Αναζήτηση δυτικά..."
 
+#. TRANSLATORS: %(season)s is the season number and %(episode)s the episode number.
 #, python-format
 msgid "Season %(season)s · Episode %(episode)s"
 msgstr "Σεζόν %(season)s · Επεισόδιο %(episode)s"
@@ -20963,6 +21008,7 @@ msgstr "Χρόνος παράκαμψης για το πλήκτρο '%s'"
 msgid "Skip time for '%s'/'%s' buttons"
 msgstr "Χρόνος παράκαμψης για τα πλήκτρα '%s'/'%s'"
 
+#. TRANSLATORS: Both %s are the number key 1 to 9. "%s0%%" becomes 10% to 90% and "%s%%" adds 1% to 9%.
 #, python-format
 msgid "Skip to %s0%% position (Add %s%% on second press)"
 msgstr "Μεταπήδηση στη θέση %s0%% (προσθήκη %s%% με δεύτερη πίεση πλήκτρου)"
@@ -21075,10 +21121,12 @@ msgstr "Θέση %s: %s (τρέχον image)"
 msgid "Slot %s: %s as USB Recovery"
 msgstr "Θέση %s: %s ως USB ανάκτηση"
 
+#. TRANSLATORS: %s is the slot number and the second %s the slot type such as eMMC or USB.
 #, python-format
 msgid "Slot '%s' %s"
 msgstr "Θέση '%s' %s"
 
+#. TRANSLATORS: Slot number, slot type, image name and an optional marker for the current image.
 #, python-format
 msgid "Slot '%s' %s: %s%s"
 msgstr "Θέση '%s' %s: %s%s"
@@ -22868,6 +22916,7 @@ msgstr "Αυτή η ταινία βρίσκεται σε κατάσταση εγ
 msgid "The movie or its playback position changed since the maintenance scan. Scan again."
 msgstr "Η ταινία ή η θέση αναπαραγωγής της έχει αλλάξει από τη σάρωση συντήρησης. Προβείτε ξανά σε σάρωση."
 
+#. TRANSLATORS: %s is a comma separated list of file paths.
 #, python-format
 msgid "The operation failed. Some files remain at the destination: %s"
 msgstr "Η εργασία απέτυχε. Μερικά αρχεία παραμένουν στον προορισμό: %s"
@@ -22981,6 +23030,10 @@ msgstr "Η επιλεγμένη συσκευή δεν υποστηρίζει α�
 
 msgid "The selected device is too small. At least 3 GB is required."
 msgstr "Η επιλεγμένη συσκευή είναι πολύ μικρή. Απαιτούνται τουλάχιστον 3GB."
+
+#. TRANSLATORS: %(count)d is the number of movies being recorded and %(total)d the number of selected movies.
+msgid "The selected movie is being recorded."
+msgstr ""
 
 msgid "The selected storage device is no longer available."
 msgstr "Η επιλεγμένη συσκευή αποθήκευσης δεν είναι πλέον διαθέσιμη."
@@ -25213,6 +25266,7 @@ msgstr "Περικοπή εικόνας"
 msgid "Video clipping setup"
 msgstr "Ρυθμίσεις αποκοπής βίντεο"
 
+#. TRANSLATORS: Width x height, "i" or "p" for interlaced or progressive and the frame rate.
 #, python-format
 msgid "Video content: %ix%i%s %iHz"
 msgstr "Περιεχόμενο βίντεο: %ix%i%s %iHz"
@@ -26622,6 +26676,7 @@ msgstr "ανενεργό"
 msgid "eMMC"
 msgstr "eMMC"
 
+#. TRANSLATORS: %s is the slot number, the second %s the optional device name.
 #, python-format
 msgid "eMMC slot %s%s"
 msgstr "θέση eMMC %s%s"
@@ -27104,6 +27159,10 @@ msgstr "ναι (διατήρηση των feeds)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "Page %(page)d · %(count)d entries"
+#~ msgstr "Σελίδα %(page)d · %(count)d στοιχεία"
 
 #, python-format
 #~ msgid "%d movies"
