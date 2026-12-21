@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 20:45+0000\n"
+"POT-Creation-Date: 2026-12-21 10:46+0000\n"
 "PO-Revision-Date: 2026-12-09 20:51+0000\n"
 "Last-Translator: Snoete <snoete@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/nl/>\n"
@@ -103,6 +103,12 @@ msgstr "!! Bootloader update !!"
 
 msgid "# = Reboot required if this item is changed."
 msgstr "# = Herstart noodzakelijk."
+
+#, python-format
+msgid "%(count)d of %(total)d selected movies is being recorded."
+msgid_plural "%(count)d of %(total)d selected movies are being recorded."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%(title)s (%(count)d)"
@@ -322,14 +328,16 @@ msgid "%d min recorded"
 msgstr "%d min. opgenomen"
 
 #, python-format
-msgid "%d movie selected"
-msgid_plural "%d movies selected"
+msgid "%d movie"
+msgid_plural "%d movies"
 msgstr[0] ""
 msgstr[1] ""
 
 #, python-format
-msgid "%d movies"
-msgstr "%d films"
+msgid "%d movie selected"
+msgid_plural "%d movies selected"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d ms"
@@ -356,10 +364,6 @@ msgstr "%d van %d zenders bevatten een DAB+ ensemble"
 #, python-format
 msgid "%d of %d feeds completed"
 msgstr "%d van %d feeds voltooid"
-
-#, python-format
-msgid "%d of %d selected movies are being recorded."
-msgstr ""
 
 #, python-format
 msgid "%d package found."
@@ -474,6 +478,12 @@ msgstr "%d slots zijn op het gekozen apparaat aangemaakt.\n"
 #, python-format
 msgid "%d times"
 msgstr "%d tijden"
+
+#, python-format
+msgid "%d unchanged or incomplete entry was skipped."
+msgid_plural "%d unchanged or incomplete entries were skipped."
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "%d.%03d GB"
@@ -2020,8 +2030,10 @@ msgid "Aperture F number"
 msgstr "Aperture F nummer"
 
 #, python-format
-msgid "Apply '%(action)s' to %(count)d selected movies?"
-msgstr ""
+msgid "Apply '%(action)s' to %(count)d selected movie?"
+msgid_plural "Apply '%(action)s' to %(count)d selected movies?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Apply any changes to the active locale/language and exit"
 msgstr "Wijzigingen in de actieve taal activeren en Exit"
@@ -2767,6 +2779,12 @@ msgstr "Zwarte lijst"
 
 msgid "Blank screen"
 msgstr "Zwart beeldscherm"
+
+msgid "Blink the display while recording"
+msgstr ""
+
+msgid "Blink the entire front panel display during recordings. This does not affect the REC symbol or the clock separator."
+msgstr ""
 
 msgid "Blink the power LED while recording"
 msgstr ""
@@ -3625,6 +3643,9 @@ msgstr "Wijzig skin"
 msgid "Change slots"
 msgstr "Slots wijzigen"
 
+msgid "Change sorting for all folders"
+msgstr ""
+
 msgid "Change step size"
 msgstr "Wijzig stapgrootte"
 
@@ -3766,9 +3787,6 @@ msgstr "Hfdst."
 
 msgid "Chapter"
 msgstr "Hoofdstuk"
-
-msgid "Chapter markers and playback position"
-msgstr ""
 
 msgid "Character device"
 msgstr "Karakter apparaat"
@@ -4300,8 +4318,10 @@ msgid "Complete Backup"
 msgstr "Volledige back-up"
 
 #, python-format
-msgid "Completed: %(done)d of %(total)d movies"
-msgstr ""
+msgid "Completed: %(done)d of %(total)d movie"
+msgid_plural "Completed: %(done)d of %(total)d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Complex (allows mixing audio tracks and aspects)"
 msgstr "Complex (mixen audio sporen en aspecten)"
@@ -5220,6 +5240,12 @@ msgstr "Kernel-dump opslaan."
 msgid "Create missing EIT file"
 msgstr ""
 
+#, python-format
+msgid "Create missing EIT file for %d movie"
+msgid_plural "Create missing EIT files for %d movies"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "Create missing EIT files"
 msgstr ""
 
@@ -5519,6 +5545,9 @@ msgstr "Cutlist editor"
 
 msgid "Cutlist editor..."
 msgstr "Cutlist editor..."
+
+msgid "Cuts and the resume position are kept."
+msgstr ""
 
 msgid "Cyan"
 msgstr "Cyaan"
@@ -6148,6 +6177,9 @@ msgstr "Alleen gemarkeerde bestanden verwijderen"
 msgid "Delete only movies not being recorded"
 msgstr ""
 
+msgid "Delete permanently"
+msgstr ""
+
 msgid "Delete play list entry"
 msgstr "Verwijder een item uit de afspeellijst"
 
@@ -6280,6 +6312,9 @@ msgstr "Selectie van het gemarkeerde bestand ongedaan maken"
 #, python-format
 msgid "Deselected packages usually occur because those packaged are incompatible with existing packages. While this is mostly harmless it is possible that your %s %s may experience issues."
 msgstr "Gedeselecteerde pakketten komen voor doordat die niet compatibel zijn met al geïnstalleerde pakketten. Hoewel dit normaal gesproken geen kwaad kan, is het mogelijk dat uw %s %s daarna problemen ondervindt."
+
+msgid "Design"
+msgstr ""
 
 msgid "Destination of fallback remote receiver for ATSC"
 msgstr "De Fallback tuner voor ATSC-ontvangst"
@@ -7197,8 +7232,10 @@ msgid "Edit play queue"
 msgstr ""
 
 #, python-format
-msgid "Edit play queue (%d movies)"
-msgstr ""
+msgid "Edit play queue (%d movie)"
+msgid_plural "Edit play queue (%d movies)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Edit recording information"
 msgstr ""
@@ -9068,6 +9105,12 @@ msgid "Folder sorting"
 msgstr ""
 
 msgid "Folders"
+msgstr ""
+
+msgid "Folders and bookmarks"
+msgstr ""
+
+msgid "Folders and collections"
 msgstr ""
 
 msgid "Folders first"
@@ -11465,7 +11508,7 @@ msgstr "Overzicht van opslagmedia"
 msgid "List of storage devices"
 msgstr "Overzicht van opslagmedia"
 
-msgid "List or grid style"
+msgid "List or grid style for this list"
 msgstr ""
 
 msgid "List style"
@@ -11778,7 +11821,12 @@ msgid "Maintain your multi boot device."
 msgstr "Uw multi-boot device handhaven."
 
 #, python-format
-msgid "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgid "Maintenance scan finished: %d candidate. Review it from Movie maintenance in the context menu."
+msgid_plural "Maintenance scan finished: %d candidates. Review them from Movie maintenance in the context menu."
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Maintenance scan finished: no candidates found."
 msgstr ""
 
 msgid "Make"
@@ -11916,19 +11964,16 @@ msgstr ""
 msgid "Mark As Dedicated 3D Service"
 msgstr "Als 3D zender markeren"
 
-msgid "Mark as unwatched"
+msgid "Mark as unwatched and reset position"
 msgstr ""
 
 msgid "Mark as watched"
 msgstr ""
 
+msgid "Mark movie"
+msgstr ""
+
 msgid "Mark new recordings"
-msgstr ""
-
-msgid "Mark selected movies as unwatched"
-msgstr ""
-
-msgid "Mark selected movies as watched"
 msgstr ""
 
 msgid "Mark unwatched recordings from the last 24 hours or since the previous visit. Returning from playback keeps the same visit."
@@ -12346,12 +12391,16 @@ msgid "Move"
 msgstr "Verplaats"
 
 #, python-format
-msgid "Move %d selected movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Move %d selected watched movies and their companion files to the trashcan?"
-msgstr ""
+msgid "Move %d selected watched movie and its companion files to the trashcan?"
+msgid_plural "Move %d selected watched movies and their companion files to the trashcan?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Move '%s' and its companion files to the trashcan?"
@@ -12586,6 +12635,9 @@ msgstr "Naar het vorige item gaan"
 msgid "Move to the previous item in list"
 msgstr "Ga naar het vorige item in de lijst"
 
+msgid "Move to trashcan"
+msgstr ""
+
 msgid "Move up"
 msgstr ""
 
@@ -12661,6 +12713,12 @@ msgstr "Opname selectie"
 msgid "Movie Selection Actions"
 msgstr "Opnamelijst Acties"
 
+msgid "Movie Selection Context Menu Actions"
+msgstr ""
+
+msgid "Movie Selection Context Menu Navigation Actions"
+msgstr ""
+
 msgid "Movie Selection Settings"
 msgstr "Opnamelijst instellingen"
 
@@ -12701,9 +12759,6 @@ msgid "Movie library"
 msgstr ""
 
 msgid "Movie maintenance"
-msgstr ""
-
-msgid "Movie play queue"
 msgstr ""
 
 msgid "Movie playback may not use an invalid/inappropriate directory."
@@ -14204,6 +14259,9 @@ msgstr "Image informatie openen"
 msgid "Open the Mount Context Menu"
 msgstr "Het Mount contextmenu openen"
 
+msgid "Open the Movie Selection Settings screen"
+msgstr ""
+
 msgid "Open the Network Adapter Settings for the selected item"
 msgstr "Open de Netwerkadapter-instellingen voor het geselecteerde item"
 
@@ -14682,12 +14740,16 @@ msgid "Period and space '. '"
 msgstr "Punt en spatie '. '"
 
 #, python-format
-msgid "Permanently delete %d selected movies and their companion files?"
-msgstr ""
+msgid "Permanently delete %d selected movie and its companion files?"
+msgid_plural "Permanently delete %d selected movies and their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
-msgid "Permanently delete %d selected orphaned companion files?"
-msgstr ""
+msgid "Permanently delete %d selected orphaned companion file?"
+msgid_plural "Permanently delete %d selected orphaned companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 #, python-format
 msgid "Permanently delete '%s' and its companion files?"
@@ -14929,8 +14991,10 @@ msgid "Play queue cleared"
 msgstr ""
 
 #, python-format
-msgid "Play queue: %d movies (maximum 1024)"
-msgstr ""
+msgid "Play queue: %d movie (maximum 1024)"
+msgid_plural "Play queue: %d movies (maximum 1024)"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Play selected movies"
 msgstr ""
@@ -14966,6 +15030,9 @@ msgid "Playback Time:"
 msgstr "Afspeeltijd:"
 
 msgid "Playback changed. Select the movie again before deleting it."
+msgstr ""
+
+msgid "Playback status and markers"
 msgstr ""
 
 msgid "Playback, Recording & Time Shift"
@@ -15612,7 +15679,7 @@ msgstr "Voorbeeld menu"
 msgid "Preview offset (seconds)"
 msgstr ""
 
-msgid "Preview series filenames from the movie database"
+msgid "Preview series filenames"
 msgstr ""
 
 msgid "Preview starting point"
@@ -15695,8 +15762,10 @@ msgid "Processing"
 msgstr "Verwerken"
 
 #, python-format
-msgid "Processing %d movies in the background"
-msgstr ""
+msgid "Processing %d movie in the background"
+msgid_plural "Processing %d movies in the background"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Processor information"
 msgstr "Processor informatie"
@@ -16646,7 +16715,7 @@ msgstr "Verwijder alle timer data"
 msgid "Remove all user interface data"
 msgstr "Verwijder alle gebruikers interface data"
 
-msgid "Remove chapter markers (keep cuts and resume position)"
+msgid "Remove chapter markers"
 msgstr ""
 
 msgid "Remove completed timers after"
@@ -16713,8 +16782,10 @@ msgid "Rename"
 msgstr "Hernoemen"
 
 #, python-format
-msgid "Rename %(count)d movies with their companion files? %(skipped)d unchanged or incomplete entries were skipped."
-msgstr ""
+msgid "Rename %d movie with its companion files?"
+msgid_plural "Rename %d movies with their companion files?"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Rename Directory"
 msgstr "Map hernoemen"
@@ -16733,6 +16804,9 @@ msgstr "Hernoem map/bestand"
 
 msgid "Rename failed!"
 msgstr "Hernoemen mislukt!"
+
+msgid "Rename folder"
+msgstr ""
 
 msgid "Rename movie file and companion files"
 msgstr ""
@@ -16930,9 +17004,6 @@ msgstr "Reset de netwerk configuratie"
 
 msgid "Reset persistent PIN code"
 msgstr "Reset de pincode"
-
-msgid "Reset playback position"
-msgstr "Zet afspeelpositie terug naar het begin"
 
 msgid "Reset sort order"
 msgstr "Sorteervolgorde resetten"
@@ -17533,6 +17604,9 @@ msgstr "Rechtermap opslaan bij afsluiten"
 msgid "Save settings and EPG data."
 msgstr "Instellingen opslaan inclusief EPG-data."
 
+msgid "Save sorting for this folder"
+msgstr ""
+
 msgid "Save the commands and output to the log file?"
 msgstr "Opdrachten en uitvoer opslaan in een bestand?"
 
@@ -17751,7 +17825,7 @@ msgstr "science fiction/fantasie/horror"
 msgid "Scope"
 msgstr "Scope"
 
-msgid "Screen layout"
+msgid "Screen layout for this list"
 msgstr ""
 
 msgid "Screen saver mode"
@@ -18434,8 +18508,10 @@ msgid "Select default File Commander directory:"
 msgstr "Selecteer de standaardmap voor File Commander:"
 
 #, python-format
-msgid "Select destination for %d movies"
-msgstr ""
+msgid "Select destination for %d movie"
+msgid_plural "Select destination for %d movies"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "Select destination for:"
 msgstr "Selecteer bestemming voor:"
@@ -22436,6 +22512,9 @@ msgstr ""
 msgid "Tags"
 msgstr "Markeringen"
 
+msgid "Tags can only be edited for recordings with a .meta file."
+msgstr ""
+
 msgid "Tahitian"
 msgstr "Tahitiaans"
 
@@ -22572,9 +22651,6 @@ msgstr "Tijdelijk mounten als %s"
 
 msgid "Temporary directory"
 msgstr "Tijdelijke map"
-
-msgid "Temporary layout and sorting"
-msgstr ""
 
 msgid "Tennis"
 msgstr "Tennis"
@@ -23002,6 +23078,10 @@ msgstr ""
 msgid "The play queue is empty"
 msgstr ""
 
+#, python-format
+msgid "The playlist '%s' already exists. Do you want to replace it?"
+msgstr ""
+
 msgid "The playlist contains too many movies."
 msgstr ""
 
@@ -23084,6 +23164,9 @@ msgstr "Het geselecteerde apparaat is te klein. Er is minimaal 3 GB vereist."
 
 msgid "The selected storage device is no longer available."
 msgstr "Het geselecteerde opslagapparaat is niet langer beschikbaar."
+
+msgid "The selection has changed. Please open the menu again."
+msgstr ""
 
 msgid "The service list is reloaded."
 msgstr "De zenderlijst is opnieuw geladen."
@@ -24607,6 +24690,9 @@ msgstr ""
 msgid "Unmark As Dedicated 3D Service"
 msgstr "Déselecteer deze zender als 3D zender"
 
+msgid "Unmark movie"
+msgstr ""
+
 msgid "Unmount"
 msgstr "Unmount"
 
@@ -24680,13 +24766,13 @@ msgstr "Update mislukt!"
 msgid "Update finished!"
 msgstr "Update voltooid!"
 
-msgid "Update folder movie counts and sizes"
+msgid "Update folder statistics"
+msgstr ""
+
+msgid "Update latest recordings"
 msgstr ""
 
 msgid "Update movie folder snapshot"
-msgstr ""
-
-msgid "Update movie folder snapshot / latest recordings"
 msgstr ""
 
 msgid "Update outdated bouquet entries"
@@ -27254,6 +27340,13 @@ msgstr "ja (bewaar feeds)"
 
 msgid "®"
 msgstr "®"
+
+#, python-format
+#~ msgid "%d movies"
+#~ msgstr "%d films"
+
+#~ msgid "Reset playback position"
+#~ msgstr "Zet afspeelpositie terug naar het begin"
 
 #, python-format
 #~ msgid "%d movies selected"
