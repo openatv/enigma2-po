@@ -23,8 +23,8 @@ msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-19 20:45+0000\n"
-"PO-Revision-Date: 2026-12-16 00:56+0000\n"
-"Last-Translator: Makumbo <makumbo@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-21 11:08+0000\n"
+"Last-Translator: jbleyel <jbleyel@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -340,8 +340,8 @@ msgstr "%d Min. aufgenommen"
 #, python-format
 msgid "%d movie selected"
 msgid_plural "%d movies selected"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Film ausgewählt"
+msgstr[1] "%d Filme ausgewählt"
 
 #, python-format
 msgid "%d movies"
@@ -1054,7 +1054,7 @@ msgid "A crash log was %s created in '%s'"
 msgstr "Ein Crash-Log wurde %s in '%s' erstellt"
 
 msgid "A destination file already exists. No files were overwritten."
-msgstr "Eine Zieldatei ist bereit vorhanden. Es wurden keine Dateien überschrieben."
+msgstr "Eine Zieldatei ist bereits vorhanden. Es wurden keine Dateien überschrieben."
 
 #
 #, python-format
@@ -6190,7 +6190,7 @@ msgid "Delay: %s"
 msgstr "Verzögerung: %s"
 
 msgid "Delays playback so that late descrambling keys (CWs) do not cause dropouts. 'Automatic' increases the delay when needed; a fixed value sets the starting point. Applies from the next channel change."
-msgstr ""
+msgstr "Verzögert die Wiedergabe, damit verspätet eintreffende Entschlüsselungsschlüssel (CWs) keine Aussetzer verursachen. 'Automatisch' verlängert die Verzögerung bei Bedarf; ein fester Wert legt den Ausgangspunkt fest. Gilt ab dem nächsten Senderwechsel."
 
 msgid "Delete"
 msgstr "Löschen"
@@ -13895,10 +13895,10 @@ msgid "No movie description is available to create an EIT file."
 msgstr "Keine Filmbeschreibung verfügbar, um eine EIT-Datei zu erstellen."
 
 msgid "No movies found."
-msgstr ""
+msgstr "Keine Filme gefunden."
 
 msgid "No movies found. Scan them in the movie database plugin."
-msgstr ""
+msgstr "Keine Filme gefunden! Im Plugin 'Filmdatenbank' danach suchen."
 
 msgid "No network adapters enabled/available!"
 msgstr "Kein Netzwerkadapter vorhanden oder aktiviert!"
@@ -17144,7 +17144,7 @@ msgid "Reload the skin without restarting the GUI when switching skins."
 msgstr "Den Skin neu laden ohne die Benutzeroberfläche beim Skinwechsel neu zu starten."
 
 msgid "Reload view"
-msgstr ""
+msgstr "Ansicht neu laden"
 
 msgid "Reloading EPG Cache..."
 msgstr "EPG-Cache neu laden …"
@@ -19027,7 +19027,7 @@ msgid "Select a bouquet"
 msgstr "Bouquet auswählen"
 
 msgid "Select a connected disk or SD card for the picons."
-msgstr ""
+msgstr "Ein angeschlossenes Speichermedium (SSD, HDD, USB-Stick oder SD-Karte) für die Picons auswählen."
 
 msgid "Select a debug log file to view:"
 msgstr "Ein Debug-Log zur Ansicht auswählen:"
@@ -19328,7 +19328,7 @@ msgid "Select maintenance candidates"
 msgstr "Wartungskandidaten auswählen"
 
 msgid "Select movie / Mark or unmark movie"
-msgstr ""
+msgstr "Film auswählen / Film markieren oder Markierung aufheben"
 
 msgid "Select movie information or artwork for the receiver display. Small displays fall back to a text layout."
 msgstr "Filminformationen oder Bildmaterial für das Display des Receivers auswählen. Bei kleinen Displays wird stattdessen ein textbasiertes Layout verwendet."
@@ -23896,16 +23896,16 @@ msgid "The panic channel was not found. Please select it again in Channel Select
 msgstr "Der Paniksender wurde nicht gefunden. Bitte erneut in den Einstellungen der Senderliste auswählen."
 
 msgid "The picon destination has too few free file entries (inodes). Select a smaller picon package or another storage device."
-msgstr ""
+msgstr "Das Picon-Ziel verfügt über zu wenige freie Dateieinträge (Inodes). Ein kleineres Picon-Paket oder ein anderes Speichermedium auswählem."
 
 msgid "The picon destination is read-only or does not have enough free space."
-msgstr ""
+msgstr "Das Picon-Ziel ist schreibgeschützt oder verfügt nicht über genügend freien Speicherplatz."
 
 msgid "The picon destination must be outside the existing picon directory."
 msgstr "Das Picon-Ziel muss außerhalb des vorhandenen Picon-Verzeichnisses liegen."
 
 msgid "The picon package could not be installed. Check the install location, free space and available file entries (inodes) on the image and the destination."
-msgstr ""
+msgstr "Das Picon-Paket konnte nicht installiert werden! Den Installationsort, den freien Speicherplatz sowie die Anzahl der verfügbaren Dateieinträge (Inodes) auf dem Image und dem Zielspeicherort überprüfen."
 
 #, python-format
 msgid "The picon path '%s' is not a directory."
@@ -24421,7 +24421,7 @@ msgid "This recording has already ended."
 msgstr "Diese Aufnahme ist bereits beendet."
 
 msgid "This service is not a local movie file."
-msgstr "Dieser Dienst ist keine lokale Filmdatei."
+msgstr "Dies ist keine lokale Filmdatei."
 
 #
 msgid "This service is protected by a parental control PIN!"
