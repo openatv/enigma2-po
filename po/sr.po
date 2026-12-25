@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 11:43+0000\n"
+"POT-Creation-Date: 2026-12-25 18:39+0000\n"
 "PO-Revision-Date: 2026-12-22 01:07+0000\n"
 "Last-Translator: Milan Koljanin <milan58@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Serbian <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/sr/>\n"
@@ -1467,6 +1467,9 @@ msgstr "Dodaj Kanal u Buket"
 msgid "Add Service To Favorites"
 msgstr "Dodaj Kanal u Favorite"
 
+msgid "Add Sub-Bouquet"
+msgstr ""
+
 msgid "Add Timer"
 msgstr "Dodaj Tajmer"
 
@@ -1880,27 +1883,11 @@ msgstr "Dozvoljava da se daljinski upravljač TV-a koristi za kontrolu prijemnik
 msgid "Allows you to adjust how long the resolution information is displayed on screen."
 msgstr "Omogućava da podesite vreme prikazivanja info o rezoluciji ekrana."
 
-msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
-msgstr "Dozvoljava uključiti GStreamer log otklanjanja grešaka. Sadrži veoma detaljan info o svemu što radi GStreamer sistem."
-
-msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
-msgstr "Omogućava uključiti GStreamer grafiku cevovoda. To je .dot fajl koji opisuje topologiju vašeg cevovoda, a također ograničenja suglasna u svakoj vezi."
-
-msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
-msgstr "Dozvoljava vam da omogućite evidenciju otklanjanja grešaka. Sadrže veoma detaljne informacije o svemu što sistem radi."
-
 msgid "Allows you to enable/disable displaying icons on the front panel."
 msgstr "Omogućava otvori/zatvori prikazivanje ikona na prednjoj tabli."
 
 msgid "Allows you to hide the extensions of known file types."
 msgstr "Omogućava sakrivanje oznaka tipa fajla za poznate tipove fajlova."
-
-#, fuzzy
-msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
-msgstr "Omogućava maksimalni razmer (MB) za log evidenciju. Kada se dostigne ta veličina biće kreiran novi fajl."
-
-msgid "When enabled, show the Log Manager option in the Extensions screen."
-msgstr "Omogućava vam da prikažete/sakrijete Menadžer log na ekranu Meni Ekstenzije (PLAVO dugme)."
 
 msgid "Allows you to show/hide OScam/CCcam in the Extension Menu screen (BLUE button)."
 msgstr "Omogućava vam da prikažete/sakrijete OScam/CCcam u ekranu Menija Ekstenzije (PLAVO dugme)."
@@ -1991,9 +1978,6 @@ msgstr "Američki fudbal"
 
 msgid "Amharic"
 msgstr "Amharic"
-
-msgid "Amlogic"
-msgstr "Amlogic"
 
 msgid "Amlogic remote"
 msgstr "Amlogic daljinski"
@@ -2137,6 +2121,9 @@ msgstr "Sigurno hoćete izbrisati sve kablovske kanale?"
 
 msgid "Are you sure to remove all terrestrial services?"
 msgstr "Sigurno hoćete izbrisati sve zemaljske kanale?"
+
+msgid "Are you sure to remove this bouquet and all its sub-bouquets?"
+msgstr ""
 
 msgid "Are you sure to remove this entry?"
 msgstr "Sigurno hoćete izbrisati?"
@@ -3016,9 +3003,6 @@ msgstr "Sistemi emitovanja"
 msgid "Broadcasting/Press"
 msgstr "Emitovanje/Štampa"
 
-msgid "Broadcom"
-msgstr "Emitovanje"
-
 msgid "Broadcom default"
 msgstr "Podrazumevano Broadcom"
 
@@ -3469,11 +3453,11 @@ msgstr "Otkaži sve promenjene postavke i izađi iz svih menija"
 msgid "Cancel any changed tags and exit"
 msgstr "Otkaži sve promenjene oznake i izađi"
 
-msgid "Cancel any changes to the active locale/language and exit all menus"
-msgstr "Otkaži promene aktivnog lokalnog/jezika i izađi iz svih menija"
-
 msgid "Cancel any changes to the active locale/language and exit"
 msgstr "Otkazivanje promena aktivnog lokalnog standarda/jezika i izlaza"
+
+msgid "Cancel any changes to the active locale/language and exit all menus"
+msgstr "Otkaži promene aktivnog lokalnog/jezika i izađi iz svih menija"
 
 msgid "Cancel any text changes and exit"
 msgstr "Otkaži bilo kakve tekstualne promene i izađi"
@@ -3946,10 +3930,6 @@ msgstr "Akcije Redosleda Liste Izbora"
 msgid "Choice List Selection Actions"
 msgstr "Akcije Izbora Selekcije Liste"
 
-#, python-format
-msgid "Choose where to put \"%s\""
-msgstr "Izbor gde da stavite \"%s\""
-
 msgid "Choose Tuner"
 msgstr "Izaberi Tjuner"
 
@@ -4021,6 +4001,10 @@ msgstr "Izaberi šta da dugme '0' uradi kada je PiP aktivan."
 
 msgid "Choose where to mount your devices to:"
 msgstr "Izaberi gde želite da postavite uređaje:"
+
+#, python-format
+msgid "Choose where to put \"%s\""
+msgstr "Izbor gde da stavite \"%s\""
 
 msgid "Choose which level of menu/setting's to display. 'Expert'-level shows all items."
 msgstr "Izaberi nivo meni/postavke na displeju. 'Ekspert' - nivo pokazuje sve stavke."
@@ -5036,9 +5020,6 @@ msgstr "Kopiraj ovde %d direktorij/fajl?"
 msgid "Copying files"
 msgstr "Kopiranje fajla"
 
-msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
-msgstr "Jezgro deponija je korisno za programere u slučaju fatalnog pada SIGNALA u C++ kodu. Tipična veličina jezgre slike stanja memorije je 110 MB, zato podesite maksimalni prostor koji se koristi i izaberite odgovarajuću lokaciju."
-
 msgid "Cornish"
 msgstr "Cornish"
 
@@ -5126,9 +5107,6 @@ msgstr "Rukovanje Padom"
 
 msgid "Crash Logs"
 msgstr "Log pada"
-
-msgid "Crash at skin error for debug reasons"
-msgstr "Pad greške skina iz razloga otklanjanja greške"
 
 msgid "Create"
 msgstr "Kreirati"
@@ -5817,14 +5795,14 @@ msgstr "Duboka Pripravnost"
 msgid "Default"
 msgstr "Zadano"
 
-msgid "Default (keymap.xml)"
-msgstr "Zadano (keymap.xml)"
-
 msgid "Default 'After event' *"
 msgstr "Zadano 'Posle događaja' *"
 
 msgid "Default 'Timer type' *"
 msgstr "Zadano 'Tip tajmera' *"
+
+msgid "Default (keymap.xml)"
+msgstr "Zadano (keymap.xml)"
 
 msgid "Default Astra (13e-19e)"
 msgstr "Zadano Astra (13Е-19Е)"
@@ -6274,9 +6252,6 @@ msgstr "Odredište rezervnog daljinskog prijemnika za DVB-T"
 
 msgid "Destination of fallback remote receiver."
 msgstr "Odredište rezervnog udaljenog prijemnika."
-
-msgid "Select the level of detail to be added to the GStreamer log files."
-msgstr "Detalji GStreamer log."
 
 msgid "Details"
 msgstr "Detalji"
@@ -7500,66 +7475,6 @@ msgstr "Omogući keš teleteksta"
 
 msgid "Enable the advanced HDMI-CEC setting options."
 msgstr "Omogući napredne opcije HDMI-CEC postavki."
-
-msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
-msgstr "Omogući opciju dodavanja MultiBoot info otkrivene tokom pokretanja sistema u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, action map data will be added to the debug log file."
-msgstr "Omogući ovu opciju da bi se podaci o mapiranju akcija / daljinskog upravljača dodali u fajl dnevnika za otklanjanje grešaka."
-
-msgid "When enabled, bouquet database information will be added to the debug log file."
-msgstr "Omogući ovu opciju da dodaš informacije iz baze podataka buketa u fajl dnevnika grešaka."
-
-msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
-msgstr "Omogući ovu opciju da dodaš detaljne informacije o DAB+ prijemniku, paketima, MOT i SPI u datoteku za otklanjanje grešaka."
-
-msgid "When enabled, extra DVB details will be added to the debug log file."
-msgstr "Omogućite ovu opciju da dodate dodatne DVB detalje u datoteku dnevnika za otklanjanje grešaka."
-
-msgid "When enabled, extra DVB scan data will be added to the debug log file."
-msgstr "Omogući opciju dodavanja ekstra DVB skeniranja u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, extra DVB time sync data will be added to the debug log file."
-msgstr "Omogućite ovu opciju da dodate dodatne podatke o sinhronizaciji DVB vremena u datoteku dnevnika za otklanjanje grešaka."
-
-msgid "When enabled, extra EPG data will be added to the debug log file."
-msgstr "Omogući opciju dodavanja ekstra EPG podatak u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, extra teletext details will be added to the debug log file."
-msgstr "Omogućite ovu opciju da dodate dodatne detalje teleteksta u dnevnik fajl za otklanjanje grešaka."
-
-msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
-msgstr "Omogući ovu opciju da doda info o međunarodnom jeziku i opterećenju zemlje otkrivene tokom pokretanja sistema u fajl evidencije otklanjanja grešaka."
-
-msgid "When enabled, available keyboard key map file details will be added to the debug log file."
-msgstr "Omogući opciju dodavanja tastature keymap podataka u fajlu evidencije otklanjanja grešaka."
-
-msgid "When enabled, network information will be added to the debug log file."
-msgstr "Uključi ovu opciju da dodaš informacije o mreži u datoteku za otklanjanje greške."
-
-msgid "When enabled, opkg package manager output data will be added to the debug log file."
-msgstr "Omogući opciju dodavanja opkg izlaznih podataka u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
-msgstr "Omogući ovu opciju da dodaš podatke daljinskog upravljanja u datoteku dnevnika otklanjanja grešaka."
-
-msgid "When enabled, screen names and resolution data will be added to the debug log file."
-msgstr "Omogući opciju dodavanja imena ekrana i podatke rezolucije u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
-msgstr "Omogući ovu opciju da dodaš podatke za praćenje / vremenske pomake u datoteku za otklanjanje greške."
-
-msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
-msgstr "Omogućite ovu opciju da dodate informacije o uređaju za skladištenje otkrivene tokom pokretanja sistema i hot plug događaja u datoteku dnevnika za otklanjanje grešaka."
-
-msgid "When enabled, text encoding information will be added to the debug log file."
-msgstr "Omogućite ovu opciju da dodate informacije o kodiranju teksta u datoteku dnevnika za otklanjanje grešaka."
-
-msgid "When enabled, timer debugging data will be added to the debug log file."
-msgstr "Omogući opciju dodavanja tajmera i podatke u fajl evidencije otklanjanja greške."
-
-msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
-msgstr "Omogući ovu opciju da dodaš detaljne SEC/DiSEqC greške podataka u datoteku otklanjanja grešaka."
 
 msgid "Enable this option to show all the available Information screens in the Information menu item list."
 msgstr "Omogućite ovu opciju da biste prikazali sve dostupne ekrane sa informacijama u listi stavki menija Informacije."
@@ -9795,9 +9710,6 @@ msgstr "Herero"
 msgid "Hexadecimal"
 msgstr "Hexadecimal"
 
-msgid "HiSilicon"
-msgstr "HiSilicon"
-
 msgid "HiSilicon specific information"
 msgstr "HiSilicon specifični info"
 
@@ -10187,12 +10099,6 @@ msgstr "Vreme Mirovanja: "
 msgid "Ido"
 msgstr "Ido"
 
-msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
-msgstr "Ako 'nikad', prisiliće ponovno pokretanje posle 100 padova."
-
-msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
-msgstr "Ako 'nikad', pisaće evidenciju pada za prvi red."
-
 msgid "If EPG available"
 msgstr "Ako je EPG dostupan"
 
@@ -10219,9 +10125,6 @@ msgstr "Ako je omogućeno, koristi se vremenski prozor za detekciju buđenja iz 
 
 msgid "If enabled, the new GStreamer playback engine will be used."
 msgstr "Ako je omogućen, koristi će se nova GStreamer mašina za reprodukciju."
-
-msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
-msgstr "Ako evidencije koriste postavljeni maksimalni prostor koji je najstariji bi će izbrisani."
 
 msgid "If the Deep Standby workaround is enabled wait until the system time is synchronized. Depending on the requirement the device wake up will continuing after a maximum of 2 minutes."
 msgstr "Ako je zaobilazno rešenje Duboko Čekanje omogućeno, sačekajte dok se vreme sistema ne sinhronizuje. U zavisnosti od zahteva, buđenje uređaja će se nastaviti nakon najviše 2 minuta."
@@ -11376,9 +11279,6 @@ msgstr "Ograniči DAB+ USB skeniranje na frekventne blokove zadane za ovu regiju
 msgid "Limit character set for recording filenames"
 msgstr "Ograničeni skup znakova za ime fajla snimanja"
 
-msgid "Log file size limit"
-msgstr "Ograničena veličina debug log"
-
 msgid "Limit east"
 msgstr "Limit istok"
 
@@ -11596,16 +11496,28 @@ msgstr "Log %d/%d"
 msgid "Log Manager"
 msgstr "Menadžer Evidencijom"
 
-msgid "Log Retention And Access"
-msgstr "Čuvanje i Pristup Dnevnicima"
-
 #, python-format
 msgid "Log file '%s' deleted."
 msgstr "Fajl evidencije '%s' je izbrisan."
 
+msgid "Log file location"
+msgstr "Lokacija evidencije"
+
+msgid "Log file quota"
+msgstr "Maksimalno iskorišćen prostor"
+
+msgid "Log file retention"
+msgstr "Maksimalni broj dana"
+
+msgid "Log file size limit"
+msgstr "Ograničena veličina debug log"
+
 #, python-format
 msgid "Log file: '%s'  (%s)"
 msgstr "Fajl evidencije: '%s'   (%s)"
+
+msgid "Log files older than the retention period will be deleted."
+msgstr "Evidencije starije od zadanog broja dana će biti izbrisane."
 
 msgid "Log python stack trace on spinner"
 msgstr "Evidentiraj python stack trag na potenciometru"
@@ -11630,12 +11542,6 @@ msgstr "Logotip"
 
 msgid "Logs Settings"
 msgstr "Podešavanje Evidencije"
-
-msgid "Log file location"
-msgstr "Lokacija evidencije"
-
-msgid "Log files older than the retention period will be deleted."
-msgstr "Evidencije starije od zadanog broja dana će biti izbrisane."
 
 msgid "Long <</>>"
 msgstr "Dugačko <</>>"
@@ -11973,14 +11879,8 @@ msgstr "Maksimalna frekvencija CPU-a"
 msgid "Maximum minutes to jump %d!"
 msgstr "Maksimum minuta za preskakanje %d!"
 
-msgid "Log file retention"
-msgstr "Maksimalni broj dana"
-
 msgid "Maximum number of days in EPG"
 msgstr "Maksimalni broj dana u EPG"
-
-msgid "Log file quota"
-msgstr "Maksimalno iskorišćen prostor"
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -12374,6 +12274,9 @@ msgstr "Premesti PiP"
 msgid "Move PiP to main picture"
 msgstr "Premesti PiP na glavni ekran"
 
+msgid "Move To Bouquet"
+msgstr ""
+
 msgid "Move Up"
 msgstr "Pomeri Gore"
 
@@ -12746,6 +12649,9 @@ msgstr "Premeštanje fajla"
 
 msgid "Moving rotor and tuning DAB+ satellite feed..."
 msgstr "Pomeranje rotora i podešavanje DAB+ satelitskog signala..."
+
+msgid "Moving the bouquet failed!"
+msgstr ""
 
 msgid "Moving to position"
 msgstr "Premeštanje na poziciju"
@@ -13314,15 +13220,6 @@ msgstr "Nema dostupne internet konekcije!"
 msgid "No Name"
 msgstr "Bez Imena"
 
-msgid ""
-"No settings loaded!\n"
-"\n"
-"Please install a settings list first."
-msgstr ""
-"Nema učitanih postavki!\n"
-"\n"
-"Molimo prvo instalirajte listu postavki."
-
 msgid "No TS recorder available"
 msgstr "Nijedan TS snimač nije dostupan"
 
@@ -13467,6 +13364,15 @@ msgstr "Nema kanala"
 
 msgid "No services/providers selected"
 msgstr "Nema izabranih kanala/provajdera"
+
+msgid ""
+"No settings loaded!\n"
+"\n"
+"Please install a settings list first."
+msgstr ""
+"Nema učitanih postavki!\n"
+"\n"
+"Molimo prvo instalirajte listu postavki."
 
 msgid "No shares found."
 msgstr "Nema pronađenih delenja."
@@ -13766,6 +13672,9 @@ msgstr "Broj IP Adrese"
 msgid "Number of Slots"
 msgstr "Broj Slotova"
 
+msgid "Number of crashes to show and log"
+msgstr "Pokaži info o padu na ekranu i piši evidenciju pada x puta"
+
 msgid "Number of digits in service number"
 msgstr "Broj cifara u servis broju"
 
@@ -13989,9 +13898,6 @@ msgstr "Samo u stanju pripravnosti"
 
 msgid "Only include recordings made during this period."
 msgstr "Uključi samo snimke napravljene u ovom periodu."
-
-msgid "Select the GStreamer categories to be logged."
-msgstr "Samo info evidencije o otklanjanju grešaka u kategoriji GStreamer. * znači sve kategorije."
 
 msgid "Only move the dish quickly after this hour."
 msgstr "Samo pomeriti antenu brzo posle ovog sata."
@@ -15033,6 +14939,9 @@ msgstr "Unesite ime za novi direktorijum:"
 
 msgid "Please enter a name for the new marker"
 msgstr "Unesite ime za novi označavač"
+
+msgid "Please enter a name for the new sub-bouquet"
+msgstr ""
 
 msgid "Please enter a new filename, the extension may not be changed:"
 msgstr "Unesite novo ime fajla, oznaka tipa fajla možda neće biti promenjena:"
@@ -16734,6 +16643,12 @@ msgstr "Uklanjanje Kanala"
 msgid "Removing partition table"
 msgstr "Uklanjanje tabele particija"
 
+msgid "Removing the bouquet failed!"
+msgstr ""
+
+msgid "Removing the bouquet files failed!"
+msgstr ""
+
 msgid "Rename"
 msgstr "Preimenovati"
 
@@ -17621,6 +17536,9 @@ msgstr "Sačuvati redove u porukama skripti"
 msgid "Saving EPG Cache..."
 msgstr "Sačuvati EPG keš..."
 
+msgid "Saving the bouquet failed!"
+msgstr ""
+
 msgid "Saving time shift files"
 msgstr "Sačuvati tajmšift fajl"
 
@@ -17943,9 +17861,6 @@ msgstr "Izaberite 'Omogući' da pokrenete CI+ pomoćnika."
 
 msgid "Select 'Enabled' if this tuner has a signal cable connected, otherwise select 'Nothing connected'."
 msgstr "Izaberi 'omogućeno' ako ovaj tjuner ima povezan signalni kabel, u suprotnom izaberite 'ništa nije povezano'."
-
-msgid "Select 'No' to only write a log message to the debug log file."
-msgstr "Izaberi 'Ne' da bi napisali poruku лог u fajl log otklanjanja grešaka."
 
 msgid "Select 'Polarization' if using a 'Universal' LNB, otherwise consult your LNB specifications."
 msgstr "Izaberite 'Polarizaciju' ako koristite 'Univerzalni' LNB, inače konsultujte specifikacije vaše LNB."
@@ -18662,6 +18577,9 @@ msgstr "Odaberi AM/PM oznaku za 12-časovni sat. Ovo se ignoriše za 24-časovni
 msgid "Select the DNS server(s) that will be used to lookup hostnames to resolve IP addresses."
 msgstr "Izaberite DNS server(e) koji će se koristiti za pronalaženje imena hosta kako bi se odredila IP adresa."
 
+msgid "Select the GStreamer categories to be logged."
+msgstr "Samo info evidencije o otklanjanju grešaka u kategoriji GStreamer. * znači sve kategorije."
+
 msgid "Select the HDMI colorimetry to be used while HDR content is shown. This option is only used if 'HDMI colorimetry' is set to 'Auto'."
 msgstr "Izaberi HDMI kolorit koji se koristi dok se prikazuje HDR sadržaj. Ova opcija se koristi samo ako je 'HDMI Colorimetry' postavljeno na 'Auto'."
 
@@ -18951,6 +18869,9 @@ msgstr "Izaberite raspored informacija na listi usluga, iz opcija koje pruža sk
 msgid "Select the layout of the installed plugins in the Plugin Browser screen. NOTE: The change is not immediate but will be seen when Plugin Browser is restarted!"
 msgstr "Izaberite raspored instaliranih dodataka na ekranu pregleda dodataka. NAPOMENA: Promena nije trenutna, ali će se videti kada se pregledač dodataka ponovo pokrene!"
 
+msgid "Select the level of detail to be added to the GStreamer log files."
+msgstr "Detalji GStreamer log."
+
 msgid "Select the list of LCN rules to be applied to the scan."
 msgstr "Izaberite listu LCN pravila koja će biti primenjena na skeniranje."
 
@@ -18971,6 +18892,10 @@ msgstr "Izaberi najnižu frekvenciju na kojoj CPU jezgre mogu da rade. Ova frekv
 
 msgid "Select the manufacturer of your SCR device. If the manufacturer is not listed, set 'SCR' to 'User defined' and enter the device parameters manually according to its specifications."
 msgstr "Izaberite proizvođača vašeg SCR uređaja. Ako proizvođač nije naveden, postavite 'SCR' na 'Korisnički definisan' i unesite parametre uređaja ručno prema njegovim specifikacijama."
+
+#, fuzzy
+msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
+msgstr "Omogućava maksimalni razmer (MB) za log evidenciju. Kada se dostigne ta veličina biće kreiran novi fajl."
 
 msgid "Select the method of restoring screen resolution and framebuffer when leaving teletext."
 msgstr "Izaberi metod vraćanja rezolucije ekrana i bafera frejma prilikom napuštanja teleteksta."
@@ -19020,6 +18945,12 @@ msgstr "Izaberi sledeće stavke na listi ili pomeranje kursora nadesno"
 
 msgid "Select the next item in the list"
 msgstr "Izaberi sledeće stavke na listi"
+
+msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
+msgstr "Ako 'nikad', pisaće evidenciju pada za prvi red."
+
+msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
+msgstr "Ako 'nikad', prisiliće ponovno pokretanje posle 100 padova."
 
 msgid "Select the number of events to be kept in the time shift buffer. Events in excess of this limit will be removed during cleanup. A buffer may contain several physical file parts, which count as one. Buffers still in use remain protected, so the limit may be temporarily exceeded."
 msgstr "Izaberi broj događaja koji će biti sačuvani u baferu vremenskog pomaka. Događaji preko ovog limita biće uklonjeni tokom čišćenja. Bafer može sadržati više fizičkih delova fajla, koji se računaju kao jedan. Baferi koji se još koriste ostaju zaštićeni, tako da limit može biti privremeno prekoračen."
@@ -19794,6 +19725,9 @@ msgstr ""
 "\n"
 "Pritisnite ŽUTI taster da bi podesili vremensku zonu putem geolokacije."
 
+msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
+msgstr "Ovim se postavlja prefiks za svaki red u log otklanjanja grešaka. 'Vreme pokretanja' je broj sekundi %s %s od poslednjeg pokretanja."
+
 msgid "Set the time to hide the InfoBar."
 msgstr "Podesi vreme za sakrivanje InfoBar-a."
 
@@ -19850,11 +19784,11 @@ msgstr "Postavite na 'Omogućeno' da dešifrujete redom zakazane snimke u stanju
 msgid "Set to 'Yes' to enable sending the same TV commands for Deep Standby as for regular Standby."
 msgstr "Podesite na 'Da' da biste omogućili slanje istih TV komandi za Duboko čekanje kao i za uobičajeno čekanje."
 
-msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
-msgstr "Postavite na da za otklanjanje grešaka osnovnog uzorka potenciometra."
-
 msgid "Set up network"
 msgstr "Podesi mrežu"
+
+msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
+msgstr "Podesite preglednik dodataka. Ovde možete odabrati koji se dodaci prikazuju u pregledaču dodataka."
 
 msgid "Set up tuner [TUNER]"
 msgstr "Podešavanje tjunera [TJUNER]"
@@ -19928,9 +19862,6 @@ msgstr "Podešavanje Mrežnog Servisa (Samba, FTP, NFS)"
 
 msgid "Setup Plugin Browser"
 msgstr "Podesi dodatak pretraživača"
-
-msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
-msgstr "Podesite preglednik dodataka. Ovde možete odabrati koji se dodaci prikazuju u pregledaču dodataka."
 
 msgid "Setup Plugins"
 msgstr "Podešavanje Plugina"
@@ -20411,9 +20342,6 @@ msgstr "Pokaži kolone"
 msgid "Show commit log information"
 msgstr "Pokaži info o evidenciji log"
 
-msgid "Number of crashes to show and log"
-msgstr "Pokaži info o padu na ekranu i piši evidenciju pada x puta"
-
 msgid "Show crypto icons"
 msgstr "Pokaži kodirane ikone"
 
@@ -20859,9 +20787,6 @@ msgstr "Šoubiznis"
 msgid "Showiframe"
 msgstr "Pokaži frejm"
 
-msgid "Shows the Plugin Browser. Here you can set up installed plugins."
-msgstr "Pokaži Plugin Pregledač. Ovde možete podesiti instalirani Plugin."
-
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Prikazuje QR kod za otvaranje online priručnika na tvom telefonu ili računaru"
 
@@ -20876,6 +20801,9 @@ msgstr "Pokaži dostupan softcam. Ovde ih možete preuzeti i instalirati"
 
 msgid "Shows live TV or informations on LCD."
 msgstr "Prikazuje televiziju uživo ili informacije na LCD-u."
+
+msgid "Shows the Plugin Browser. Here you can set up installed plugins."
+msgstr "Pokaži Plugin Pregledač. Ovde možete podesiti instalirani Plugin."
 
 msgid "Shows the icons when new/unseen, else will not show an icon."
 msgstr "Pokaži ikone kada su nove/nevidljive, u ostalom neće biti prikazana ikona."
@@ -20904,9 +20832,6 @@ msgstr "Jedan do Drugog"
 
 msgid "Sierra Leone"
 msgstr "Sierra Leone"
-
-msgid "Sigma Designs"
-msgstr "Sigma Dizajn"
 
 msgid "Signal Finder"
 msgstr "Nalazač Signala"
@@ -21403,9 +21328,6 @@ msgstr "Nije pronađena konfiguracija MiniDLNA"
 msgid "Sorry feeds are down for maintenance, please try again later."
 msgstr "Fid nije dostupan u vezi sa održavanjem, pokušajte kasnije."
 
-msgid "Sorry, it is only possible to record 2 channels at once!"
-msgstr "Izvini, moguće je snimati samo 2 kanala odjednom!"
-
 msgid "Sorry no backups found!"
 msgstr "Nije pronađena rezervna kopija!"
 
@@ -21415,6 +21337,9 @@ msgstr "Nije pronađen konfig uShare"
 #, python-format
 msgid "Sorry, %s has not been installed!"
 msgstr "Izvinite, %s nije instaliran!"
+
+msgid "Sorry, it is only possible to record 2 channels at once!"
+msgstr "Izvini, moguće je snimati samo 2 kanala odjednom!"
 
 msgid "Sorry, no backups found!"
 msgstr "Izvinite, nema rezervnih kopija!"
@@ -23472,14 +23397,14 @@ msgstr "Ova opcija konfiguriše opšte audio odlaganje stereo zvučnih numera."
 msgid "This option set the level of suppression of mosquito noise (Mosquito Noise is random aliasing as a result of strong compression). Obviously this goes at the cost of picture details."
 msgstr "Ova opcija postavlja nivo suzbijanje buke komaraca (Buke komaraca su nasumični pseudonim kao rezultat jake kompresije). Očigledno da ovo ide na štetu detalja slike."
 
-msgid "This option sets the picture contrast."
-msgstr "Ova opcija postavlja kontrast slike."
-
 msgid "This option sets the picture brightness."
 msgstr "Ova opcija postavlja svetlinu slike."
 
 msgid "This option sets the picture color space."
 msgstr "Ova opcija postavlja prostor u boji slike."
+
+msgid "This option sets the picture contrast."
+msgstr "Ova opcija postavlja kontrast slike."
 
 msgid "This option sets the picture flesh tones."
 msgstr "Ova opcija postavlja tonove fleš slike."
@@ -23513,9 +23438,6 @@ msgstr "Ova usluga nije lokalni filmski fajl."
 
 msgid "This service is protected by a parental control PIN!"
 msgstr "Ovaj kanal je zaštićen pinom roditeljske kontrole!"
-
-msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
-msgstr "Ovim se postavlja prefiks za svaki red u log otklanjanja grešaka. 'Vreme pokretanja' je broj sekundi %s %s od poslednjeg pokretanja."
 
 msgid "This setting allows the tuner configuration to be a duplication of another configured tuner."
 msgstr "Ova postavka omogućava konfiguraciji tjunera da bude dupliranje drugog konfigurisanog tjunera."
@@ -24077,9 +23999,6 @@ msgstr "Pokušajte pronaći korišćene transpondere u kablovskoj mreži.. Molim
 
 msgid "Try to find used transponders in terrestrial network.. please wait..."
 msgstr "Pokušajte pronaći korišćene transpondere u zemaljskim mrežama.. Molim sačekajte..."
-
-msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
-msgstr "Pokušajte sprečiti ponovno pokretanje sistema zbog softverskih grešaka i održavanja dostupnosti resivera."
 
 msgid "Try to send repeated commands if not all commands were executed (e.g. TV wake up, but not switched to correct input)."
 msgstr "Pokušajte da ponovo pošaljete komande ako neke komande nisu izvršena (npr. TV se probudio, ali nije prešao na ispravni ulaz)."
@@ -25803,8 +25722,20 @@ msgstr "Kada budu omogućeni, AIT podaci će biti uključeni u http strim. Ovo o
 msgid "When enabled, EIT data will be included in http streams. This allows a client receiver to show EPG."
 msgstr "Kada budu omogućeni, EIT podaci će biti uključeni u http strim. Ovo omogućava resiveru klijenta da prikaže EPG."
 
+msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
+msgstr "Dozvoljava uključiti GStreamer log otklanjanja grešaka. Sadrži veoma detaljan info o svemu što radi GStreamer sistem."
+
+msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
+msgstr "Omogućava uključiti GStreamer grafiku cevovoda. To je .dot fajl koji opisuje topologiju vašeg cevovoda, a također ograničenja suglasna u svakoj vezi."
+
+msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
+msgstr "Omogući opciju dodavanja MultiBoot info otkrivene tokom pokretanja sistema u fajl evidencije otklanjanja greške."
+
 msgid "When enabled, SDT and BAT data will be included in http streams."
 msgstr "Kada je omogućeno, SDT i BAT podaci će biti uključeni u http strimove."
+
+msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
+msgstr "Omogući ovu opciju da dodaš detaljne SEC/DiSEqC greške podataka u datoteku otklanjanja grešaka."
 
 msgid "When enabled, a new buffer is started for each event. When disabled, a continuous buffer is kept across different events. File systems such as FAT32 still require physical file parts, which are played as one buffer. Cleanup does not limit the size of an active buffer."
 msgstr "Kada je omogućeno, novi bafer se pokreće za svaki događaj. Kada je onemogućeno, održava se kontinualni bafer kroz različite događaje. Fajl sistemi kao što je FAT32 i dalje zahtevaju fizičke delove fajla, koji se puštaju kao jedan bafer. Čišćenje ne ograničava veličinu aktivnog bafera."
@@ -25829,6 +25760,9 @@ msgstr "Kada bude omogućeno, dozvoljeno je prekidanje snimanja TV, kada nema sl
 
 msgid "When enabled, a warning will be displayed if a command will stop time shift. An option to stop or to continue the time shift will be displayed."
 msgstr "Kada je uključeno, pojaviće se upozorenje ako neka komanda zaustavi vremensko pomeranje. Prikazaće se opcija da se vremensko pomeranje zaustavi ili nastavi."
+
+msgid "When enabled, action map data will be added to the debug log file."
+msgstr "Omogući ovu opciju da bi se podaci o mapiranju akcija / daljinskog upravljača dodali u fajl dnevnika za otklanjanje grešaka."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Kada je omogućeno, dozvoli pristup Samba mreži bez lozinke."
@@ -25863,6 +25797,12 @@ msgstr "Kada je omogućeno, potrebna je potvrda identiteta za gledanje http stri
 msgid "When enabled, automatically save completed time shift buffers as recordings. This applies to newly started buffers. With event splitting disabled, saving starts when the buffer is stopped. Saved recordings are not removed by the time shift cleanup."
 msgstr "Kada je omogućeno, automatski sačuvaj završene vremenske pomerene bafer-e kao snimke. Ovo važi za novopokrenute bafer-e. Kada je deljenje događaja isključeno, čuvanje počinje kada se bafer zaustavi. Sačuvani snimci se ne brišu tokom čišćenja vremenskog pomeranja."
 
+msgid "When enabled, available keyboard key map file details will be added to the debug log file."
+msgstr "Omogući opciju dodavanja tastature keymap podataka u fajlu evidencije otklanjanja grešaka."
+
+msgid "When enabled, bouquet database information will be added to the debug log file."
+msgstr "Omogući ovu opciju da dodaš informacije iz baze podataka buketa u fajl dnevnika grešaka."
+
 msgid "When enabled, bypass HDMI EDID checking."
 msgstr "Kada je omogućeno, zaobiđi proveru HDMI EDID-a."
 
@@ -25875,8 +25815,14 @@ msgstr "Kada je omogućeno, sadržaj sa odnosom širina/visina 4:3 biće razvuč
 msgid "When enabled, continue to the next bouquet when the last channel of the current bouquet is reached while changing channels."
 msgstr "Kada je omogućeno, kontinuirano do sledećeg buketa kada se dođe do poslednjeg kanala aktuelnog buketa dok menjate kanale."
 
+msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
+msgstr "Jezgro deponija je korisno za programere u slučaju fatalnog pada SIGNALA u C++ kodu. Tipična veličina jezgre slike stanja memorije je 110 MB, zato podesite maksimalni prostor koji se koristi i izaberite odgovarajuću lokaciju."
+
 msgid "When enabled, deleted recordings are moved to the trashcan, instead of being deleted immediately."
 msgstr "Kada je omogućeno, obrisane snimke se premeštaju u kantu za otpatke, umesto da budu odmah obrisane."
+
+msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
+msgstr "Omogući ovu opciju da dodaš detaljne informacije o DAB+ prijemniku, paketima, MOT i SPI u datoteku za otklanjanje grešaka."
 
 msgid "When enabled, do not automatically switch to live TV when playback reaches the end of the time shift buffer. Enable this only for plugins that require continued time shift playback, such as alternative audio plugins."
 msgstr "Kada je uključeno, nemoj automatski prelaziti na TV uživo kada reprodukcija stigne do kraja vremenskog pomeranja. Uključi ovo samo za dodatke koji zahtevaju nastavak reprodukcije vremenskog pomeranja, kao što su dodaci za alternativni zvuk."
@@ -25884,11 +25830,32 @@ msgstr "Kada je uključeno, nemoj automatski prelaziti na TV uživo kada reprodu
 msgid "When enabled, external subtitles will be always turned on for playback movie."
 msgstr "Kada je omogućeno, spoljni titlovi će uvek biti uključeni za film reprodukcije."
 
+msgid "When enabled, extra DVB details will be added to the debug log file."
+msgstr "Omogućite ovu opciju da dodate dodatne DVB detalje u datoteku dnevnika za otklanjanje grešaka."
+
+msgid "When enabled, extra DVB scan data will be added to the debug log file."
+msgstr "Omogući opciju dodavanja ekstra DVB skeniranja u fajl evidencije otklanjanja greške."
+
+msgid "When enabled, extra DVB time sync data will be added to the debug log file."
+msgstr "Omogućite ovu opciju da dodate dodatne podatke o sinhronizaciji DVB vremena u datoteku dnevnika za otklanjanje grešaka."
+
+msgid "When enabled, extra EPG data will be added to the debug log file."
+msgstr "Omogući opciju dodavanja ekstra EPG podatak u fajl evidencije otklanjanja greške."
+
+msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
+msgstr "Postavite na da za otklanjanje grešaka osnovnog uzorka potenciometra."
+
+msgid "When enabled, extra teletext details will be added to the debug log file."
+msgstr "Omogućite ovu opciju da dodate dodatne detalje teleteksta u dnevnik fajl za otklanjanje grešaka."
+
 msgid "When enabled, graphical DVB subtitles are preferred over teletext subtitles, when both types are available."
 msgstr "Kada je omogućeno, grafički DVB titlovi su poželjni u odnosu na titlove teleteksta, kada su oba tipa dostupni."
 
 msgid "When enabled, graphical DVB subtitles will be displayed at their original position."
 msgstr "Kada je omogućeno, grafički DVB titlovi će biti prikazani na originalnom položaju."
+
+msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
+msgstr "Omogući ovu opciju da doda info o međunarodnom jeziku i opterećenju zemlje otkrivene tokom pokretanja sistema u fajl evidencije otklanjanja grešaka."
 
 msgid "When enabled, it is possible to leave the movie player with exit."
 msgstr "Kada je omogućeno, moguće je napustiti filmski plejer sa exit."
@@ -25896,11 +25863,17 @@ msgstr "Kada je omogućeno, moguće je napustiti filmski plejer sa exit."
 msgid "When enabled, keep the Wi-Fi adapter in low-power scan mode during Standby to allow the receiver to be powered on by a remote network signal (Magic Packet)."
 msgstr "Kada je uključeno, Wi-Fi adapter ostaje u režimu niske potrošnje tokom čekanja, tako da se prijemnik može uključiti signalom sa mreže (Magic Paketa)."
 
+msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
+msgstr "Dozvoljava vam da omogućite evidenciju otklanjanja grešaka. Sadrže veoma detaljne informacije o svemu što sistem radi."
+
 msgid "When enabled, map root to nobody (more secure). When disabled, full root access is available."
 msgstr "Kada je omogućeno, korisnički račun korijenski se dodeljuje nikome (bezbednije). Kada je onemogućeno, dostupan je pun korijenski pristup."
 
 msgid "When enabled, measure power consumption to detect when the rotor stops turning (when supported by the tuner)."
 msgstr "Kada je omogućeno, izmerite potrošnju energije da bi otkrili kada rotor prestane da se okreće (kada ga tjuner podržava)."
+
+msgid "When enabled, network information will be added to the debug log file."
+msgstr "Uključi ovu opciju da dodaš informacije o mreži u datoteku za otklanjanje greške."
 
 msgid "When enabled, network trashcans are probed for cleaning."
 msgstr "Kada su omogućeni, mrežne kante za smeće se ispituju za čišćenje."
@@ -25911,14 +25884,26 @@ msgstr "Kada je omogućeno, označivači brojeva će biti sakriveni."
 msgid "When enabled, obtain the IP address, subnet mask, gateway, and DNS settings automatically via DHCP."
 msgstr "Kada je uključeno, automatski dobija IP adresu, masku mreže, pristupnik i DNS podešavanja preko DHCP-a."
 
+msgid "When enabled, opkg package manager output data will be added to the debug log file."
+msgstr "Omogući opciju dodavanja opkg izlaznih podataka u fajl evidencije otklanjanja greške."
+
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr "Kada je omogućeno, pritiskom na '0' bićeš prebačen na izabrani panic kanal i obrisana tvoja istorija zapa."
 
 msgid "When enabled, reformat subtitles to match the width of the screen."
 msgstr "Kada je omogućeno, ponovo promenite titlove tako da se podudaraju sa širinom ekrana."
 
+msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
+msgstr "Omogući ovu opciju da dodaš podatke daljinskog upravljanja u datoteku dnevnika otklanjanja grešaka."
+
+msgid "When enabled, screen names and resolution data will be added to the debug log file."
+msgstr "Omogući opciju dodavanja imena ekrana i podatke rezolucije u fajl evidencije otklanjanja greške."
+
 msgid "When enabled, seconds will be shown in time displays. The seconds display will be based on your selection but will be influenced by code and space requirements and the skin."
 msgstr "Kada je uključeno, sekunde će biti prikazivane u prikazu vremena. Prikaz sekundi će zavisiti od tvog izbora, ali će biti pod uticajem koda, prostora i izgleda skina."
+
+msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
+msgstr "Omogući ovu opciju da dodaš podatke za praćenje / vremenske pomake u datoteku za otklanjanje greške."
 
 msgid "When enabled, services without EPG data will be hidden."
 msgstr "Izaberi 'Da' da bi sakrili kanale bez EPG podataka."
@@ -25929,11 +25914,17 @@ msgstr "Kada je omogućeno, prikažite brojeve kanala na ekranu za izbor kanala.
 msgid "When enabled, show status or error messages."
 msgstr "Kada je omogućeno, prikažite status ili poruke o greškama."
 
+msgid "When enabled, show the Log Manager option in the Extensions screen."
+msgstr "Omogućava vam da prikažete/sakrijete Menadžer log na ekranu Meni Ekstenzije (PLAVO dugme)."
+
 msgid "When enabled, specify custom DNS settings for this adapter instead of using the global DNS settings."
 msgstr "Kada je omogućeno, navedite prilagođene DNS postavke za ovaj adapter umesto globalnih DNS postavki."
 
 msgid "When enabled, stops time shift from being used if a recording is in progress. This is advisable for USB sticks or other slow media."
 msgstr "Kada je omogućeno, sprečava korišćenje pomeranja vremena ako je snimanje u toku. Ovo je preporučljivo za USB memorije ili druge spore medije."
+
+msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
+msgstr "Omogućite ovu opciju da dodate informacije o uređaju za skladištenje otkrivene tokom pokretanja sistema i hot plug događaja u datoteku dnevnika za otklanjanje grešaka."
 
 msgid "When enabled, subtitles for the hearing impaired can be used."
 msgstr "Kada je omogućeno, mogu se koristiti titlovi za oštećen sluh."
@@ -25949,6 +25940,9 @@ msgstr "Kada je omogućeno, stranice teleteksta će biti keširane, što će omo
 
 msgid "When enabled, teletext subtitles will be displayed at their original position."
 msgstr "Kada je omogućeno, titlovi teleteksta biće prikazani na originalnom položaju."
+
+msgid "When enabled, text encoding information will be added to the debug log file."
+msgstr "Omogućite ovu opciju da dodate informacije o kodiranju teksta u datoteku dnevnika za otklanjanje grešaka."
 
 msgid "When enabled, the PiP can be closed by pressing the EXIT button."
 msgstr "Kada je omogućeno, PiP se može zatvoriti pritiskom na dugme EXIT."
@@ -26006,6 +26000,12 @@ msgstr "Kada je aktivirano, ova postavka ima veću težinu od 'Preferiranog tjun
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Kada je omogućeno, pomeranje vremena počinje automatski u pozadini nakon odabranog vremena."
+
+msgid "When enabled, timer debugging data will be added to the debug log file."
+msgstr "Omogući opciju dodavanja tajmera i podatke u fajl evidencije otklanjanja greške."
+
+msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
+msgstr "Pokušajte sprečiti ponovno pokretanje sistema zbog softverskih grešaka i održavanja dostupnosti resivera."
 
 msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
 msgstr "Kada je omogućeno, uključuje softversko dešifrovanje CSA-ALT servisa. Stupa na snagu pri sledećoj promeni kanala."
@@ -26066,6 +26066,9 @@ msgstr "Kad prijemnik izađe iz režima pripravnosti, najavi ga kao aktivni izvo
 
 msgid "When the red box is correctly visible press the GREEN button to save the settings and exit."
 msgstr "Kada je crven box pravilno vidljiv, pritisnite ZELENU dugmad da sačuvate podešavanja i izađete."
+
+msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
+msgstr "Ako evidencije koriste postavljeni maksimalni prostor koji je najstariji bi će izbrisani."
 
 msgid "When tuned to a service, the system normally scans the transponder for changes and saves them. Enable only if you know what you're doing."
 msgstr "Kada je podešen na servis, sistem obično skenira predajnik za promene i čuva ih. Omogućite samo ako znate šta radite."
@@ -27227,6 +27230,27 @@ msgstr "da (zadrži fidove)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Amlogic"
+#~ msgstr "Amlogic"
+
+#~ msgid "Broadcom"
+#~ msgstr "Emitovanje"
+
+#~ msgid "Crash at skin error for debug reasons"
+#~ msgstr "Pad greške skina iz razloga otklanjanja greške"
+
+#~ msgid "HiSilicon"
+#~ msgstr "HiSilicon"
+
+#~ msgid "Log Retention And Access"
+#~ msgstr "Čuvanje i Pristup Dnevnicima"
+
+#~ msgid "Select 'No' to only write a log message to the debug log file."
+#~ msgstr "Izaberi 'Ne' da bi napisali poruku лог u fajl log otklanjanja grešaka."
+
+#~ msgid "Sigma Designs"
+#~ msgstr "Sigma Dizajn"
 
 #, python-format
 #~ msgid "Page %(page)d · %(count)d entries"
