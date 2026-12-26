@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 11:43+0000\n"
+"POT-Creation-Date: 2026-12-25 18:39+0000\n"
 "PO-Revision-Date: 2026-12-25 19:17+0000\n"
 "Last-Translator: Snoete <snoete@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/nl/>\n"
@@ -1438,6 +1438,9 @@ msgstr "Zender toevoegen aan een favorietenlijst"
 msgid "Add Service To Favorites"
 msgstr "Zender toevoegen aan favorieten"
 
+msgid "Add Sub-Bouquet"
+msgstr ""
+
 msgid "Add Timer"
 msgstr "Timer toevoegen"
 
@@ -1851,26 +1854,11 @@ msgstr "Gebruik de afstandsbediening van de TV voor de het bedienen van de ontva
 msgid "Allows you to adjust how long the resolution information is displayed on screen."
 msgstr "Stelt de tijdsduur in dat resolutie-informatie op het tv-scherm getoond wordt."
 
-msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
-msgstr "Hiermee activeert u het GStreamer debug log. Deze bevat gedetailleerde informatie over elke functie van de GStreamer software."
-
-msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
-msgstr "Hiermee kunt u GStreamer pijplijn grafieken maken. Dit zijn .dot bestanden die de topologie van de pijplijn bevatten, inclusief de hoofdletters in elke link."
-
-msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
-msgstr "Geeft de mogelijkheid debug-logs te activeren. Deze bevatten zeer gedetailleerde informatie over alles wat het systeem doet."
-
 msgid "Allows you to enable/disable displaying icons on the front panel."
 msgstr "Geeft u de mogelijkheid om icons weer te geven op het display."
 
 msgid "Allows you to hide the extensions of known file types."
 msgstr "Geeft de mogelijkheid extensies van bekende bestandsformaten niet te tonen."
-
-msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
-msgstr "Hier geeft u aan hoeveel ruimte de debug logs mogen gebruiken. Als die ruimte bereikt wordt, worden de oudste logs het eerste verwijderd."
-
-msgid "When enabled, show the Log Manager option in the Extensions screen."
-msgstr "De Logmanager in het Extensies-menu (BLAUW-lang) tonen of verbergen."
 
 msgid "Allows you to show/hide OScam/CCcam in the Extension Menu screen (BLUE button)."
 msgstr "OSCam/CCcam Info in het Extensies-menu (BLAUW-lang) weergeven."
@@ -1961,9 +1949,6 @@ msgstr "American football"
 
 msgid "Amharic"
 msgstr "Amhaars"
-
-msgid "Amlogic"
-msgstr "Amlogic"
 
 msgid "Amlogic remote"
 msgstr "Amlogic afstandsbediening"
@@ -2106,6 +2091,9 @@ msgstr "Wilt u definitief alle kabel (DVB-C) zenders verwijderen?"
 
 msgid "Are you sure to remove all terrestrial services?"
 msgstr "Wilt u definitief alle DVB-T zenders verwijderen?"
+
+msgid "Are you sure to remove this bouquet and all its sub-bouquets?"
+msgstr ""
 
 msgid "Are you sure to remove this entry?"
 msgstr "Weet u zeker dat u dit item wilt verwijderen?"
@@ -2986,9 +2974,6 @@ msgstr "Uitzend systemen"
 msgid "Broadcasting/Press"
 msgstr "Omroep/Pers"
 
-msgid "Broadcom"
-msgstr "Broadcom"
-
 msgid "Broadcom default"
 msgstr "Broadcom default"
 
@@ -3439,11 +3424,11 @@ msgstr "Annuleer alle gewijzigde instellingen en Exit alle menu's"
 msgid "Cancel any changed tags and exit"
 msgstr "Bewaar geen gewijzigde markeringen en Exit"
 
-msgid "Cancel any changes to the active locale/language and exit all menus"
-msgstr "Annuleer alle wijzigingen aan de ingestelde taal en Exit alle menu's"
-
 msgid "Cancel any changes to the active locale/language and exit"
 msgstr "Annuleer alle wijzigingen aan de ingestelde taal en Exit"
+
+msgid "Cancel any changes to the active locale/language and exit all menus"
+msgstr "Annuleer alle wijzigingen aan de ingestelde taal en Exit alle menu's"
 
 msgid "Cancel any text changes and exit"
 msgstr "Annuleer alle tekstwijzigingen en sluit"
@@ -3916,10 +3901,6 @@ msgstr "Keuzelijst sorteer Acties"
 msgid "Choice List Selection Actions"
 msgstr "Keuzelijst selectie Acties"
 
-#, python-format
-msgid "Choose where to put \"%s\""
-msgstr "Selecteer waar \"%s\" te plaatsen"
-
 msgid "Choose Tuner"
 msgstr "Selecteer tuner"
 
@@ -3996,6 +3977,10 @@ msgstr "Stel hier in wat de 0-knop moet doen wanneer PiP actief is."
 
 msgid "Choose where to mount your devices to:"
 msgstr "Selecteer de locatie waaraan u uw apparaten wilt koppelen (mounten):"
+
+#, python-format
+msgid "Choose where to put \"%s\""
+msgstr "Selecteer waar \"%s\" te plaatsen"
 
 msgid "Choose which level of menu/setting's to display. 'Expert'-level shows all items."
 msgstr "Selecteer welk weergave niveau u voor de menu's en instellingen wilt gebruiken. Het 'expert' niveau laat alles zien."
@@ -5102,9 +5087,6 @@ msgstr "Deze %d mappen/bestanden kopiëren?"
 msgid "Copying files"
 msgstr "Kopieert bestanden"
 
-msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
-msgstr "Core dumps zijn nuttig voor ontwikkelaars in geval van een FATAL SIGNAL crash in de C++ code. De typische grootte van een core dump is 110 MB, dus pas de maximaal gebruikte ruimte aan en kies de juiste locatie."
-
 msgid "Cornish"
 msgstr "Cornisch"
 
@@ -5192,9 +5174,6 @@ msgstr "Afhandelen van een Crash"
 
 msgid "Crash Logs"
 msgstr "Crash logs"
-
-msgid "Crash at skin error for debug reasons"
-msgstr "Crash bij skinfout voor debug informatie"
 
 msgid "Create"
 msgstr "Creëren"
@@ -5882,14 +5861,14 @@ msgstr "Afsluiten"
 msgid "Default"
 msgstr "Standaard"
 
-msgid "Default (keymap.xml)"
-msgstr "Standaard (keymap.xml)"
-
 msgid "Default 'After event' *"
 msgstr "Standaard 'na de opname' *"
 
 msgid "Default 'Timer type' *"
 msgstr "Standaard 'timer soort' *"
+
+msgid "Default (keymap.xml)"
+msgstr "Standaard (keymap.xml)"
 
 msgid "Default Astra (13e-19e)"
 msgstr "Standaard Astra (19,2° Oost)"
@@ -6347,9 +6326,6 @@ msgstr "De Fallback tuner voor DVB-T ontvangst"
 
 msgid "Destination of fallback remote receiver."
 msgstr "De Fallback tuner selecteren."
-
-msgid "Select the level of detail to be added to the GStreamer log files."
-msgstr "Detailniveau van het GStreamer log."
 
 msgid "Details"
 msgstr "Details"
@@ -7573,66 +7549,6 @@ msgstr "Teletekst caching inschakelen"
 
 msgid "Enable the advanced HDMI-CEC setting options."
 msgstr "Activeer de geavanceerde instellingen voor HDMI-CEC."
-
-msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
-msgstr "Schakel deze optie in om MultiBoot-informatie die tijdens het opstarten van het systeem wordt gedetecteerd, toe te voegen aan het debug-logbestand."
-
-msgid "When enabled, action map data will be added to the debug log file."
-msgstr "Activeer deze optie om gebruik van de afstandsbediening mee te nemen in het debug log bestand."
-
-msgid "When enabled, bouquet database information will be added to the debug log file."
-msgstr "Deze optie inschakelen om de Favorieten database informatie aan het debug log-bestand toe te voegen."
-
-msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
-msgstr "Deze optie activeren om gedetailleerde DAB+ ontvanger, pakketten, MOT en SPI informatie aan het debug log-bestand toe te voegen."
-
-msgid "When enabled, extra DVB details will be added to the debug log file."
-msgstr "Activeren, om extra DVB-details aan het debug-log bestand toe te voegen."
-
-msgid "When enabled, extra DVB scan data will be added to the debug log file."
-msgstr "Activeer deze optie om extra DVB scan gegevens toe te voegen aan het debug log-bestand."
-
-msgid "When enabled, extra DVB time sync data will be added to the debug log file."
-msgstr "Activeren, om extra DVB-timesync-data aan het debug-log bestand toe te voegen."
-
-msgid "When enabled, extra EPG data will be added to the debug log file."
-msgstr "Activeer deze optie om extra EPG gegevens toe te voegen aan het debug log-bestand."
-
-msgid "When enabled, extra teletext details will be added to the debug log file."
-msgstr "Deze optie activeren om extra Teletekst details aan het Debug-logbestand toe te voegen."
-
-msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
-msgstr "Schakel deze optie in om informatie over de internationale taal- en landinformatie die tijdens het opstarten van het systeem wordt herkend, toe te voegen aan het Debug-log bestand."
-
-msgid "When enabled, available keyboard key map file details will be added to the debug log file."
-msgstr "Activeer deze optie om gebruik van het toetsenbord mee te nemen in het debug log bestand."
-
-msgid "When enabled, network information will be added to the debug log file."
-msgstr "De optie activeren om netwerk informatie aan het debug log-bestand toe te voegen."
-
-msgid "When enabled, opkg package manager output data will be added to the debug log file."
-msgstr "Activeer deze optie om 'opkg' gegevens toe te voegen aan het debug log-bestand."
-
-msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
-msgstr "Activeer deze optie om gegevens van de afstandsbediening mee te nemen in het debug log bestand."
-
-msgid "When enabled, screen names and resolution data will be added to the debug log file."
-msgstr "Activeer deze optie om schermnamen en resolutiegegevens mee te nemen in het debug log bestand."
-
-msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
-msgstr "Deze optie activeren om Zoek/Timeshift gegevens toe te voegen aan het debug log-bestand."
-
-msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
-msgstr "Activeren, om tijdens het booten of via Hot-Plug gevonden informatie van opslagmedia in het Debug-Log bestand toe te voegen."
-
-msgid "When enabled, text encoding information will be added to the debug log file."
-msgstr "Deze optie activeren om tekstcodering informatie aan het debug log-bestand toe te voegen."
-
-msgid "When enabled, timer debugging data will be added to the debug log file."
-msgstr "Activeer deze optie om Timer debug gegevens mee te nemen in het debug log bestand."
-
-msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
-msgstr "Deze optie activeren om uitgebreide SEC/DiSEqC debug data aan het debug log-bestand toe te voegen."
 
 msgid "Enable this option to show all the available Information screens in the Information menu item list."
 msgstr "Activeren, om alle beschikbare informatie-schermen in het informatie-menu te tonen."
@@ -9883,9 +9799,6 @@ msgstr "Herero"
 msgid "Hexadecimal"
 msgstr "Hexadecimaal"
 
-msgid "HiSilicon"
-msgstr "HiSilicon"
-
 msgid "HiSilicon specific information"
 msgstr "HiSilicon specifieke informatie"
 
@@ -10275,12 +10188,6 @@ msgstr "Inactieve tijd: "
 msgid "Ido"
 msgstr "Ido"
 
-msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
-msgstr "Bij 'nooit' zal een geforceerde herstart toch plaatsvinden na 100 crashes."
-
-msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
-msgstr "Bij 'nooit' zal toch een crash log worden opgeslagen bij de eerste crash."
-
 msgid "If EPG available"
 msgstr "Wanneer een EPG beschikbaar is"
 
@@ -10307,9 +10214,6 @@ msgstr "Bij 'Ja' wordt een tijdsvenster gebruikt om het uit deep stand-by ontwak
 
 msgid "If enabled, the new GStreamer playback engine will be used."
 msgstr "Indien ingeschakeld, wordt de nieuwe GStreamer playback engine gebruikt."
-
-msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
-msgstr "Maximale ruimte die de logs in beslag mogen nemen. Als dat overschreden wordt, worden de oudste het eerste verwijderd."
 
 msgid "If the Deep Standby workaround is enabled wait until the system time is synchronized. Depending on the requirement the device wake up will continuing after a maximum of 2 minutes."
 msgstr "Wanneer de deep standby workaround is geactiveerd, a.u.b. wachten tot de systeemtijd is gesynchroniseerd. Afhankelijk van het gebruik zal de ontvanger binnen maximaal 2 minuten opstarten."
@@ -11467,9 +11371,6 @@ msgstr "De DAB+ USB scan beperken tot de frequentie blocks voor deze regio, die 
 msgid "Limit character set for recording filenames"
 msgstr "Beperk de tekenset voor de namen van de opnames"
 
-msgid "Log file size limit"
-msgstr "Begrens debug logs op"
-
 msgid "Limit east"
 msgstr "Limiet oost"
 
@@ -11687,16 +11588,28 @@ msgstr "Log %d/%d"
 msgid "Log Manager"
 msgstr "Log beheer"
 
-msgid "Log Retention And Access"
-msgstr "Opslag logbestanden en Toegang"
-
 #, python-format
 msgid "Log file '%s' deleted."
 msgstr "Log-bestand '%s' verwijderd."
 
+msgid "Log file location"
+msgstr "Log locatie"
+
+msgid "Log file quota"
+msgstr "Maximale grootte"
+
+msgid "Log file retention"
+msgstr "Maximum aantal dagen:"
+
+msgid "Log file size limit"
+msgstr "Begrens debug logs op"
+
 #, python-format
 msgid "Log file: '%s'  (%s)"
 msgstr "Log-bestand: '%s'  (%s)"
+
+msgid "Log files older than the retention period will be deleted."
+msgstr "Logs ouder dan het ingestelde aantal dagen worden verwijderd."
 
 msgid "Log python stack trace on spinner"
 msgstr "Log python stack trace bij spinner"
@@ -11721,12 +11634,6 @@ msgstr "Logo"
 
 msgid "Logs Settings"
 msgstr "Log instellingen"
-
-msgid "Log file location"
-msgstr "Log locatie"
-
-msgid "Log files older than the retention period will be deleted."
-msgstr "Logs ouder dan het ingestelde aantal dagen worden verwijderd."
 
 msgid "Long <</>>"
 msgstr "Lang << / >>"
@@ -12063,14 +11970,8 @@ msgstr ""
 msgid "Maximum minutes to jump %d!"
 msgstr "Maximum minuten tot sprong %d!"
 
-msgid "Log file retention"
-msgstr "Maximum aantal dagen:"
-
 msgid "Maximum number of days in EPG"
 msgstr "Maximum aantal dagen in EPG"
-
-msgid "Log file quota"
-msgstr "Maximale grootte"
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -12462,6 +12363,9 @@ msgstr "Verplaats PIP"
 msgid "Move PiP to main picture"
 msgstr "PiP verder kijken in normaal beeldformaat"
 
+msgid "Move To Bouquet"
+msgstr ""
+
 msgid "Move Up"
 msgstr "Omhoog"
 
@@ -12834,6 +12738,9 @@ msgstr "Verplaatst bestanden"
 
 msgid "Moving rotor and tuning DAB+ satellite feed..."
 msgstr "Rotor wordt gedraaid en DAB+ satellietfeed ingesteld..."
+
+msgid "Moving the bouquet failed!"
+msgstr ""
 
 msgid "Moving to position"
 msgstr "Draaien naar positie"
@@ -13402,15 +13309,6 @@ msgstr "Geen internetverbinding beschikbaar!"
 msgid "No Name"
 msgstr "Onbekend"
 
-msgid ""
-"No settings loaded!\n"
-"\n"
-"Please install a settings list first."
-msgstr ""
-"!! Geen zenderlijst geladen !!\n"
-"\n"
-"Installeer eerst een zenderlijst."
-
 msgid "No TS recorder available"
 msgstr "Geen TS recorder beschikbaar"
 
@@ -13555,6 +13453,15 @@ msgstr "Geen uitzending"
 
 msgid "No services/providers selected"
 msgstr "Geen zender / provider gekozen"
+
+msgid ""
+"No settings loaded!\n"
+"\n"
+"Please install a settings list first."
+msgstr ""
+"!! Geen zenderlijst geladen !!\n"
+"\n"
+"Installeer eerst een zenderlijst."
 
 msgid "No shares found."
 msgstr "Geen shares gevonden."
@@ -13857,6 +13764,9 @@ msgstr "Aantal IP-adressen"
 msgid "Number of Slots"
 msgstr "Aantal Slots"
 
+msgid "Number of crashes to show and log"
+msgstr "Toon crash info op het scherm en schrijf de crashlog x keer"
+
 msgid "Number of digits in service number"
 msgstr "Aantal cijfers in het zendernummer"
 
@@ -14080,9 +13990,6 @@ msgstr "alleen in stand-by"
 
 msgid "Only include recordings made during this period."
 msgstr ""
-
-msgid "Select the GStreamer categories to be logged."
-msgstr "Alleen log debug informatie van een GStreamer categorie. * dit betekent alle categorieën."
 
 msgid "Only move the dish quickly after this hour."
 msgstr "Verplaats de schotel alléén met hoge snelheid na dit tijdstip."
@@ -15120,6 +15027,9 @@ msgstr "Voer de naam van de nieuwe map in"
 
 msgid "Please enter a name for the new marker"
 msgstr "Voer de naam voor uw nieuwe markeerpunt in"
+
+msgid "Please enter a name for the new sub-bouquet"
+msgstr ""
 
 msgid "Please enter a new filename, the extension may not be changed:"
 msgstr "Voer een nieuwe bestandsnaam in, de extensie mag niet gewijzigd worden:"
@@ -16817,6 +16727,12 @@ msgstr "Verwijderd zender"
 msgid "Removing partition table"
 msgstr "Verwijderd de partitietabel"
 
+msgid "Removing the bouquet failed!"
+msgstr ""
+
+msgid "Removing the bouquet files failed!"
+msgstr ""
+
 msgid "Rename"
 msgstr "Hernoemen"
 
@@ -17703,6 +17619,9 @@ msgstr "Opgeslagen regels in scriptberichten"
 msgid "Saving EPG Cache..."
 msgstr "Bezig EPG Cache op te slaan..."
 
+msgid "Saving the bouquet failed!"
+msgstr ""
+
 msgid "Saving time shift files"
 msgstr "Bewaart Timeshift bestanden"
 
@@ -18024,9 +17943,6 @@ msgstr "Kies 'Activeren' om de CI+ Helper te starten."
 
 msgid "Select 'Enabled' if this tuner has a signal cable connected, otherwise select 'Nothing connected'."
 msgstr "Selecteer 'ingeschakeld' als een antennekabel is aangesloten, anders kiest u 'niets verbonden'."
-
-msgid "Select 'No' to only write a log message to the debug log file."
-msgstr "Bij 'nee' zal er bij een fout in de skin alleen een melding worden gemaakt in het Debug-log."
 
 msgid "Select 'Polarization' if using a 'Universal' LNB, otherwise consult your LNB specifications."
 msgstr "Selecteer 'polarisatie als u een universele LNB gebruikt. Consulteer de specs van uw LNB."
@@ -18748,6 +18664,9 @@ msgstr "Selecteer de AM/PM weergave voor een 12 uursklok."
 msgid "Select the DNS server(s) that will be used to lookup hostnames to resolve IP addresses."
 msgstr "De gegevensbron van de default DNS instellingen selecteren."
 
+msgid "Select the GStreamer categories to be logged."
+msgstr "Alleen log debug informatie van een GStreamer categorie. * dit betekent alle categorieën."
+
 msgid "Select the HDMI colorimetry to be used while HDR content is shown. This option is only used if 'HDMI colorimetry' is set to 'Auto'."
 msgstr "Selecteer de HDMI-kleurmetrie die moet worden gebruikt voor het afspelen van HDR-content. Deze optie wordt alleen gebruikt wanneer 'HDMI-kleurruimte' is ingesteld op 'Automatisch'."
 
@@ -19043,6 +18962,9 @@ msgstr ""
 "LET OP: De wijziging is pas zichtbaar nadat\n"
 "de Plugin Browser opnieuw is gestart!"
 
+msgid "Select the level of detail to be added to the GStreamer log files."
+msgstr "Detailniveau van het GStreamer log."
+
 msgid "Select the list of LCN rules to be applied to the scan."
 msgstr "Kies de lijst met LCN-regels die op de scan toegepast moeten worden."
 
@@ -19063,6 +18985,9 @@ msgstr "Selecteer de laagste frequentie waarop deze CPU-kernen mogen werken. Dez
 
 msgid "Select the manufacturer of your SCR device. If the manufacturer is not listed, set 'SCR' to 'User defined' and enter the device parameters manually according to its specifications."
 msgstr "Selecteer de fabrikant van uw SCR-apparaat. Wanneer deze niet in de lijst voorkomt, stelt u 'SCR' in op 'door gebruiker gedefinieerd' en geeft u vervolgens de parameters handmatig in volgens de specs van het apparaat."
+
+msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
+msgstr "Hier geeft u aan hoeveel ruimte de debug logs mogen gebruiken. Als die ruimte bereikt wordt, worden de oudste logs het eerste verwijderd."
 
 msgid "Select the method of restoring screen resolution and framebuffer when leaving teletext."
 msgstr "Selecteer de methode voor het herstellen van de schermresolutie en framebuffer bij het verlaten van Teletekst."
@@ -19112,6 +19037,12 @@ msgstr "Selecteer het volgende item in de lijst of ga met de cursor naar rechts"
 
 msgid "Select the next item in the list"
 msgstr "Selecteer het volgende item in de lijst"
+
+msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
+msgstr "Bij 'nooit' zal toch een crash log worden opgeslagen bij de eerste crash."
+
+msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
+msgstr "Bij 'nooit' zal een geforceerde herstart toch plaatsvinden na 100 crashes."
 
 msgid "Select the number of events to be kept in the time shift buffer. Events in excess of this limit will be removed during cleanup. A buffer may contain several physical file parts, which count as one. Buffers still in use remain protected, so the limit may be temporarily exceeded."
 msgstr "Selecteer het aantal programma's dat in de timeshift-buffer moet worden opgeslagen. Overtollige programma's worden tijdens het opruimen verwijderd. Een buffer kan uit meerdere bestand-segmenten bestaan, die gezamenlijk als één buffer worden geteld. Buffers die op dat moment in gebruik zijn, blijven ongewijzigd; de limiet kan daarom tijdelijk worden overschreden."
@@ -19889,6 +19820,9 @@ msgstr ""
 "\n"
 "Druk op GEEL om de tijdzone via geolocatie in te stellen."
 
+msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
+msgstr "Hiermee stel je de prefix in voor elke regel in het debug log. De 'opstarttijd' is het aantal seconden sinds jou %s %s voor het laatst is opgestart."
+
 msgid "Set the time to hide the InfoBar."
 msgstr "Stel de tijd in waarna de informatiebalk verdwijnt."
 
@@ -19948,11 +19882,11 @@ msgstr "Activeren om gecodeerde opnames te decoderen in Stand-by."
 msgid "Set to 'Yes' to enable sending the same TV commands for Deep Standby as for regular Standby."
 msgstr "Wanneer u kiest voor 'Ja' worden dezelfde commando's naar de TV gestuurd voor deep standby als voor de normale standby functies."
 
-msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
-msgstr "Zet op Ja, voor debuggen en achterliggende oorzaak van spinner te vinden."
-
 msgid "Set up network"
 msgstr "Netwerkinstellingen"
+
+msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
+msgstr "Hier kunt u instellen welke plugins in de Plugin Browser zichtbaar moeten zijn."
 
 msgid "Set up tuner [TUNER]"
 msgstr "Stel tuner in [TUNER]"
@@ -20026,9 +19960,6 @@ msgstr "Netwerkadapter instellen (Samba, FTP, NFS, ...)"
 
 msgid "Setup Plugin Browser"
 msgstr "Plugin Browser instellen"
-
-msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
-msgstr "Hier kunt u instellen welke plugins in de Plugin Browser zichtbaar moeten zijn."
 
 msgid "Setup Plugins"
 msgstr "Plugins configureren"
@@ -20520,9 +20451,6 @@ msgstr "Toon / wijzig de kolommen"
 msgid "Show commit log information"
 msgstr "Toon commit-log informatie"
 
-msgid "Number of crashes to show and log"
-msgstr "Toon crash info op het scherm en schrijf de crashlog x keer"
-
 msgid "Show crypto icons"
 msgstr "Toon icon bij een gecodeerde zender"
 
@@ -20970,9 +20898,6 @@ msgstr "Showbiz"
 msgid "Showiframe"
 msgstr "Showiframe"
 
-msgid "Shows the Plugin Browser. Here you can set up installed plugins."
-msgstr "Toont de Plugin Browser. Daar kunt u de geïnstalleerde plugins configureren."
-
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr "Toont een QR-code om de online handleiding op een telefoon of pc te openen"
 
@@ -20989,6 +20914,9 @@ msgstr "Toon de beschikbare Softcams die hier gedownload en geïnstalleerd kunne
 
 msgid "Shows live TV or informations on LCD."
 msgstr "Toon Live TV of informatie op het display."
+
+msgid "Shows the Plugin Browser. Here you can set up installed plugins."
+msgstr "Toont de Plugin Browser. Daar kunt u de geïnstalleerde plugins configureren."
 
 msgid "Shows the icons when new/unseen, else will not show an icon."
 msgstr "Toon iconen voor niet bekeken opnames."
@@ -21017,9 +20945,6 @@ msgstr "Naast elkaar"
 
 msgid "Sierra Leone"
 msgstr "Sierra Leone"
-
-msgid "Sigma Designs"
-msgstr "Sigma Designs"
 
 msgid "Signal Finder"
 msgstr "Signaalzoeker"
@@ -21512,9 +21437,6 @@ msgstr "MiniDLNA Configuratie ontbreekt"
 msgid "Sorry feeds are down for maintenance, please try again later."
 msgstr "De feeds zijn niet actief vanwege onderhoud. Probeer het later opnieuw."
 
-msgid "Sorry, it is only possible to record 2 channels at once!"
-msgstr "Sorry, er kunnen maximaal maar 2 zenders tegelijk worden opgenomen!"
-
 msgid "Sorry no backups found!"
 msgstr "Sorry geen back-up gevonden!"
 
@@ -21524,6 +21446,9 @@ msgstr "Sorry uShare configuratie ontbreekt"
 #, python-format
 msgid "Sorry, %s has not been installed!"
 msgstr "Sorry, %s is niet geïnstalleerd!"
+
+msgid "Sorry, it is only possible to record 2 channels at once!"
+msgstr "Sorry, er kunnen maximaal maar 2 zenders tegelijk worden opgenomen!"
 
 msgid "Sorry, no backups found!"
 msgstr "Sorry, er is geen back-up gevonden!"
@@ -23602,11 +23527,6 @@ msgstr "Deze instelling bepaalt de algemene audiovertraging van stereo geluidstr
 msgid "This option set the level of suppression of mosquito noise (Mosquito Noise is random aliasing as a result of strong compression). Obviously this goes at the cost of picture details."
 msgstr "Met deze optie bepaalt u de mate van mosquito-ruis onderdrukking. Mosquito-ruis is een vervorming van het beeld als gevolg van een te sterke compressie. Een correctie gaat vaak ten koste van de beeldkwaliteit. (Default: 0)"
 
-msgid "This option sets the picture contrast."
-msgstr ""
-"Hier stelt u het beeldcontrast in.\n"
-"(Default: 128)"
-
 msgid "This option sets the picture brightness."
 msgstr ""
 "Hier stelt u de beeldhelderheid in.\n"
@@ -23616,6 +23536,11 @@ msgid "This option sets the picture color space."
 msgstr ""
 "Hier stelt u de kleurruimte in.\n"
 "(Default: EDID (Auto))"
+
+msgid "This option sets the picture contrast."
+msgstr ""
+"Hier stelt u het beeldcontrast in.\n"
+"(Default: 128)"
 
 msgid "This option sets the picture flesh tones."
 msgstr ""
@@ -23661,9 +23586,6 @@ msgstr ""
 
 msgid "This service is protected by a parental control PIN!"
 msgstr "Deze zender is beveiligd met een PIN-code (kinderslot)!"
-
-msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
-msgstr "Hiermee stel je de prefix in voor elke regel in het debug log. De 'opstarttijd' is het aantal seconden sinds jou %s %s voor het laatst is opgestart."
 
 msgid "This setting allows the tuner configuration to be a duplication of another configured tuner."
 msgstr "Deze instelling maakt het mogelijk de tuner instelling van een andere tuner te kopiëren."
@@ -24225,9 +24147,6 @@ msgstr "Probeert gebruikte transponders op het kabelnetwerk te vinden. Een ogenb
 
 msgid "Try to find used transponders in terrestrial network.. please wait..."
 msgstr "Probeer gebruikte transponders te vinden in het DVB-T netwerk... Een ogenblik geduld..."
-
-msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
-msgstr "Probeer herstarten te voorkomen voor software fouten, en behoud de beschikbaarheid van de ontvanger."
 
 msgid "Try to send repeated commands if not all commands were executed (e.g. TV wake up, but not switched to correct input)."
 msgstr "Probeer herhaalde commando's te sturen wanneer niet alle commando's worden uitgevoerd. (Bijvoorbeeld de TV wordt ingeschakeld maar niet naar de juiste poort)."
@@ -25953,8 +25872,20 @@ msgstr "Indien geactiveerd, zal de AIT data worden toegevoegd aan de http-stream
 msgid "When enabled, EIT data will be included in http streams. This allows a client receiver to show EPG."
 msgstr "Indien geactiveerd, zal de EIT data toegevoegd worden aan de http-streams. Hiermee kan ook een cliënt-ontvanger de EPG tonen."
 
+msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
+msgstr "Hiermee activeert u het GStreamer debug log. Deze bevat gedetailleerde informatie over elke functie van de GStreamer software."
+
+msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
+msgstr "Hiermee kunt u GStreamer pijplijn grafieken maken. Dit zijn .dot bestanden die de topologie van de pijplijn bevatten, inclusief de hoofdletters in elke link."
+
+msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
+msgstr "Schakel deze optie in om MultiBoot-informatie die tijdens het opstarten van het systeem wordt gedetecteerd, toe te voegen aan het debug-logbestand."
+
 msgid "When enabled, SDT and BAT data will be included in http streams."
 msgstr "Bij \"Ja\" worden gegevens uit de SDT (Service Description Table) en BAT (Bouquet Association Table) opgenomen in HTTP-streams."
+
+msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
+msgstr "Deze optie activeren om uitgebreide SEC/DiSEqC debug data aan het debug log-bestand toe te voegen."
 
 msgid "When enabled, a new buffer is started for each event. When disabled, a continuous buffer is kept across different events. File systems such as FAT32 still require physical file parts, which are played as one buffer. Cleanup does not limit the size of an active buffer."
 msgstr "Wanneer dit is ingeschakeld, wordt voor elke uitzending een nieuwe buffer gestart. Wanneer dit is uitgeschakeld, wordt er één doorlopende buffer gebruikt voor meerdere uitzendingen. Bestandssystemen zoals FAT32 vereisen nog steeds fysieke bestandsdelen, die als één buffer worden afgespeeld. Het opruimen beperkt de grootte van een actieve buffer niet."
@@ -25981,6 +25912,9 @@ msgstr "Indien geactiveerd, dan kan een opname live TV onderbreken indien er gee
 
 msgid "When enabled, a warning will be displayed if a command will stop time shift. An option to stop or to continue the time shift will be displayed."
 msgstr "Wanneer ingeschakeld, wordt er een waarschuwing weergegeven wanneer een opdracht de Timeshift zou stoppen. Er verschijnt een melding om de Timeshift te stoppen of juist voort te zetten."
+
+msgid "When enabled, action map data will be added to the debug log file."
+msgstr "Activeer deze optie om gebruik van de afstandsbediening mee te nemen in het debug log bestand."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr "Wanneer ingeschakeld, is netwerktoegang via Samba zonder wachtwoord toegestaan."
@@ -26015,6 +25949,12 @@ msgstr "Bij 'Ja', moet een wachtwoord worden opgegeven om http-streams te kunnen
 msgid "When enabled, automatically save completed time shift buffers as recordings. This applies to newly started buffers. With event splitting disabled, saving starts when the buffer is stopped. Saved recordings are not removed by the time shift cleanup."
 msgstr "Wanneer ingeschakeld, worden voltooide Timeshift buffers automatisch opgeslagen als opnames. Dit geldt ook voor nieuw gestarte buffers. Als het splitsen van uitzendingen is uitgeschakeld, begint het opslaan zodra de buffer wordt gestopt. Opgeslagen opnames worden niet verwijderd tijdens het opruimen van de Timeshift."
 
+msgid "When enabled, available keyboard key map file details will be added to the debug log file."
+msgstr "Activeer deze optie om gebruik van het toetsenbord mee te nemen in het debug log bestand."
+
+msgid "When enabled, bouquet database information will be added to the debug log file."
+msgstr "Deze optie inschakelen om de Favorieten database informatie aan het debug log-bestand toe te voegen."
+
 msgid "When enabled, bypass HDMI EDID checking."
 msgstr "Wanneer ingeschakeld, wordt de HDMI EDID controle overgeslagen."
 
@@ -26027,14 +25967,38 @@ msgstr "Indien geactiveerd, dan zal een 4:3 beeldverhouding omgezet worden tot e
 msgid "When enabled, continue to the next bouquet when the last channel of the current bouquet is reached while changing channels."
 msgstr "Bij 'Ja' kunt u doorzappen naar de volgende favorietenlijst, wanneer de laatste zender in de huidige favorietenlijst bereikt is."
 
+msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
+msgstr "Core dumps zijn nuttig voor ontwikkelaars in geval van een FATAL SIGNAL crash in de C++ code. De typische grootte van een core dump is 110 MB, dus pas de maximaal gebruikte ruimte aan en kies de juiste locatie."
+
 msgid "When enabled, deleted recordings are moved to the trashcan, instead of being deleted immediately."
 msgstr "Kies 'Ja' wanneer u verwijderde opnames naar de prullenbak wilt verplaatsen, anders worden deze direct verwijderd."
+
+msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
+msgstr "Deze optie activeren om gedetailleerde DAB+ ontvanger, pakketten, MOT en SPI informatie aan het debug log-bestand toe te voegen."
 
 msgid "When enabled, do not automatically switch to live TV when playback reaches the end of the time shift buffer. Enable this only for plugins that require continued time shift playback, such as alternative audio plugins."
 msgstr "Wanneer ingeschakeld, wordt er niet automatisch overgeschakeld naar live-tv wanneer het afspelen het einde van de Timeshift buffer bereikt. Schakel dit alleen in voor plugins die vereisen dat het afspelen vanuit de Timeshift buffer wordt voortgezet, zoals alternatieve audio plugins."
 
 msgid "When enabled, external subtitles will be always turned on for playback movie."
 msgstr "Kies ja wanneer u externe ondertitels wilt weergegeven tijdens het afspelen van een film. Het ondertitelbestand moet dan uiteraard wel aanwezig zijn."
+
+msgid "When enabled, extra DVB details will be added to the debug log file."
+msgstr "Activeren, om extra DVB-details aan het debug-log bestand toe te voegen."
+
+msgid "When enabled, extra DVB scan data will be added to the debug log file."
+msgstr "Activeer deze optie om extra DVB scan gegevens toe te voegen aan het debug log-bestand."
+
+msgid "When enabled, extra DVB time sync data will be added to the debug log file."
+msgstr "Activeren, om extra DVB-timesync-data aan het debug-log bestand toe te voegen."
+
+msgid "When enabled, extra EPG data will be added to the debug log file."
+msgstr "Activeer deze optie om extra EPG gegevens toe te voegen aan het debug log-bestand."
+
+msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
+msgstr "Zet op Ja, voor debuggen en achterliggende oorzaak van spinner te vinden."
+
+msgid "When enabled, extra teletext details will be added to the debug log file."
+msgstr "Deze optie activeren om extra Teletekst details aan het Debug-logbestand toe te voegen."
 
 msgid "When enabled, graphical DVB subtitles are preferred over teletext subtitles, when both types are available."
 msgstr "Geef voorkeur aan grafische DVB-ondertitels t.o.v. Teletekst-ondertitels, wanneer beide beschikbaar zijn."
@@ -26045,17 +26009,26 @@ msgstr ""
 "\n"
 "U kunt kiezen tussen: Origineel, Vast of Relatief. De standaardwaarde is Origineel."
 
+msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
+msgstr "Schakel deze optie in om informatie over de internationale taal- en landinformatie die tijdens het opstarten van het systeem wordt herkend, toe te voegen aan het Debug-log bestand."
+
 msgid "When enabled, it is possible to leave the movie player with exit."
 msgstr "Wanneer geactiveerd, kan de Mediaspeler met de EXIT-knop worden afgesloten."
 
 msgid "When enabled, keep the Wi-Fi adapter in low-power scan mode during Standby to allow the receiver to be powered on by a remote network signal (Magic Packet)."
 msgstr "Wanneer ingeschakeld, blijft de wifi adapter tijdens de stand-by modus in een energiezuinige scanmodus, zodat het apparaat kan worden ingeschakeld door een extern netwerksignaal (Magic Packet)."
 
+msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
+msgstr "Geeft de mogelijkheid debug-logs te activeren. Deze bevatten zeer gedetailleerde informatie over alles wat het systeem doet."
+
 msgid "When enabled, map root to nobody (more secure). When disabled, full root access is available."
 msgstr "Wanneer ingeschakeld, wordt root toegewezen aan 'nobody' (is veiliger). Indien uitgeschakeld, is de volledige root toegang beschikbaar."
 
 msgid "When enabled, measure power consumption to detect when the rotor stops turning (when supported by the tuner)."
 msgstr "Indien geactiveerd, dan wordt het door de rotor opgenomen vermogen gedetecteerd indien deze stopt met draaien (wanneer uw tuner dit ondersteund)."
+
+msgid "When enabled, network information will be added to the debug log file."
+msgstr "De optie activeren om netwerk informatie aan het debug log-bestand toe te voegen."
 
 msgid "When enabled, network trashcans are probed for cleaning."
 msgstr "Wanneer geactiveerd, worden netwerk prullenbakken ook geleegd."
@@ -26066,14 +26039,26 @@ msgstr "Wanneer geactiveerd, zijn de numerieke markeringen niet zichtbaar."
 msgid "When enabled, obtain the IP address, subnet mask, gateway, and DNS settings automatically via DHCP."
 msgstr "Wanneer ingeschakeld, worden het IP-adres, het subnet mask, de gateway en de DNS-instellingen automatisch via DHCP ingesteld."
 
+msgid "When enabled, opkg package manager output data will be added to the debug log file."
+msgstr "Activeer deze optie om 'opkg' gegevens toe te voegen aan het debug log-bestand."
+
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr "Wanneer dit is ingeschakeld, brengt een druk op 0 je direct naar de ingestelde paniekzender en wordt je Zap geschiedenis gewist."
 
 msgid "When enabled, reformat subtitles to match the width of the screen."
 msgstr "Breedte van de ondertitels automatisch aanpassen aan de breedte van het beeldscherm."
 
+msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
+msgstr "Activeer deze optie om gegevens van de afstandsbediening mee te nemen in het debug log bestand."
+
+msgid "When enabled, screen names and resolution data will be added to the debug log file."
+msgstr "Activeer deze optie om schermnamen en resolutiegegevens mee te nemen in het debug log bestand."
+
 msgid "When enabled, seconds will be shown in time displays. The seconds display will be based on your selection but will be influenced by code and space requirements and the skin."
 msgstr "Wanneer ingeschakeld, worden seconden getoond in de tijdweergave. De weergave van seconden wordt mede bepaald door de vereisten voor code en ruimte en de gekozen skin."
+
+msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
+msgstr "Deze optie activeren om Zoek/Timeshift gegevens toe te voegen aan het debug log-bestand."
 
 msgid "When enabled, services without EPG data will be hidden."
 msgstr "Bij 'ja' worden zenders zonder EPG niet getoond."
@@ -26084,11 +26069,17 @@ msgstr "Bij 'Ja' wordt een zendernummer bij elke zender in de lijst weergegeven.
 msgid "When enabled, show status or error messages."
 msgstr "Bij 'Ja' worden status- of foutmeldingen getoond."
 
+msgid "When enabled, show the Log Manager option in the Extensions screen."
+msgstr "De Logmanager in het Extensies-menu (BLAUW-lang) tonen of verbergen."
+
 msgid "When enabled, specify custom DNS settings for this adapter instead of using the global DNS settings."
 msgstr "Wanneer ingeschakeld, geef dan aangepaste DNS-instellingen op voor deze adapter in plaats van de algemene DNS-instellingen."
 
 msgid "When enabled, stops time shift from being used if a recording is in progress. This is advisable for USB sticks or other slow media."
 msgstr "Wanneer ingeschakeld, wordt Timeshift geblokkeerd wanneer er een opname bezig is. Dit wordt geadviseerd bij gebruik van USB-sticks of andere trage opslagmedia."
+
+msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
+msgstr "Activeren, om tijdens het booten of via Hot-Plug gevonden informatie van opslagmedia in het Debug-Log bestand toe te voegen."
 
 msgid "When enabled, subtitles for the hearing impaired can be used."
 msgstr "Indien geactiveerd, dan kunnen de ondertitels t.b.v. slechthorenden gebruikt worden."
@@ -26104,6 +26095,9 @@ msgstr "Indien geactiveerd, dan wordt de Teletekst informatie 'gecached' waardoo
 
 msgid "When enabled, teletext subtitles will be displayed at their original position."
 msgstr "Kies hier ja om de Teletekst-ondertitels alleen op de originele positie weer te geven."
+
+msgid "When enabled, text encoding information will be added to the debug log file."
+msgstr "Deze optie activeren om tekstcodering informatie aan het debug log-bestand toe te voegen."
 
 msgid "When enabled, the PiP can be closed by pressing the EXIT button."
 msgstr "Indien geactiveerd, kan PiP (ook) beëindigd worden door op de EXIT-knop te drukken."
@@ -26161,6 +26155,12 @@ msgstr "Indien geactiveerd, dan wordt er voorkeur gegeven aan deze optie boven d
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
 msgstr "Wanneer ingeschakeld, start Timeshift na de gekozen tijd automatisch op de achtergrond."
+
+msgid "When enabled, timer debugging data will be added to the debug log file."
+msgstr "Activeer deze optie om Timer debug gegevens mee te nemen in het debug log bestand."
+
+msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
+msgstr "Probeer herstarten te voorkomen voor software fouten, en behoud de beschikbaarheid van de ontvanger."
 
 msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
 msgstr ""
@@ -26229,6 +26229,9 @@ msgstr "Wanneer de receiver uit de stand-bymodus ontwaakt, meldt deze zich als d
 
 msgid "When the red box is correctly visible press the GREEN button to save the settings and exit."
 msgstr "Wanneer de randen van de rode rechthoek de randen van het TV-beeld raken, met de GROENE knop bevestigen en Exit."
+
+msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
+msgstr "Maximale ruimte die de logs in beslag mogen nemen. Als dat overschreden wordt, worden de oudste het eerste verwijderd."
 
 msgid "When tuned to a service, the system normally scans the transponder for changes and saves them. Enable only if you know what you're doing."
 msgstr ""
@@ -27392,6 +27395,27 @@ msgstr "ja (bewaar feeds)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Amlogic"
+#~ msgstr "Amlogic"
+
+#~ msgid "Broadcom"
+#~ msgstr "Broadcom"
+
+#~ msgid "Crash at skin error for debug reasons"
+#~ msgstr "Crash bij skinfout voor debug informatie"
+
+#~ msgid "HiSilicon"
+#~ msgstr "HiSilicon"
+
+#~ msgid "Log Retention And Access"
+#~ msgstr "Opslag logbestanden en Toegang"
+
+#~ msgid "Select 'No' to only write a log message to the debug log file."
+#~ msgstr "Bij 'nee' zal er bij een fout in de skin alleen een melding worden gemaakt in het Debug-log."
+
+#~ msgid "Sigma Designs"
+#~ msgstr "Sigma Designs"
 
 #, python-format
 #~ msgid "%d movies"
