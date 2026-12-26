@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: OpenATV Enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 11:43+0000\n"
+"POT-Creation-Date: 2026-12-25 18:39+0000\n"
 "PO-Revision-Date: 2026-08-21 14:51+0000\n"
 "Last-Translator: jbleyel <jbleyel@gmx.net>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/openatv/enigma2-7-0-po/ca/>\n"
@@ -1491,6 +1491,9 @@ msgstr "afegir el canal a la llista"
 msgid "Add Service To Favorites"
 msgstr "afegir el canal als preferits"
 
+msgid "Add Sub-Bouquet"
+msgstr ""
+
 msgid "Add Timer"
 msgstr ""
 
@@ -1930,27 +1933,11 @@ msgstr "Permet el comandament de la TV que s'utilitzarà per a controlar el rece
 msgid "Allows you to adjust how long the resolution information is displayed on screen."
 msgstr "Et permet ajustar la quantitat de temps en la que la informació de resolució es mostra a la pantalla."
 
-msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
-msgstr "Et permet activar el log de depuració de GStreamer. Aquest conté información molt detallada de tot allò que pasa al sistema GStreamer."
-
-msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
-msgstr "Et permet activar els gràfics de canalització de GStreamer. Aquests són arxius .dot que descriuen la topologia de la vostra canalització, juntament amb els límits negociats a cada enllaç."
-
-msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
-msgstr "Et permet activar el log de depuració. Aquest conté informació molt detallada de tot allò que fa el sistema."
-
 msgid "Allows you to enable/disable displaying icons on the front panel."
 msgstr "Et permet activar/desactivar la visualització d'icones al panell frontal."
 
 msgid "Allows you to hide the extensions of known file types."
 msgstr "Et permet ocultar les extensions de tipus d'arxius coneguts."
-
-#, fuzzy
-msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
-msgstr "Et permet establir el tamany màxim del log de depuració (Mb). Quan es superi aquest tamany, es crearà un arxiu nou."
-
-msgid "When enabled, show the Log Manager option in the Extensions screen."
-msgstr ""
 
 msgid "Allows you to show/hide OScam/CCcam in the Extension Menu screen (BLUE button)."
 msgstr ""
@@ -2047,9 +2034,6 @@ msgstr ""
 
 msgid "Amharic"
 msgstr "Amharic"
-
-msgid "Amlogic"
-msgstr "Amlogic"
 
 msgid "Amlogic remote"
 msgstr "Comandament Amlogic"
@@ -2195,6 +2179,9 @@ msgstr "Esteu segur de suprimir tots els serveis per cable?"
 
 msgid "Are you sure to remove all terrestrial services?"
 msgstr "Esteu segur de suprimir tots els serveis terrestres?"
+
+msgid "Are you sure to remove this bouquet and all its sub-bouquets?"
+msgstr ""
 
 #
 msgid "Are you sure to remove this entry?"
@@ -3117,9 +3104,6 @@ msgstr "Sistemes de difusió"
 msgid "Broadcasting/Press"
 msgstr "broadcasting / press"
 
-msgid "Broadcom"
-msgstr "Broadcom"
-
 msgid "Broadcom default"
 msgstr ""
 
@@ -3582,12 +3566,12 @@ msgstr "Cancel·lar qualsevol configuració canviada i sortir de tots els menús
 msgid "Cancel any changed tags and exit"
 msgstr "Cancel·lar qualsevol etiqueta canviada i sortir"
 
+msgid "Cancel any changes to the active locale/language and exit"
+msgstr "Cancel·lar qualsevol canvi a la configuració regional/idioma actiu i sortir"
+
 #
 msgid "Cancel any changes to the active locale/language and exit all menus"
 msgstr "Cancel·lar qualsevol canvi a l'idioma actiu i sortir"
-
-msgid "Cancel any changes to the active locale/language and exit"
-msgstr "Cancel·lar qualsevol canvi a la configuració regional/idioma actiu i sortir"
 
 msgid "Cancel any text changes and exit"
 msgstr "Cancel·la els canvis de text i surt"
@@ -4082,10 +4066,6 @@ msgstr ""
 msgid "Choice List Selection Actions"
 msgstr ""
 
-#, python-format
-msgid "Choose where to put \"%s\""
-msgstr "Tria on posar \"%s\""
-
 msgid "Choose Tuner"
 msgstr "Trieu Sintonitzador"
 
@@ -4157,6 +4137,10 @@ msgstr "Tria que vols que faci el botó '0' quan el PiP estigui actiu."
 
 msgid "Choose where to mount your devices to:"
 msgstr "Tria on muntar els teus dispositius a:"
+
+#, python-format
+msgid "Choose where to put \"%s\""
+msgstr "Tria on posar \"%s\""
 
 msgid "Choose which level of menu/setting's to display. 'Expert'-level shows all items."
 msgstr "Tria quin nivell de menú/configuració a mostrar. Nivell \"Expert\" mostra tots els ítems."
@@ -5196,9 +5180,6 @@ msgstr "Copiar aquests %d directoris/arxius?"
 msgid "Copying files"
 msgstr "Copiant arxius"
 
-msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
-msgstr "Els bolcats de nucli són útils per als desenvolupadors en cas d'un error FATAL SIGNAL al codi C++. La mida típica del bolcat del nucli és de 110 MB, així que ajusteu l'espai màxim utilitzat i trieu la ubicació adequada."
-
 #
 msgid "Cornish"
 msgstr "Còrnic"
@@ -5281,9 +5262,6 @@ msgstr ""
 
 msgid "Crash Logs"
 msgstr "Crash Logs"
-
-msgid "Crash at skin error for debug reasons"
-msgstr "Crash per error al skin per raons de depuració"
 
 msgid "Create"
 msgstr "Crear"
@@ -5996,9 +5974,6 @@ msgstr "Apagat complet"
 msgid "Default"
 msgstr "Per defecte"
 
-msgid "Default (keymap.xml)"
-msgstr "Predeterminat (keymap.xml)"
-
 #
 msgid "Default 'After event' *"
 msgstr "Predeterminat \"Després del programa\""
@@ -6006,6 +5981,9 @@ msgstr "Predeterminat \"Després del programa\""
 #
 msgid "Default 'Timer type' *"
 msgstr "Predeterminat \"Tipus de temporitzador\""
+
+msgid "Default (keymap.xml)"
+msgstr "Predeterminat (keymap.xml)"
 
 msgid "Default Astra (13e-19e)"
 msgstr ""
@@ -6470,9 +6448,6 @@ msgstr "Destinació del receptor remot de reserva per DVB-T"
 
 msgid "Destination of fallback remote receiver."
 msgstr "Destinació del receptor remot de reserva"
-
-msgid "Select the level of detail to be added to the GStreamer log files."
-msgstr ""
 
 msgid "Details"
 msgstr "Detalls"
@@ -7759,66 +7734,6 @@ msgstr "Activa la memòria catxe del teletext"
 
 msgid "Enable the advanced HDMI-CEC setting options."
 msgstr "Activar les opcions de configuració avançades del HDMI-CEC."
-
-msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir la informació MultiBoot detectada durant l'arrencada del sistema a l'arxiu del log de depuració."
-
-msgid "When enabled, action map data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades de mapes d'acció/control remot a l'arxiu del log de depuració."
-
-msgid "When enabled, bouquet database information will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, extra DVB details will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, extra DVB scan data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades de recerca DVB extra a l'arxiu del log de depuració."
-
-msgid "When enabled, extra DVB time sync data will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, extra EPG data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades extra d'EPG a l'arxiu del log de depuració."
-
-msgid "When enabled, extra teletext details will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir informació de càrrega d'idioma i país durant l'arrencada del sistema a l'arxiu del log de depuració."
-
-msgid "When enabled, available keyboard key map file details will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades de mapejat del teclat a l'arxiu del log de depuració."
-
-msgid "When enabled, network information will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, opkg package manager output data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades del resultat d'enviar opkg a l'arxiu del log de depuració."
-
-msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades del control remot a l'arxiu del log de depuració."
-
-msgid "When enabled, screen names and resolution data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades de noms de pantalles i resolució a l'arxiu del log de depuració."
-
-msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, text encoding information will be added to the debug log file."
-msgstr ""
-
-msgid "When enabled, timer debugging data will be added to the debug log file."
-msgstr "Activar aquesta opció per afegir dades de depuració de temporitzadors a l'arxiu del log de depuració."
-
-msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
-msgstr ""
 
 msgid "Enable this option to show all the available Information screens in the Information menu item list."
 msgstr ""
@@ -10139,9 +10054,6 @@ msgstr "Herero"
 msgid "Hexadecimal"
 msgstr "Hexadecimal"
 
-msgid "HiSilicon"
-msgstr "HiSilicon"
-
 msgid "HiSilicon specific information"
 msgstr "Informació específica HiSilicon"
 
@@ -10556,12 +10468,6 @@ msgstr "Temps d'inactivitat: "
 msgid "Ido"
 msgstr "Ido"
 
-msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
-msgstr "Si 'mai', forçarà el reinici després de 100 bloquejos."
-
-msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
-msgstr "Si 'mai', escriurà el log d'errors des del primer bloqueig."
-
 msgid "If EPG available"
 msgstr ""
 
@@ -10588,9 +10494,6 @@ msgstr ""
 
 msgid "If enabled, the new GStreamer playback engine will be used."
 msgstr "Si està activat, s'utilitzarà el nou motor de reproducció GStreamer."
-
-msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
-msgstr "Si els logs estan utilitzant l'espai màxim assignat, s'eliminaràn els més antis."
 
 msgid "If the Deep Standby workaround is enabled wait until the system time is synchronized. Depending on the requirement the device wake up will continuing after a maximum of 2 minutes."
 msgstr ""
@@ -11801,9 +11704,6 @@ msgstr ""
 msgid "Limit character set for recording filenames"
 msgstr "Límit conjunt de caràcters per enregistrar noms de fitxers"
 
-msgid "Log file size limit"
-msgstr "Limitar el tamany del log de depuració"
-
 #
 msgid "Limit east"
 msgstr "Límit est"
@@ -12039,16 +11939,28 @@ msgstr "Log %d/%d"
 msgid "Log Manager"
 msgstr "Administrador de logs"
 
-msgid "Log Retention And Access"
-msgstr ""
-
 #, python-format
 msgid "Log file '%s' deleted."
 msgstr "Arxiu de log '%s' eliminat."
 
+msgid "Log file location"
+msgstr "Ubicació de logs"
+
+msgid "Log file quota"
+msgstr "Espai màxim utilitzat"
+
+msgid "Log file retention"
+msgstr "Número màxim de dies"
+
+msgid "Log file size limit"
+msgstr "Limitar el tamany del log de depuració"
+
 #, python-format
 msgid "Log file: '%s'  (%s)"
 msgstr "Arxiu log: '%s'  (%s)"
+
+msgid "Log files older than the retention period will be deleted."
+msgstr "S'eliminaran els logs més antics que el nº de dies establerts."
 
 msgid "Log python stack trace on spinner"
 msgstr "Registrar volcat de pila durant els spinners"
@@ -12074,12 +11986,6 @@ msgstr ""
 
 msgid "Logs Settings"
 msgstr "Configuracions de logs"
-
-msgid "Log file location"
-msgstr "Ubicació de logs"
-
-msgid "Log files older than the retention period will be deleted."
-msgstr "S'eliminaran els logs més antics que el nº de dies establerts."
 
 msgid "Long <</>>"
 msgstr ""
@@ -12433,14 +12339,8 @@ msgstr ""
 msgid "Maximum minutes to jump %d!"
 msgstr ""
 
-msgid "Log file retention"
-msgstr "Número màxim de dies"
-
 msgid "Maximum number of days in EPG"
 msgstr "Número màxim de dies a l'EPG"
-
-msgid "Log file quota"
-msgstr "Espai màxim utilitzat"
 
 msgid "Mayotte"
 msgstr "Mayotte"
@@ -12855,6 +12755,9 @@ msgstr "Moure PiP"
 msgid "Move PiP to main picture"
 msgstr "Mou el PiP a la imatge principal"
 
+msgid "Move To Bouquet"
+msgstr ""
+
 msgid "Move Up"
 msgstr ""
 
@@ -13245,6 +13148,9 @@ msgid "Moving files"
 msgstr "Movent arxius"
 
 msgid "Moving rotor and tuning DAB+ satellite feed..."
+msgstr ""
+
+msgid "Moving the bouquet failed!"
 msgstr ""
 
 #
@@ -13842,15 +13748,6 @@ msgstr ""
 msgid "No Name"
 msgstr ""
 
-msgid ""
-"No settings loaded!\n"
-"\n"
-"Please install a settings list first."
-msgstr ""
-"No s'ha carregat cap configuració!!\n"
-"\n"
-"Si us plau, instal·la primer una llista de configuracions"
-
 msgid "No TS recorder available"
 msgstr "No hi ha cap gravador de TS disponible"
 
@@ -14005,6 +13902,15 @@ msgstr "No servei"
 
 msgid "No services/providers selected"
 msgstr "No s’han seleccionat serveis / proveïdors"
+
+msgid ""
+"No settings loaded!\n"
+"\n"
+"Please install a settings list first."
+msgstr ""
+"No s'ha carregat cap configuració!!\n"
+"\n"
+"Si us plau, instal·la primer una llista de configuracions"
 
 msgid "No shares found."
 msgstr ""
@@ -14324,6 +14230,9 @@ msgstr "Número d'adreces IP"
 msgid "Number of Slots"
 msgstr ""
 
+msgid "Number of crashes to show and log"
+msgstr "Mostrar info bloqueig en pantalla i escriure log d'errors durant x cops"
+
 msgid "Number of digits in service number"
 msgstr ""
 
@@ -14553,9 +14462,6 @@ msgstr "Només en repòs"
 
 msgid "Only include recordings made during this period."
 msgstr ""
-
-msgid "Select the GStreamer categories to be logged."
-msgstr "Només registrar la informació de depuració de la categoria GStreamer. * significa totes les categories."
 
 msgid "Only move the dish quickly after this hour."
 msgstr "Moure el plat només ràpidament després d’aquesta hora."
@@ -15658,6 +15564,9 @@ msgstr "Introduïu un nom per al directori nou:"
 #
 msgid "Please enter a name for the new marker"
 msgstr "Introdueix un nom per al nou marcador"
+
+msgid "Please enter a name for the new sub-bouquet"
+msgstr ""
 
 msgid "Please enter a new filename, the extension may not be changed:"
 msgstr "Si us plau, ingressi un nou nom d'arxiu, l'extensió no es pot canviar:"
@@ -17459,6 +17368,12 @@ msgstr "Eliminant servei"
 msgid "Removing partition table"
 msgstr "Esborra títolEliminació de la taula de particions"
 
+msgid "Removing the bouquet failed!"
+msgstr ""
+
+msgid "Removing the bouquet files failed!"
+msgstr ""
+
 #
 msgid "Rename"
 msgstr "Canviar el nom"
@@ -18400,6 +18315,9 @@ msgstr "Línies guardades al missatges del script"
 msgid "Saving EPG Cache..."
 msgstr "Guardant memòria cau EPG..."
 
+msgid "Saving the bouquet failed!"
+msgstr ""
+
 msgid "Saving time shift files"
 msgstr "Guardant arxius Timeshift"
 
@@ -18733,9 +18651,6 @@ msgstr ""
 
 msgid "Select 'Enabled' if this tuner has a signal cable connected, otherwise select 'Nothing connected'."
 msgstr "Seleccioneu “habilitat” si aquest sintonitzador té un cable de senyal, en cas contrari, seleccioneu “res connectat”."
-
-msgid "Select 'No' to only write a log message to the debug log file."
-msgstr "Selecciona 'No' per escriure només un missatge de log a l'arxiu de depuració."
 
 msgid "Select 'Polarization' if using a 'Universal' LNB, otherwise consult your LNB specifications."
 msgstr "Seleccioneu “polarització” si feu servir un LNB “universal”, si no, consulteu el vostre full de dades LNB."
@@ -19463,6 +19378,9 @@ msgstr ""
 msgid "Select the DNS server(s) that will be used to lookup hostnames to resolve IP addresses."
 msgstr ""
 
+msgid "Select the GStreamer categories to be logged."
+msgstr "Només registrar la informació de depuració de la categoria GStreamer. * significa totes les categories."
+
 msgid "Select the HDMI colorimetry to be used while HDR content is shown. This option is only used if 'HDMI colorimetry' is set to 'Auto'."
 msgstr ""
 
@@ -19752,6 +19670,9 @@ msgstr ""
 msgid "Select the layout of the installed plugins in the Plugin Browser screen. NOTE: The change is not immediate but will be seen when Plugin Browser is restarted!"
 msgstr ""
 
+msgid "Select the level of detail to be added to the GStreamer log files."
+msgstr ""
+
 msgid "Select the list of LCN rules to be applied to the scan."
 msgstr ""
 
@@ -19773,6 +19694,10 @@ msgstr ""
 
 msgid "Select the manufacturer of your SCR device. If the manufacturer is not listed, set 'SCR' to 'User defined' and enter the device parameters manually according to its specifications."
 msgstr "Seleccioneu el fabricant del vostre dispositiu SCR. Si el fabricant no apareix a la llista, configureu “SCR” a “definit per l’usuari” i introduïu els paràmetres del dispositiu manualment segons la seva fitxa específica."
+
+#, fuzzy
+msgid "Select the maximum size of any single log file. Larger files are trimmed regularly by removing the oldest entries."
+msgstr "Et permet establir el tamany màxim del log de depuració (Mb). Quan es superi aquest tamany, es crearà un arxiu nou."
 
 msgid "Select the method of restoring screen resolution and framebuffer when leaving teletext."
 msgstr "Selecciona el mètode de restauració de la resolució de pantalla i framebuffer quan surtim del teletext."
@@ -19823,6 +19748,12 @@ msgstr "Selecciona el pròxim element de la llista o mou el cursor a la dreta"
 
 msgid "Select the next item in the list"
 msgstr "Selecciona el pròxim element de la llista"
+
+msgid "Select the number of Python crashes that will show the crash screen and write a crash log. Later crashes are hidden until the restart limit has been reached. If 'Never' is selected the first crash will still be logged."
+msgstr "Si 'mai', escriurà el log d'errors des del primer bloqueig."
+
+msgid "Select the number of crashes for which a recovery will be attempted before a GUI restart is forced. If 'Never' is selected a GUI restart will be forced after 100 crashes."
+msgstr "Si 'mai', forçarà el reinici després de 100 bloquejos."
 
 msgid "Select the number of events to be kept in the time shift buffer. Events in excess of this limit will be removed during cleanup. A buffer may contain several physical file parts, which count as one. Buffers still in use remain protected, so the limit may be temporarily exceeded."
 msgstr ""
@@ -20622,6 +20553,9 @@ msgstr ""
 "\n"
 "Prem GROC per configurar la zona horària via geolocalització."
 
+msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
+msgstr "Això estableix el prefix per a cada línia del registre de depuració. El ‘Temps d’arrencada’ és el nombre de segons des que el teu %s %s es va arrencar per última vegada."
+
 msgid "Set the time to hide the InfoBar."
 msgstr ""
 
@@ -20678,11 +20612,11 @@ msgstr ""
 msgid "Set to 'Yes' to enable sending the same TV commands for Deep Standby as for regular Standby."
 msgstr ""
 
-msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
-msgstr "Configurar en Si per a depuració de la causa arrel dels spinners."
-
 msgid "Set up network"
 msgstr ""
+
+msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
+msgstr "Configura filtrat de plugins. Aquí pots seleccionar quins plugins es mostraran al navegador de plugins."
 
 msgid "Set up tuner [TUNER]"
 msgstr "Configurar sintonitzador(s)"
@@ -20757,9 +20691,6 @@ msgstr "Configura els serveis de xarxa (Samba, Ftp, NFS, …)"
 
 msgid "Setup Plugin Browser"
 msgstr "Ordre Navegador de plugins"
-
-msgid "Set up the Plugin Browser. Here you can select which plugins are shown in the Plugin Browser."
-msgstr "Configura filtrat de plugins. Aquí pots seleccionar quins plugins es mostraran al navegador de plugins."
 
 msgid "Setup Plugins"
 msgstr "Configurar Plugins"
@@ -21254,9 +21185,6 @@ msgstr "Mostra les columnes"
 msgid "Show commit log information"
 msgstr "Informació del log del commit"
 
-msgid "Number of crashes to show and log"
-msgstr "Mostrar info bloqueig en pantalla i escriure log d'errors durant x cops"
-
 msgid "Show crypto icons"
 msgstr "Mostra les icones crypto"
 
@@ -21721,9 +21649,6 @@ msgstr ""
 msgid "Showiframe"
 msgstr "Showiframe"
 
-msgid "Shows the Plugin Browser. Here you can set up installed plugins."
-msgstr "Mostra el navegador de plugins. Aquí pots configurar el plugin instal·lat"
-
 msgid "Shows a QR code to open the online manual on your phone or PC"
 msgstr ""
 
@@ -21738,6 +21663,9 @@ msgstr "Mostra softcams disponibles. Aquí pots descarregar i instal·lar-los"
 
 msgid "Shows live TV or informations on LCD."
 msgstr ""
+
+msgid "Shows the Plugin Browser. Here you can set up installed plugins."
+msgstr "Mostra el navegador de plugins. Aquí pots configurar el plugin instal·lat"
 
 msgid "Shows the icons when new/unseen, else will not show an icon."
 msgstr "Mostra les icones quan nou/no vist, sino no es mostrarà una icona."
@@ -21769,9 +21697,6 @@ msgstr "Costat a costat"
 
 msgid "Sierra Leone"
 msgstr "Sierra Leona"
-
-msgid "Sigma Designs"
-msgstr "Dissenys Sigma"
 
 msgid "Signal Finder"
 msgstr "Buscador de senyal"
@@ -22282,9 +22207,6 @@ msgstr "La configuració MiniDLNA s'ha perdut"
 msgid "Sorry feeds are down for maintenance, please try again later."
 msgstr "Feeds fora de servei por manteniment. Intenta-ho més tard."
 
-msgid "Sorry, it is only possible to record 2 channels at once!"
-msgstr ""
-
 msgid "Sorry no backups found!"
 msgstr "No s'han trobat backups!"
 
@@ -22294,6 +22216,9 @@ msgstr "Falta la configuració de uShare"
 #, python-format
 msgid "Sorry, %s has not been installed!"
 msgstr "Ho sentim,%s no s’ha instal·lat!"
+
+msgid "Sorry, it is only possible to record 2 channels at once!"
+msgstr ""
 
 msgid "Sorry, no backups found!"
 msgstr "Ho sentim, no s’ha trobat cap backup!"
@@ -24406,14 +24331,14 @@ msgstr ""
 msgid "This option set the level of suppression of mosquito noise (Mosquito Noise is random aliasing as a result of strong compression). Obviously this goes at the cost of picture details."
 msgstr "Aquesta opció estableix el nivell de supressió del soroll ‘mosquit’ (el soroll mosquit és un aliasing aleatori causat per una compressió forta). Evidentment, això es fa a costa de perdre detalls de la imatge."
 
-msgid "This option sets the picture contrast."
-msgstr "Aquesta opció estableix el contrast de la imatge."
-
 msgid "This option sets the picture brightness."
 msgstr "Aquesta opció estableix la brillantor de la imatge."
 
 msgid "This option sets the picture color space."
 msgstr "Aquesta opció estableix l'espai de color de la imatge."
+
+msgid "This option sets the picture contrast."
+msgstr "Aquesta opció estableix el contrast de la imatge."
 
 msgid "This option sets the picture flesh tones."
 msgstr "Aquesta opció estableix els tons de carn de la imatge."
@@ -24448,9 +24373,6 @@ msgstr ""
 #
 msgid "This service is protected by a parental control PIN!"
 msgstr "aquest canal està protegit per un pin de control parental"
-
-msgid "Set the time prefix for each line in the log file. The 'Boot time' is the number of seconds since your %s %s was last booted."
-msgstr "Això estableix el prefix per a cada línia del registre de depuració. El ‘Temps d’arrencada’ és el nombre de segons des que el teu %s %s es va arrencar per última vegada."
 
 msgid "This setting allows the tuner configuration to be a duplication of another configured tuner."
 msgstr "Aquesta configuració permet que la configuració del sintonitzador sigui una duplicació de la configuració d’un altre sintonitzador."
@@ -25045,9 +24967,6 @@ msgid "Try to find used transponders in cable network.. please wait..."
 msgstr "Proveu de trobar els transpondedors usats a la xarxa de cable. Espereu …"
 
 msgid "Try to find used transponders in terrestrial network.. please wait..."
-msgstr ""
-
-msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
 msgstr ""
 
 msgid "Try to send repeated commands if not all commands were executed (e.g. TV wake up, but not switched to correct input)."
@@ -26815,7 +26734,19 @@ msgstr "Quan estigui habilitat, les dades d’AIT s’inclouran als fluxos http.
 msgid "When enabled, EIT data will be included in http streams. This allows a client receiver to show EPG."
 msgstr "Quan estigui habilitat, les dades de l’EIT s’inclouran als fluxos http. Això permet que un receptor del client mostri EPG."
 
+msgid "When enabled, GStreamer debug log files will be created. GStreamer log files contain detailed information documenting most of the GStreamer actions and functions. These logs can assist the developers to find and fix issues in GStreamer."
+msgstr "Et permet activar el log de depuració de GStreamer. Aquest conté información molt detallada de tot allò que pasa al sistema GStreamer."
+
+msgid "When enabled, GStreamer pipeline graph files will be created for software decoded media files. These are '.dot' files that describe the topology of the media playback pipeline, along with the capabilities negotiated in each link."
+msgstr "Et permet activar els gràfics de canalització de GStreamer. Aquests són arxius .dot que descriuen la topologia de la vostra canalització, juntament amb els límits negociats a cada enllaç."
+
+msgid "When enabled, MultiBoot information detected during system boot will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir la informació MultiBoot detectada durant l'arrencada del sistema a l'arxiu del log de depuració."
+
 msgid "When enabled, SDT and BAT data will be included in http streams."
+msgstr ""
+
+msgid "When enabled, SEC/DiSEqC debug data will be added to the debug log file."
 msgstr ""
 
 msgid "When enabled, a new buffer is started for each event. When disabled, a continuous buffer is kept across different events. File systems such as FAT32 still require physical file parts, which are played as one buffer. Cleanup does not limit the size of an active buffer."
@@ -26841,6 +26772,9 @@ msgstr "Si està activat, es pot interrompre una gravació de la televisió en d
 
 msgid "When enabled, a warning will be displayed if a command will stop time shift. An option to stop or to continue the time shift will be displayed."
 msgstr ""
+
+msgid "When enabled, action map data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades de mapes d'acció/control remot a l'arxiu del log de depuració."
 
 msgid "When enabled, allow Samba network access without a password."
 msgstr ""
@@ -26875,6 +26809,12 @@ msgstr "Quan està activada, cal autenticació per veure els streams http."
 msgid "When enabled, automatically save completed time shift buffers as recordings. This applies to newly started buffers. With event splitting disabled, saving starts when the buffer is stopped. Saved recordings are not removed by the time shift cleanup."
 msgstr ""
 
+msgid "When enabled, available keyboard key map file details will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades de mapejat del teclat a l'arxiu del log de depuració."
+
+msgid "When enabled, bouquet database information will be added to the debug log file."
+msgstr ""
+
 msgid "When enabled, bypass HDMI EDID checking."
 msgstr ""
 
@@ -26887,8 +26827,14 @@ msgstr "Quan estigui habilitat, el contingut amb una proporció de 4: 3 s’este
 msgid "When enabled, continue to the next bouquet when the last channel of the current bouquet is reached while changing channels."
 msgstr "Quan estigui habilitat, continueu fins al següent ram quan s’arribi al darrer canal del ram actual mentre canvieu de canal."
 
+msgid "When enabled, core dump files will be created. Core dumps are helpful for developers in case of a FATAL SIGNAL crash in the C++ code. Core dump files can be large so adjust the log space quota and select an appropriate log file location."
+msgstr "Els bolcats de nucli són útils per als desenvolupadors en cas d'un error FATAL SIGNAL al codi C++. La mida típica del bolcat del nucli és de 110 MB, així que ajusteu l'espai màxim utilitzat i trieu la ubicació adequada."
+
 msgid "When enabled, deleted recordings are moved to the trashcan, instead of being deleted immediately."
 msgstr "Quan estan activats, els enregistraments suprimits es traslladen a la paperera, en lloc de ser eliminats immediatament."
+
+msgid "When enabled, detailed DAB+ receiver, packet, MOT and SPI information will be added to the debug log file."
+msgstr ""
 
 msgid "When enabled, do not automatically switch to live TV when playback reaches the end of the time shift buffer. Enable this only for plugins that require continued time shift playback, such as alternative audio plugins."
 msgstr ""
@@ -26896,11 +26842,32 @@ msgstr ""
 msgid "When enabled, external subtitles will be always turned on for playback movie."
 msgstr "Quan estigui habilitat, els subtítols externs sempre estaran activats per a la reproducció de pel·lícules."
 
+msgid "When enabled, extra DVB details will be added to the debug log file."
+msgstr ""
+
+msgid "When enabled, extra DVB scan data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades de recerca DVB extra a l'arxiu del log de depuració."
+
+msgid "When enabled, extra DVB time sync data will be added to the debug log file."
+msgstr ""
+
+msgid "When enabled, extra EPG data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades extra d'EPG a l'arxiu del log de depuració."
+
+msgid "When enabled, extra information will be added to the log file to try and explain the reason why the spinner is being displayed."
+msgstr "Configurar en Si per a depuració de la causa arrel dels spinners."
+
+msgid "When enabled, extra teletext details will be added to the debug log file."
+msgstr ""
+
 msgid "When enabled, graphical DVB subtitles are preferred over teletext subtitles, when both types are available."
 msgstr "Si està activat, es prefereixen els subtítols gràfics en format digital de DVB que els subtítols de teletext quan hi ha disponibles."
 
 msgid "When enabled, graphical DVB subtitles will be displayed at their original position."
 msgstr "Si està activat, es mostraran els subtítols gràfics de DVB en la seva posició original."
+
+msgid "When enabled, international language and country information detected during system boot will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir informació de càrrega d'idioma i país durant l'arrencada del sistema a l'arxiu del log de depuració."
 
 msgid "When enabled, it is possible to leave the movie player with exit."
 msgstr "Quan està activat, els fluxos http poden ser distribuïts al servidor. El receptor del client (remot) no té cap remuntament sense cap fer. Per defecte, està activat."
@@ -26908,11 +26875,17 @@ msgstr "Quan està activat, els fluxos http poden ser distribuïts al servidor. 
 msgid "When enabled, keep the Wi-Fi adapter in low-power scan mode during Standby to allow the receiver to be powered on by a remote network signal (Magic Packet)."
 msgstr ""
 
+msgid "When enabled, log files will be created. Log files contain detailed information documenting most of the system actions and functions. These logs can assist the developers to find and fix issues in the system."
+msgstr "Et permet activar el log de depuració. Aquest conté informació molt detallada de tot allò que fa el sistema."
+
 msgid "When enabled, map root to nobody (more secure). When disabled, full root access is available."
 msgstr ""
 
 msgid "When enabled, measure power consumption to detect when the rotor stops turning (when supported by the tuner)."
 msgstr "Quan estigui habilitat, mesura el consum d’energia per detectar quan el rotor deixa de girar (quan és compatible amb el sintonitzador)."
+
+msgid "When enabled, network information will be added to the debug log file."
+msgstr ""
 
 msgid "When enabled, network trashcans are probed for cleaning."
 msgstr ""
@@ -26923,13 +26896,25 @@ msgstr "Quan estigui habilitat, s’amagaran els marcadors de números."
 msgid "When enabled, obtain the IP address, subnet mask, gateway, and DNS settings automatically via DHCP."
 msgstr ""
 
+msgid "When enabled, opkg package manager output data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades del resultat d'enviar opkg a l'arxiu del log de depuració."
+
 msgid "When enabled, pressing '0' will zap you to the selected panic channel and delete your zap-history."
 msgstr ""
 
 msgid "When enabled, reformat subtitles to match the width of the screen."
 msgstr "Quan estigui habilitat, formatar els subtítols per adaptar-se a l’amplada de la pantalla."
 
+msgid "When enabled, remote control definition and mapping data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades del control remot a l'arxiu del log de depuració."
+
+msgid "When enabled, screen names and resolution data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades de noms de pantalles i resolució a l'arxiu del log de depuració."
+
 msgid "When enabled, seconds will be shown in time displays. The seconds display will be based on your selection but will be influenced by code and space requirements and the skin."
+msgstr ""
+
+msgid "When enabled, seek/time shift debugging data will be added to the debug log file."
 msgstr ""
 
 msgid "When enabled, services without EPG data will be hidden."
@@ -26941,10 +26926,16 @@ msgstr "Quan estigui habilitat, mostreu els números de canal a la pantalla de s
 msgid "When enabled, show status or error messages."
 msgstr ""
 
+msgid "When enabled, show the Log Manager option in the Extensions screen."
+msgstr ""
+
 msgid "When enabled, specify custom DNS settings for this adapter instead of using the global DNS settings."
 msgstr ""
 
 msgid "When enabled, stops time shift from being used if a recording is in progress. This is advisable for USB sticks or other slow media."
+msgstr ""
+
+msgid "When enabled, storage device information detected during system boot and hot plug events will be added to the debug log file."
 msgstr ""
 
 msgid "When enabled, subtitles for the hearing impaired can be used."
@@ -26961,6 +26952,9 @@ msgstr "Quan està activat, les pàgines de teletext estaran en cau, permetent u
 
 msgid "When enabled, teletext subtitles will be displayed at their original position."
 msgstr "Quan estigui activat, els subtítols de teletext es mostraran a la seva posició original."
+
+msgid "When enabled, text encoding information will be added to the debug log file."
+msgstr ""
 
 msgid "When enabled, the PiP can be closed by pressing the EXIT button."
 msgstr ""
@@ -27017,6 +27011,12 @@ msgid "When enabled, this setting has more weight than 'Preferred tuner'."
 msgstr "Si està activat, aquest paràmetre té més pes que el “sintonitzador preferit”."
 
 msgid "When enabled, time shift starts automatically in background after the selected time."
+msgstr ""
+
+msgid "When enabled, timer debugging data will be added to the debug log file."
+msgstr "Activar aquesta opció per afegir dades de depuració de temporitzadors a l'arxiu del log de depuració."
+
+msgid "When enabled, try to prevent restarts for recoverable software errors so as to maintain the availability of the receiver."
 msgstr ""
 
 msgid "When enabled, turn on the software descrambling of CSA-ALT services. Takes effect with the next channel switch."
@@ -27078,6 +27078,9 @@ msgstr ""
 
 msgid "When the red box is correctly visible press the GREEN button to save the settings and exit."
 msgstr ""
+
+msgid "When the sum of the log file sizes exceeds the selected quota the oldest log files will be deleted until the quota limit is restored."
+msgstr "Si els logs estan utilitzant l'espai màxim assignat, s'eliminaràn els més antis."
 
 msgid "When tuned to a service, the system normally scans the transponder for changes and saves them. Enable only if you know what you're doing."
 msgstr ""
@@ -28339,6 +28342,24 @@ msgstr "si (mantenir feeds)"
 
 msgid "®"
 msgstr "®"
+
+#~ msgid "Amlogic"
+#~ msgstr "Amlogic"
+
+#~ msgid "Broadcom"
+#~ msgstr "Broadcom"
+
+#~ msgid "Crash at skin error for debug reasons"
+#~ msgstr "Crash per error al skin per raons de depuració"
+
+#~ msgid "HiSilicon"
+#~ msgstr "HiSilicon"
+
+#~ msgid "Select 'No' to only write a log message to the debug log file."
+#~ msgstr "Selecciona 'No' per escriure només un missatge de log a l'arxiu de depuració."
+
+#~ msgid "Sigma Designs"
+#~ msgstr "Dissenys Sigma"
 
 #~ msgid "Reset playback position"
 #~ msgstr "Restableix la posició de reproducció"
